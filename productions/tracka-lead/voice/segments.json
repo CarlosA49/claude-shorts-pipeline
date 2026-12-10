@@ -1,0 +1,117 @@
+[
+ {
+  "key": "seg1_hook",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "He set out to measure the age of the Earth, and found lead in everything instead. His clock was the lead inside a meteorite. But his samples kept coming out wrong, loaded with far too much lead, because the lead was getting in from the air around him. Like weighing a feather in a flour mill.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "aeb10119a28388bf",
+  "generation_id": "C9zfcSc5Fhg3oS2XBi4E",
+  "takes": [
+   {
+    "generation_id": "C9zfcSc5Fhg3oS2XBi4E",
+    "max_gap_s": 0.28,
+    "dur_s": 15.84,
+    "words": 56
+   },
+   {
+    "generation_id": "kNvgolx51j3oTpFP6bFj",
+    "max_gap_s": 0.4,
+    "dur_s": 16,
+    "words": 56
+   }
+  ]
+ },
+ {
+  "key": "seg2_clean",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "So he built one of the first clean rooms, and even distilled his own chemicals. It worked. The Earth, he showed, is about four point five five billion years old, a number that still stands. But he could not let it go. If lead was ruining his samples, where had all of it come from?",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "4281b6c93467a094",
+  "generation_id": "5HOgc50xoZ5U1SgP3IJ5",
+  "takes": [
+   {
+    "generation_id": "5HOgc50xoZ5U1SgP3IJ5",
+    "max_gap_s": 0.24,
+    "dur_s": 17.2,
+    "words": 55
+   },
+   {
+    "generation_id": "ci5thMSd1sp7vDduX6XS",
+    "max_gap_s": 0.28,
+    "dur_s": 16.8,
+    "words": 55
+   }
+  ]
+ },
+ {
+  "key": "seg3_trail",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "He tested the ocean, and the surface held far more lead than the deep. He tested ice from Greenland, and the newer layers held far more than the old ones. So lead in the world was rising, and the trail led to petrol with lead added to it.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "f66cf38accbf57e1",
+  "generation_id": "AEmDMFQ60zv8pwqJ9ida",
+  "takes": [
+   {
+    "generation_id": "AEmDMFQ60zv8pwqJ9ida",
+    "max_gap_s": 0.28,
+    "dur_s": 13.52,
+    "words": 48
+   },
+   {
+    "generation_id": "fI6ITlnSwa3OCwwNMERT",
+    "max_gap_s": 0.28,
+    "dur_s": 13.6,
+    "words": 48
+   }
+  ]
+ },
+ {
+  "key": "seg4_fight",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Industry leaders pushed back hard, and threatened the money that paid for his work. Over time, leaded petrol was phased out, and in America it was banned for road use in 1996. Blood lead levels fell sharply.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "c41ed187f63e4bdd",
+  "generation_id": "fqMZEYHsUxDkbv5kIXDg",
+  "takes": [
+   {
+    "generation_id": "fqMZEYHsUxDkbv5kIXDg",
+    "max_gap_s": 0.2,
+    "dur_s": 13.04,
+    "words": 37
+   },
+   {
+    "generation_id": "1ap8yheXFM4WaMFFsXGT",
+    "max_gap_s": 0.2,
+    "dur_s": 13.28,
+    "words": 37
+   }
+  ]
+ },
+ {
+  "key": "seg5_payoff",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "He had built a clean room just to date a rock, and in the end it helped get lead out of the world's air.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "158cb58a93b71316",
+  "generation_id": "1bGK1nvzGUa2xrybVsLP",
+  "takes": [
+   {
+    "generation_id": "1bGK1nvzGUa2xrybVsLP",
+    "max_gap_s": 0.16,
+    "dur_s": 5.84,
+    "words": 24
+   },
+   {
+    "generation_id": "m0jGsRWBxf6K02oZmYcV",
+    "max_gap_s": 0.24,
+    "dur_s": 6,
+    "words": 24
+   }
+  ]
+ }
+]

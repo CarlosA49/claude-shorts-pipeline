@@ -1,0 +1,62 @@
+# dependencies / envs
+node_modules/
+.venv/
+**/__pycache__/
+*.pyc
+# credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets/
+.claude/settings.local.json
+# generated media and renders
+out/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.npz
+# evidence store (third-party videos, frames, transcripts)
+evidence/media/
+evidence/frames/
+evidence/cache/
+evidence/**/work/
+teardowns/**/work/
+# pipeline runtime state (checkpoints, logs and caches are local)
+runs/
+cache/
+*.log
+# local tool clones
+vendor/
+# evidence store: keep index + text notes, ignore media and heavy derived files
+evidence/store/**/*.jpg
+evidence/store/**/*.png
+evidence/store/**/frames/
+evidence/store/**/cache/
+evidence/store/**/hook/
+evidence/store/**/img/
+evidence/store/**/strips/
+evidence/store/**/shots/
+evidence/store/**/video/
+evidence/*.log
+evidence/.index.lock
+baselines/**/media/
+evidence/store/**/transcript*
+evidence/store/**/onscreen_text*
+evidence/store/**/*.part
+evidence/store/**/*.info.json
+evidence/store/**/*.wav
+# browser cookies must never be committed
+*cookies*.txt
+cookies*
+# Roblox place files (binary; scene scripts are tracked as Luau source instead)
+*.rbxl
+*.rbxl.lock
+*.rbxlx
+*.blend1

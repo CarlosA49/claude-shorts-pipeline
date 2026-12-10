@@ -1,0 +1,117 @@
+[
+ {
+  "key": "seg1_hook",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "A passenger jet ran out of fuel at 41,000 feet, because someone used pounds instead of kilograms. It was 1983, the airline was switching to metric, and its Boeing 767 needed fuel counted in kilograms. Worse, the fuel gauges were blank, so the tanks were measured by hand, and the math used the wrong number.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "dca00b5c4574b3f1",
+  "generation_id": "TfzJHKj1E7Gn7xG1WFmR",
+  "takes": [
+   {
+    "generation_id": "TfzJHKj1E7Gn7xG1WFmR",
+    "max_gap_s": 0.2,
+    "dur_s": 19.28,
+    "words": 55
+   },
+   {
+    "generation_id": "GvZ8KviNKZEcEpG2X36m",
+    "max_gap_s": 0.24,
+    "dur_s": 19.68,
+    "words": 55
+   }
+  ]
+ },
+ {
+  "key": "seg2_engines",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "The plane carried about half the fuel it needed. Then an alarm sounded, and both engines stopped. Most instruments went dark, leaving a compass and a few basic dials, and a wind-powered turbine dropped from the belly to keep the controls working.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "ca009b358c6c2632",
+  "generation_id": "4ds5bZftwp6zX79agomh",
+  "takes": [
+   {
+    "generation_id": "4ds5bZftwp6zX79agomh",
+    "max_gap_s": 0.24,
+    "dur_s": 13.92,
+    "words": 42
+   },
+   {
+    "generation_id": "xtpjdgUT0Ntjz7MUMWgz",
+    "max_gap_s": 0.24,
+    "dur_s": 14,
+    "words": 42
+   }
+  ]
+ },
+ {
+  "key": "seg3_luck",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Luckily, the captain was an experienced glider pilot. And his first officer had once served at an old air force base called Gimli, so they aimed for it.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "deab3115500e6db5",
+  "generation_id": "r5bD4DEtOT1kZP5nAFD9",
+  "takes": [
+   {
+    "generation_id": "r5bD4DEtOT1kZP5nAFD9",
+    "max_gap_s": 0.16,
+    "dur_s": 8.56,
+    "words": 28
+   },
+   {
+    "generation_id": "CsKGGF9H3P7MkwAJNqCE",
+    "max_gap_s": 0.16,
+    "dur_s": 8.64,
+    "words": 28
+   }
+  ]
+ },
+ {
+  "key": "seg4_slip",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Unluckily, they were too high to land. So the captain used a forward slip. Picture holding your hand flat out of a car window: turn the plane sideways and the air pushes against it like a brake, so it sinks fast without picking up speed.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "7968d66903957ddc",
+  "generation_id": "4TiF5CNIrHzkN1c1k7hg",
+  "takes": [
+   {
+    "generation_id": "4TiF5CNIrHzkN1c1k7hg",
+    "max_gap_s": 0.2,
+    "dur_s": 13.68,
+    "words": 45
+   },
+   {
+    "generation_id": "JgLPJLiKsKKXPmf0QYxB",
+    "max_gap_s": 0.24,
+    "dur_s": 13.92,
+    "words": 45
+   }
+  ]
+ },
+ {
+  "key": "seg5_payoff",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "The landing gear dropped by gravity, but the nose wheel never locked. It collapsed and scraped along the runway until the jet stopped. All sixty-nine people aboard survived. And the runway? That day, it was hosting a car race, with families gathered beside it.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "cf15185566f9a6f3",
+  "generation_id": "1yy4bw3R8gZCmUPiBJSG",
+  "takes": [
+   {
+    "generation_id": "1yy4bw3R8gZCmUPiBJSG",
+    "max_gap_s": 0.4,
+    "dur_s": 15.36,
+    "words": 44
+   },
+   {
+    "generation_id": "crguDHtVEy28Dxt43sWg",
+    "max_gap_s": 0.4,
+    "dur_s": 15.6,
+    "words": 44
+   }
+  ]
+ }
+]

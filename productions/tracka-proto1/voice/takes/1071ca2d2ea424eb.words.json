@@ -1,0 +1,314 @@
+[
+{
+"text": "Health",
+"type": "word",
+"start": 0,
+"end": 0.24
+},
+{
+"text": "inspectors",
+"type": "word",
+"start": 0.44,
+"end": 0.88
+},
+{
+"text": "even",
+"type": "word",
+"start": 1,
+"end": 1.12
+},
+{
+"text": "reported",
+"type": "word",
+"start": 1.36,
+"end": 1.6
+},
+{
+"text": "rat",
+"type": "word",
+"start": 1.68,
+"end": 1.92
+},
+{
+"text": "farms",
+"type": "word",
+"start": 2,
+"end": 2.32
+},
+{
+"text": "outside",
+"type": "word",
+"start": 2.52,
+"end": 2.72
+},
+{
+"text": "town,",
+"type": "word",
+"start": 2.8,
+"end": 3.36
+},
+{
+"text": "where",
+"type": "word",
+"start": 3.44,
+"end": 3.52
+},
+{
+"text": "people",
+"type": "word",
+"start": 3.64,
+"end": 3.76
+},
+{
+"text": "raised",
+"type": "word",
+"start": 3.84,
+"end": 4.16
+},
+{
+"text": "rats",
+"type": "word",
+"start": 4.24,
+"end": 4.56
+},
+{
+"text": "just",
+"type": "word",
+"start": 4.8,
+"end": 4.96
+},
+{
+"text": "for",
+"type": "word",
+"start": 5.04,
+"end": 5.12
+},
+{
+"text": "their",
+"type": "word",
+"start": 5.24,
+"end": 5.36
+},
+{
+"text": "tails.",
+"type": "word",
+"start": 5.64,
+"end": 6.16
+},
+{
+"text": "The",
+"type": "word",
+"start": 6.4,
+"end": 6.48
+},
+{
+"text": "tails",
+"type": "word",
+"start": 6.64,
+"end": 6.8
+},
+{
+"text": "piled",
+"type": "word",
+"start": 6.88,
+"end": 7.2
+},
+{
+"text": "up,",
+"type": "word",
+"start": 7.28,
+"end": 7.68
+},
+{
+"text": "but",
+"type": "word",
+"start": 7.76,
+"end": 7.84
+},
+{
+"text": "the",
+"type": "word",
+"start": 7.88,
+"end": 7.92
+},
+{
+"text": "rats",
+"type": "word",
+"start": 8,
+"end": 8.32
+},
+{
+"text": "never",
+"type": "word",
+"start": 8.48,
+"end": 8.64
+},
+{
+"text": "went",
+"type": "word",
+"start": 8.72,
+"end": 8.8
+},
+{
+"text": "away.",
+"type": "word",
+"start": 8.88,
+"end": 9.68
+},
+{
+"text": "In",
+"type": "word",
+"start": 9.72,
+"end": 9.76
+},
+{
+"text": "the",
+"type": "word",
+"start": 9.84,
+"end": 9.92
+},
+{
+"text": "end,",
+"type": "word",
+"start": 10,
+"end": 10.4
+},
+{
+"text": "the",
+"type": "word",
+"start": 10.48,
+"end": 10.52
+},
+{
+"text": "French",
+"type": "word",
+"start": 10.56,
+"end": 10.88
+},
+{
+"text": "cancelled",
+"type": "word",
+"start": 11.08,
+"end": 11.28
+},
+{
+"text": "the",
+"type": "word",
+"start": 11.32,
+"end": 11.36
+},
+{
+"text": "bounty,",
+"type": "word",
+"start": 11.4,
+"end": 11.92
+},
+{
+"text": "because",
+"type": "word",
+"start": 12.04,
+"end": 12.16
+},
+{
+"text": "it",
+"type": "word",
+"start": 12.2,
+"end": 12.24
+},
+{
+"text": "was",
+"type": "word",
+"start": 12.32,
+"end": 12.4
+},
+{
+"text": "making",
+"type": "word",
+"start": 12.52,
+"end": 12.64
+},
+{
+"text": "the",
+"type": "word",
+"start": 12.72,
+"end": 12.8
+},
+{
+"text": "problem",
+"type": "word",
+"start": 13,
+"end": 13.2
+},
+{
+"text": "worse.",
+"type": "word",
+"start": 13.28,
+"end": 14.08
+},
+{
+"text": "They",
+"type": "word",
+"start": 14.16,
+"end": 14.24
+},
+{
+"text": "wanted",
+"type": "word",
+"start": 14.4,
+"end": 14.56
+},
+{
+"text": "fewer",
+"type": "word",
+"start": 14.68,
+"end": 14.88
+},
+{
+"text": "rats,",
+"type": "word",
+"start": 14.96,
+"end": 15.52
+},
+{
+"text": "and",
+"type": "word",
+"start": 15.56,
+"end": 15.6
+},
+{
+"text": "they",
+"type": "word",
+"start": 15.68,
+"end": 15.76
+},
+{
+"text": "paid",
+"type": "word",
+"start": 15.84,
+"end": 16.08
+},
+{
+"text": "people",
+"type": "word",
+"start": 16.24,
+"end": 16.4
+},
+{
+"text": "to",
+"type": "word",
+"start": 16.48,
+"end": 16.56
+},
+{
+"text": "make",
+"type": "word",
+"start": 16.64,
+"end": 16.72
+},
+{
+"text": "more.",
+"type": "word",
+"start": 16.8,
+"end": 17.36
+}
+]

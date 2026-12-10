@@ -1,0 +1,24 @@
+# Track B props, same dimensions as blender/kit/props.py (chair, table) plus a book and a cereal box. Z-up, metres. Colours are the kit's linear values converted to sRGB (Forma treats color= as sRGB).
+chair_seat = box(0.42, 0.42, 0.04, at=(0, 0, 0.43)) | bevel(all, 0.005) | subsurf(levels=2, crease=true) | mat("chair_wood", color=(0.7674, 0.6343, 0.4845), roughness=0.6) | group("chair")
+chair_legs = box(0.04, 0.04, 0.41) | bevel(all, 0.005) | mat("chair_wood", color=(0.7674, 0.6343, 0.4845), roughness=0.6)
+chair_leg = inst(chair_legs, at=[(-0.18, -0.18, 0.205), (0.18, -0.18, 0.205), (-0.18, 0.18, 0.205), (0.18, 0.18, 0.205)], group="chair", name="chair_leg")
+del("chair_legs")
+chair_postL = box(0.04, 0.04, 0.5, at=(-0.18, 0.19, 0.7)) | bevel(all, 0.005) | mat("chair_wood", color=(0.7674, 0.6343, 0.4845), roughness=0.6) | group("chair")
+chair_postR = box(0.04, 0.04, 0.5, at=(0.18, 0.19, 0.7)) | bevel(all, 0.005) | mat("chair_wood", color=(0.7674, 0.6343, 0.4845), roughness=0.6) | group("chair")
+chair_back = box(0.38, 0.03, 0.14, at=(0, 0.19, 0.86)) | bevel(all, 0.005) | mat("chair_wood", color=(0.7674, 0.6343, 0.4845), roughness=0.6) | group("chair")
+chair_back2 = box(0.38, 0.03, 0.1, at=(0, 0.19, 0.66)) | bevel(all, 0.005) | mat("chair_wood", color=(0.7674, 0.6343, 0.4845), roughness=0.6) | group("chair")
+
+table_top = box(1.5, 0.9, 0.05, at=(1.4, 0, 0.725)) | bevel(all, 0.006) | subsurf(levels=2, crease=true) | mat("table_wood", color=(0.7354, 0.6097, 0.4845), roughness=0.55) | group("table")
+_tleg = box(0.07, 0.07, 0.7) | bevel(all, 0.008) | mat("table_wood", color=(0.7354, 0.6097, 0.4845), roughness=0.55)
+table_leg = inst(_tleg, at=[(0.73, -0.38, 0.35), (2.07, -0.38, 0.35), (0.73, 0.38, 0.35), (2.07, 0.38, 0.35)], group="table", name="table_leg")
+
+# hardback book on the table: cover shell (boolean cut leaves the page block recess) + cream page block
+book_cover = box(0.24, 0.17, 0.035, at=(1.2, 0, 0.7675)) | cut(box(0.23, 0.17, 0.025, at=(1.205, -0.01, 0.7675))) | bevel(sharp, 0.002) | mat("book_cover", color=(0.9593, 0.6944, 0.3811), roughness=0.5) | group("book")
+book_pages = box(0.225, 0.155, 0.024, at=(1.2055, -0.005, 0.7675)) | mat("book_pages", color=(0.9867, 0.9686, 0.9063), roughness=0.8) | group("book")
+
+# cereal box lying on its side, open end (-Y) hollowed with shell
+cereal = box(0.2, 0.3, 0.07, at=(1.7, 0.1, 0.785)) | mat("cereal", color=(0.9777, 0.8808, 0.4236), roughness=0.6) | group("cereal")
+cereal_hole = box(0.18, 0.005, 0.05, at=(1.7, -0.0525, 0.785)) | mat("cereal_dark", color=(0.3811, 0.3133, 0.2478), roughness=0.9) | group("cereal")
+
+# floor for the test shot (not a kit prop)
+p_floor = box(4, 4, 0.2, at=(1, 0, -0.1)) | mat("p_floor", color=(0.6795, 0.6795, 0.6795), roughness=0.8) | group("floor")

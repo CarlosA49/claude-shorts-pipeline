@@ -1,0 +1,116 @@
+{
+ "name": "golf",
+ "recorded": "2026-12-04",
+ "purpose": "regression baseline before the Foundation refactor",
+ "files": {
+  "out/golf/golf_final.mp4": {
+   "sha256": "6c53d168b0b3298313f04ed9e76c4c93f51737ca7d8b9c71c8d5b83b073900fd",
+   "bytes": 81045469,
+   "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1440,
+      "height": 2560,
+      "r_frame_rate": "30/1",
+      "nb_frames": "1938",
+      "side_data_list": [
+       {}
+      ]
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "3030"
+     }
+    ],
+    "format": {
+     "duration": "64.600000"
+    }
+   }
+  },
+  "out/golf/video.mp4": {
+   "sha256": "9de6285b12519a988248daba578aedd7f382b6054e8f1461ee69cfd068aa01d0",
+   "bytes": 81029635,
+   "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1440,
+      "height": 2560,
+      "r_frame_rate": "30/1",
+      "nb_frames": "1938",
+      "side_data_list": [
+       {}
+      ]
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "3031"
+     }
+    ],
+    "format": {
+     "duration": "64.661333"
+    }
+   }
+  },
+  "productions/golf-ball-dents/audio/mix.wav": {
+   "sha256": "0fe56dbf1f1a8f4fd3814b4778446f816e39a1029e9662cd721d26e8eb9db6ec",
+   "bytes": 18604844,
+   "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "pcm_s24le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "64.600000"
+    }
+   }
+  },
+  "productions/golf-ball-dents/voice/voice.wav": {
+   "sha256": "454f319de622745bb7e82cc44cd53b0ad4d4ca46f8dcdcc6828317898d978384",
+   "bytes": 6202160,
+   "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "pcm_s16le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "64.605021"
+    }
+   }
+  },
+  "productions/golf-ball-dents/voice/words.json": {
+   "sha256": "92287e3eb63befc1f5dc9dc2c10612f2a0eaa05ca7fd7416c851820038c2c0fb",
+   "bytes": 9698,
+   "probe": {}
+  }
+ }
+}

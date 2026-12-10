@@ -1,0 +1,37 @@
+[
+ {
+  "segment": "seg1_hook",
+  "key": "65ba8bdb40260610",
+  "generation_id": "N2VAuLRVNbf5Jxn0xEek",
+  "credits": 618,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg2_guns",
+  "key": "14072e3d7209d904",
+  "generation_id": "a6ds6HmowFeAW0eLs03j",
+  "credits": 488,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_retreat",
+  "key": "05392156695ce5b1",
+  "generation_id": "0u61CKxBBL2sizEKyL1o",
+  "credits": 366,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg4_second",
+  "key": "5aea6ac36a40c5ae",
+  "generation_id": "eirjue4KA8ARRVQH8r5T",
+  "credits": 526,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg5_payoff",
+  "key": "d4cdf940258c33c1",
+  "generation_id": "BEubjKk9QXkqt9fYJwdn",
+  "credits": 488,
+  "takes_generated": 2
+ }
+]

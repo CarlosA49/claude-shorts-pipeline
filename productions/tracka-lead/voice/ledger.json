@@ -1,0 +1,37 @@
+[
+ {
+  "segment": "seg1_hook",
+  "key": "aeb10119a28388bf",
+  "generation_id": "C9zfcSc5Fhg3oS2XBi4E",
+  "credits": 584,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg2_clean",
+  "key": "4281b6c93467a094",
+  "generation_id": "5HOgc50xoZ5U1SgP3IJ5",
+  "credits": 562,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_trail",
+  "key": "f66cf38accbf57e1",
+  "generation_id": "AEmDMFQ60zv8pwqJ9ida",
+  "credits": 476,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg4_fight",
+  "key": "c41ed187f63e4bdd",
+  "generation_id": "fqMZEYHsUxDkbv5kIXDg",
+  "credits": 414,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg5_payoff",
+  "key": "158cb58a93b71316",
+  "generation_id": "1bGK1nvzGUa2xrybVsLP",
+  "credits": 208,
+  "takes_generated": 2
+ }
+]

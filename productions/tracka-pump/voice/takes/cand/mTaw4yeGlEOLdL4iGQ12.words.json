@@ -1,0 +1,182 @@
+[
+{
+"text": "Not",
+"type": "word",
+"start": 0,
+"end": 0.24
+},
+{
+"text": "one",
+"type": "word",
+"start": 0.48,
+"end": 0.56
+},
+{
+"text": "of",
+"type": "word",
+"start": 0.64,
+"end": 0.72
+},
+{
+"text": "them",
+"type": "word",
+"start": 0.8,
+"end": 0.88
+},
+{
+"text": "caught",
+"type": "word",
+"start": 0.96,
+"end": 1.12
+},
+{
+"text": "cholera.",
+"type": "word",
+"start": 1.2,
+"end": 1.88
+},
+{
+"text": "They",
+"type": "word",
+"start": 2.08,
+"end": 2.16
+},
+{
+"text": "got",
+"type": "word",
+"start": 2.24,
+"end": 2.32
+},
+{
+"text": "a",
+"type": "word",
+"start": 2.36,
+"end": 2.4
+},
+{
+"text": "daily",
+"type": "word",
+"start": 2.48,
+"end": 2.72
+},
+{
+"text": "allowance",
+"type": "word",
+"start": 2.84,
+"end": 3.12
+},
+{
+"text": "of",
+"type": "word",
+"start": 3.2,
+"end": 3.28
+},
+{
+"text": "beer",
+"type": "word",
+"start": 3.36,
+"end": 3.76
+},
+{
+"text": "and",
+"type": "word",
+"start": 3.88,
+"end": 4
+},
+{
+"text": "seldom",
+"type": "word",
+"start": 4.16,
+"end": 4.48
+},
+{
+"text": "drank",
+"type": "word",
+"start": 4.56,
+"end": 4.8
+},
+{
+"text": "from",
+"type": "word",
+"start": 4.88,
+"end": 4.96
+},
+{
+"text": "the",
+"type": "word",
+"start": 5,
+"end": 5.04
+},
+{
+"text": "pump.",
+"type": "word",
+"start": 5.12,
+"end": 5.64
+},
+{
+"text": "While",
+"type": "word",
+"start": 5.84,
+"end": 5.92
+},
+{
+"text": "their",
+"type": "word",
+"start": 6,
+"end": 6.08
+},
+{
+"text": "neighbours",
+"type": "word",
+"start": 6.16,
+"end": 6.48
+},
+{
+"text": "drank",
+"type": "word",
+"start": 6.52,
+"end": 6.72
+},
+{
+"text": "the",
+"type": "word",
+"start": 6.76,
+"end": 6.8
+},
+{
+"text": "water,",
+"type": "word",
+"start": 6.88,
+"end": 7.52
+},
+{
+"text": "the",
+"type": "word",
+"start": 7.56,
+"end": 7.6
+},
+{
+"text": "brewery",
+"type": "word",
+"start": 7.68,
+"end": 8.08
+},
+{
+"text": "workers",
+"type": "word",
+"start": 8.32,
+"end": 8.56
+},
+{
+"text": "drank",
+"type": "word",
+"start": 8.64,
+"end": 8.88
+},
+{
+"text": "beer.",
+"type": "word",
+"start": 8.96,
+"end": 9.6
+}
+]

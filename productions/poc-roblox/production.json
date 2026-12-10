@@ -1,0 +1,28 @@
+{
+ "slug": "poc-roblox",
+ "title": "PoC: Shoe Size (blocky-avatar workflow proof of concept)",
+ "preset": "roblox3d",
+ "out": "out/poc-roblox/r30",
+ "vars": {
+  "comp": "PocRoblox30",
+  "comp_fps": "30",
+  "public_dir": "poc-roblox",
+  "frames": "375",
+  "width": "1080",
+  "height": "1920",
+  "audio_script": "{prod}/audio/poc_audio.py",
+  "shots_json": "{prod}/shots_30.json",
+  "allowed_pops": "[251, 252]"
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  },
+  "critique": {
+   "skip": true
+  }
+ }
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "segment": "seg1_hook",
+  "key": "dca00b5c4574b3f1",
+  "generation_id": "TfzJHKj1E7Gn7xG1WFmR",
+  "credits": 614,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg2_engines",
+  "key": "ca009b358c6c2632",
+  "generation_id": "4ds5bZftwp6zX79agomh",
+  "credits": 492,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_luck",
+  "key": "deab3115500e6db5",
+  "generation_id": "r5bD4DEtOT1kZP5nAFD9",
+  "credits": 304,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg4_slip",
+  "key": "7968d66903957ddc",
+  "generation_id": "4TiF5CNIrHzkN1c1k7hg",
+  "credits": 474,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg5_payoff",
+  "key": "cf15185566f9a6f3",
+  "generation_id": "1yy4bw3R8gZCmUPiBJSG",
+  "credits": 520,
+  "takes_generated": 2
+ }
+]

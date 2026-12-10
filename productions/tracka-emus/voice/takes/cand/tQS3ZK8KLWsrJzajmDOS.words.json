@@ -1,0 +1,308 @@
+[
+{
+"text": "Australia",
+"type": "word",
+"start": 0,
+"end": 0.56
+},
+{
+"text": "sent",
+"type": "word",
+"start": 0.68,
+"end": 0.8
+},
+{
+"text": "soldiers",
+"type": "word",
+"start": 0.88,
+"end": 1.28
+},
+{
+"text": "with",
+"type": "word",
+"start": 1.36,
+"end": 1.44
+},
+{
+"text": "machine",
+"type": "word",
+"start": 1.68,
+"end": 1.92
+},
+{
+"text": "guns",
+"type": "word",
+"start": 2,
+"end": 2.32
+},
+{
+"text": "to",
+"type": "word",
+"start": 2.4,
+"end": 2.48
+},
+{
+"text": "fight",
+"type": "word",
+"start": 2.6,
+"end": 2.72
+},
+{
+"text": "twenty",
+"type": "word",
+"start": 2.8,
+"end": 3.12
+},
+{
+"text": "thousand",
+"type": "word",
+"start": 3.36,
+"end": 3.76
+},
+{
+"text": "emus,",
+"type": "word",
+"start": 3.84,
+"end": 4.64
+},
+{
+"text": "and",
+"type": "word",
+"start": 4.72,
+"end": 4.88
+},
+{
+"text": "lost.",
+"type": "word",
+"start": 4.96,
+"end": 5.72
+},
+{
+"text": "In",
+"type": "word",
+"start": 6,
+"end": 6.08
+},
+{
+"text": "1932,",
+"type": "word",
+"start": 6.12,
+"end": 7.2
+},
+{
+"text": "out",
+"type": "word",
+"start": 7.28,
+"end": 7.36
+},
+{
+"text": "in",
+"type": "word",
+"start": 7.44,
+"end": 7.52
+},
+{
+"text": "Western",
+"type": "word",
+"start": 7.6,
+"end": 7.92
+},
+{
+"text": "Australia,",
+"type": "word",
+"start": 8.2,
+"end": 8.8
+},
+{
+"text": "veterans",
+"type": "word",
+"start": 8.88,
+"end": 9.28
+},
+{
+"text": "had",
+"type": "word",
+"start": 9.32,
+"end": 9.36
+},
+{
+"text": "been",
+"type": "word",
+"start": 9.44,
+"end": 9.52
+},
+{
+"text": "given",
+"type": "word",
+"start": 9.64,
+"end": 9.76
+},
+{
+"text": "farms",
+"type": "word",
+"start": 9.92,
+"end": 10.24
+},
+{
+"text": "to",
+"type": "word",
+"start": 10.32,
+"end": 10.4
+},
+{
+"text": "grow",
+"type": "word",
+"start": 10.52,
+"end": 10.64
+},
+{
+"text": "wheat,",
+"type": "word",
+"start": 10.68,
+"end": 11.2
+},
+{
+"text": "and",
+"type": "word",
+"start": 11.28,
+"end": 11.36
+},
+{
+"text": "prices",
+"type": "word",
+"start": 11.56,
+"end": 11.76
+},
+{
+"text": "were",
+"type": "word",
+"start": 11.88,
+"end": 12
+},
+{
+"text": "falling.",
+"type": "word",
+"start": 12.12,
+"end": 12.88
+},
+{
+"text": "Then",
+"type": "word",
+"start": 13.08,
+"end": 13.28
+},
+{
+"text": "the",
+"type": "word",
+"start": 13.36,
+"end": 13.44
+},
+{
+"text": "emus",
+"type": "word",
+"start": 13.52,
+"end": 13.84
+},
+{
+"text": "arrived,",
+"type": "word",
+"start": 13.92,
+"end": 14.56
+},
+{
+"text": "trampling",
+"type": "word",
+"start": 14.64,
+"end": 15.12
+},
+{
+"text": "crops",
+"type": "word",
+"start": 15.16,
+"end": 15.52
+},
+{
+"text": "and",
+"type": "word",
+"start": 15.64,
+"end": 15.76
+},
+{
+"text": "flattening",
+"type": "word",
+"start": 15.8,
+"end": 16.24
+},
+{
+"text": "fences,",
+"type": "word",
+"start": 16.28,
+"end": 17.12
+},
+{
+"text": "so",
+"type": "word",
+"start": 17.2,
+"end": 17.28
+},
+{
+"text": "the",
+"type": "word",
+"start": 17.32,
+"end": 17.36
+},
+{
+"text": "farmers",
+"type": "word",
+"start": 17.44,
+"end": 17.76
+},
+{
+"text": "asked",
+"type": "word",
+"start": 17.84,
+"end": 17.96
+},
+{
+"text": "the",
+"type": "word",
+"start": 18,
+"end": 18.08
+},
+{
+"text": "government",
+"type": "word",
+"start": 18.28,
+"end": 18.48
+},
+{
+"text": "for",
+"type": "word",
+"start": 18.56,
+"end": 18.72
+},
+{
+"text": "help",
+"type": "word",
+"start": 18.84,
+"end": 18.96
+},
+{
+"text": "from",
+"type": "word",
+"start": 19.04,
+"end": 19.12
+},
+{
+"text": "the",
+"type": "word",
+"start": 19.16,
+"end": 19.2
+},
+{
+"text": "army.",
+"type": "word",
+"start": 19.28,
+"end": 19.84
+}
+]

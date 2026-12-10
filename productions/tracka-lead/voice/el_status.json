@@ -1,0 +1,2412 @@
+{
+ "flow_id": "6ktvH8HuNuH6BvfCHlSS",
+ "note": "Merged from two creative_get_flow_run_status polls (10 sessions); fields trimmed to what tools/el_takes.py uses.",
+ "all_completed": true,
+ "has_failures": false,
+ "session_ids": [
+  "BLVyzCIWtQRkDLF0fC2T",
+  "YTw7Fx37zrYmdNg1zGIQ",
+  "B4dRAWnpmAnAanwAZ5Vy",
+  "dKA9YoZNO3w1CgquiYgi",
+  "gLTz0aIhPfnqSxJ9YNKF",
+  "GCAgiJ0VjYIZZqEPn24z",
+  "RdW65wbSvwiuDGrOc8TN",
+  "Ud0DauFFgbAbrUdD7mBQ",
+  "5Dsg3PQPJUHEYNMKuWEI",
+  "K0NG9n8bDMHptZAKRGRN"
+ ],
+ "generations": [
+  {
+   "id": "kNvgolx51j3oTpFP6bFj",
+   "status": "completed",
+   "price": {
+    "credits": 292
+   }
+  },
+  {
+   "id": "C9zfcSc5Fhg3oS2XBi4E",
+   "status": "completed",
+   "price": {
+    "credits": 292
+   }
+  },
+  {
+   "id": "ci5thMSd1sp7vDduX6XS",
+   "status": "completed",
+   "price": {
+    "credits": 281
+   }
+  },
+  {
+   "id": "5HOgc50xoZ5U1SgP3IJ5",
+   "status": "completed",
+   "price": {
+    "credits": 281
+   }
+  },
+  {
+   "id": "AEmDMFQ60zv8pwqJ9ida",
+   "status": "completed",
+   "price": {
+    "credits": 238
+   }
+  },
+  {
+   "id": "fI6ITlnSwa3OCwwNMERT",
+   "status": "completed",
+   "price": {
+    "credits": 238
+   }
+  },
+  {
+   "id": "fqMZEYHsUxDkbv5kIXDg",
+   "status": "completed",
+   "price": {
+    "credits": 207
+   }
+  },
+  {
+   "id": "1ap8yheXFM4WaMFFsXGT",
+   "status": "completed",
+   "price": {
+    "credits": 207
+   }
+  },
+  {
+   "id": "m0jGsRWBxf6K02oZmYcV",
+   "status": "completed",
+   "price": {
+    "credits": 104
+   }
+  },
+  {
+   "id": "1bGK1nvzGUa2xrybVsLP",
+   "status": "completed",
+   "price": {
+    "credits": 104
+   }
+  }
+ ],
+ "media": [
+  {
+   "generation_id": "kNvgolx51j3oTpFP6bFj",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/BLVyzCIWtQRkDLF0fC2T/kNvgolx51j3oTpFP6bFj/content.mp3?<redacted>",
+   "prompt": "He set out to measure the age of the Earth, and found lead in everything instead. His clock was the lead inside a meteorite. But his samples kept coming out wrong, loaded with far too much lead, because the lead was getting in from the air around him. Like weighing a feather in a flour mill.",
+   "duration_secs": 16,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.12
+    },
+    {
+     "text": "set",
+     "start": 0.16,
+     "end": 0.36
+    },
+    {
+     "text": "out",
+     "start": 0.4,
+     "end": 0.533
+    },
+    {
+     "text": "to",
+     "start": 0.56,
+     "end": 0.68
+    },
+    {
+     "text": "measure",
+     "start": 0.72,
+     "end": 0.943
+    },
+    {
+     "text": "the",
+     "start": 0.96,
+     "end": 1.093
+    },
+    {
+     "text": "age",
+     "start": 1.12,
+     "end": 1.36
+    },
+    {
+     "text": "of",
+     "start": 1.44,
+     "end": 1.52
+    },
+    {
+     "text": "the",
+     "start": 1.56,
+     "end": 1.6
+    },
+    {
+     "text": "Earth,",
+     "start": 1.68,
+     "end": 2.24
+    },
+    {
+     "text": "and",
+     "start": 2.28,
+     "end": 2.32
+    },
+    {
+     "text": "found",
+     "start": 2.4,
+     "end": 2.64
+    },
+    {
+     "text": "lead",
+     "start": 2.72,
+     "end": 3.04
+    },
+    {
+     "text": "in",
+     "start": 3.12,
+     "end": 3.2
+    },
+    {
+     "text": "everything",
+     "start": 3.36,
+     "end": 3.76
+    },
+    {
+     "text": "instead.",
+     "start": 4.04,
+     "end": 4.52
+    },
+    {
+     "text": "His",
+     "start": 4.72,
+     "end": 4.88
+    },
+    {
+     "text": "clock",
+     "start": 4.96,
+     "end": 5.28
+    },
+    {
+     "text": "was",
+     "start": 5.36,
+     "end": 5.44
+    },
+    {
+     "text": "the",
+     "start": 5.52,
+     "end": 5.6
+    },
+    {
+     "text": "lead",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "text": "inside",
+     "start": 6.08,
+     "end": 6.24
+    },
+    {
+     "text": "a",
+     "start": 6.28,
+     "end": 6.32
+    },
+    {
+     "text": "meteorite.",
+     "start": 6.4,
+     "end": 7.04
+    },
+    {
+     "text": "But",
+     "start": 7.44,
+     "end": 7.52
+    },
+    {
+     "text": "his",
+     "start": 7.6,
+     "end": 7.68
+    },
+    {
+     "text": "samples",
+     "start": 7.88,
+     "end": 8.08
+    },
+    {
+     "text": "kept",
+     "start": 8.16,
+     "end": 8.32
+    },
+    {
+     "text": "coming",
+     "start": 8.4,
+     "end": 8.56
+    },
+    {
+     "text": "out",
+     "start": 8.64,
+     "end": 8.72
+    },
+    {
+     "text": "wrong,",
+     "start": 8.8,
+     "end": 9.44
+    },
+    {
+     "text": "loaded",
+     "start": 9.52,
+     "end": 9.76
+    },
+    {
+     "text": "with",
+     "start": 9.84,
+     "end": 9.92
+    },
+    {
+     "text": "far",
+     "start": 10.08,
+     "end": 10.32
+    },
+    {
+     "text": "too",
+     "start": 10.4,
+     "end": 10.48
+    },
+    {
+     "text": "much",
+     "start": 10.56,
+     "end": 10.72
+    },
+    {
+     "text": "lead,",
+     "start": 10.8,
+     "end": 11.28
+    },
+    {
+     "text": "because",
+     "start": 11.4,
+     "end": 11.52
+    },
+    {
+     "text": "the",
+     "start": 11.56,
+     "end": 11.6
+    },
+    {
+     "text": "lead",
+     "start": 11.68,
+     "end": 11.92
+    },
+    {
+     "text": "was",
+     "start": 12,
+     "end": 12.08
+    },
+    {
+     "text": "getting",
+     "start": 12.2,
+     "end": 12.32
+    },
+    {
+     "text": "in",
+     "start": 12.4,
+     "end": 12.48
+    },
+    {
+     "text": "from",
+     "start": 12.56,
+     "end": 12.64
+    },
+    {
+     "text": "the",
+     "start": 12.68,
+     "end": 12.72
+    },
+    {
+     "text": "air",
+     "start": 12.8,
+     "end": 12.96
+    },
+    {
+     "text": "around",
+     "start": 13.16,
+     "end": 13.36
+    },
+    {
+     "text": "him.",
+     "start": 13.48,
+     "end": 13.76
+    },
+    {
+     "text": "Like",
+     "start": 13.92,
+     "end": 14.08
+    },
+    {
+     "text": "weighing",
+     "start": 14.16,
+     "end": 14.32
+    },
+    {
+     "text": "a",
+     "start": 14.4,
+     "end": 14.48
+    },
+    {
+     "text": "feather",
+     "start": 14.56,
+     "end": 14.88
+    },
+    {
+     "text": "in",
+     "start": 14.92,
+     "end": 14.96
+    },
+    {
+     "text": "a",
+     "start": 15.04,
+     "end": 15.12
+    },
+    {
+     "text": "flour",
+     "start": 15.2,
+     "end": 15.52
+    },
+    {
+     "text": "mill.",
+     "start": 15.64,
+     "end": 16.08
+    }
+   ]
+  },
+  {
+   "generation_id": "C9zfcSc5Fhg3oS2XBi4E",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/YTw7Fx37zrYmdNg1zGIQ/C9zfcSc5Fhg3oS2XBi4E/content.mp3?<redacted>",
+   "prompt": "He set out to measure the age of the Earth, and found lead in everything instead. His clock was the lead inside a meteorite. But his samples kept coming out wrong, loaded with far too much lead, because the lead was getting in from the air around him. Like weighing a feather in a flour mill.",
+   "duration_secs": 15.84,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.12
+    },
+    {
+     "text": "set",
+     "start": 0.16,
+     "end": 0.293
+    },
+    {
+     "text": "out",
+     "start": 0.32,
+     "end": 0.453
+    },
+    {
+     "text": "to",
+     "start": 0.48,
+     "end": 0.6
+    },
+    {
+     "text": "measure",
+     "start": 0.64,
+     "end": 0.863
+    },
+    {
+     "text": "the",
+     "start": 0.88,
+     "end": 1.013
+    },
+    {
+     "text": "age",
+     "start": 1.04,
+     "end": 1.28
+    },
+    {
+     "text": "of",
+     "start": 1.32,
+     "end": 1.36
+    },
+    {
+     "text": "the",
+     "start": 1.4,
+     "end": 1.44
+    },
+    {
+     "text": "Earth,",
+     "start": 1.6,
+     "end": 2.08
+    },
+    {
+     "text": "and",
+     "start": 2.12,
+     "end": 2.16
+    },
+    {
+     "text": "found",
+     "start": 2.24,
+     "end": 2.48
+    },
+    {
+     "text": "lead",
+     "start": 2.64,
+     "end": 2.88
+    },
+    {
+     "text": "in",
+     "start": 2.96,
+     "end": 3.12
+    },
+    {
+     "text": "everything",
+     "start": 3.2,
+     "end": 3.6
+    },
+    {
+     "text": "instead.",
+     "start": 3.88,
+     "end": 4.48
+    },
+    {
+     "text": "His",
+     "start": 4.6,
+     "end": 4.72
+    },
+    {
+     "text": "clock",
+     "start": 4.88,
+     "end": 5.04
+    },
+    {
+     "text": "was",
+     "start": 5.12,
+     "end": 5.28
+    },
+    {
+     "text": "the",
+     "start": 5.36,
+     "end": 5.44
+    },
+    {
+     "text": "lead",
+     "start": 5.56,
+     "end": 5.68
+    },
+    {
+     "text": "inside",
+     "start": 5.84,
+     "end": 6
+    },
+    {
+     "text": "a",
+     "start": 6.08,
+     "end": 6.16
+    },
+    {
+     "text": "meteorite.",
+     "start": 6.36,
+     "end": 7.12
+    },
+    {
+     "text": "But",
+     "start": 7.16,
+     "end": 7.2
+    },
+    {
+     "text": "his",
+     "start": 7.28,
+     "end": 7.36
+    },
+    {
+     "text": "samples",
+     "start": 7.44,
+     "end": 7.84
+    },
+    {
+     "text": "kept",
+     "start": 7.96,
+     "end": 8.08
+    },
+    {
+     "text": "coming",
+     "start": 8.2,
+     "end": 8.32
+    },
+    {
+     "text": "out",
+     "start": 8.44,
+     "end": 8.56
+    },
+    {
+     "text": "wrong,",
+     "start": 8.76,
+     "end": 9.2
+    },
+    {
+     "text": "loaded",
+     "start": 9.28,
+     "end": 9.52
+    },
+    {
+     "text": "with",
+     "start": 9.64,
+     "end": 9.76
+    },
+    {
+     "text": "far",
+     "start": 9.84,
+     "end": 10.08
+    },
+    {
+     "text": "too",
+     "start": 10.16,
+     "end": 10.24
+    },
+    {
+     "text": "much",
+     "start": 10.32,
+     "end": 10.4
+    },
+    {
+     "text": "lead,",
+     "start": 10.48,
+     "end": 11.04
+    },
+    {
+     "text": "because",
+     "start": 11.16,
+     "end": 11.28
+    },
+    {
+     "text": "the",
+     "start": 11.36,
+     "end": 11.44
+    },
+    {
+     "text": "lead",
+     "start": 11.52,
+     "end": 11.76
+    },
+    {
+     "text": "was",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "text": "getting",
+     "start": 12,
+     "end": 12.16
+    },
+    {
+     "text": "in",
+     "start": 12.24,
+     "end": 12.4
+    },
+    {
+     "text": "from",
+     "start": 12.44,
+     "end": 12.48
+    },
+    {
+     "text": "the",
+     "start": 12.56,
+     "end": 12.64
+    },
+    {
+     "text": "air",
+     "start": 12.72,
+     "end": 12.8
+    },
+    {
+     "text": "around",
+     "start": 12.88,
+     "end": 13.2
+    },
+    {
+     "text": "him.",
+     "start": 13.28,
+     "end": 13.84
+    },
+    {
+     "text": "Like",
+     "start": 13.92,
+     "end": 14
+    },
+    {
+     "text": "weighing",
+     "start": 14.08,
+     "end": 14.24
+    },
+    {
+     "text": "a",
+     "start": 14.32,
+     "end": 14.48
+    },
+    {
+     "text": "feather",
+     "start": 14.52,
+     "end": 14.8
+    },
+    {
+     "text": "in",
+     "start": 14.84,
+     "end": 14.88
+    },
+    {
+     "text": "a",
+     "start": 14.96,
+     "end": 15.04
+    },
+    {
+     "text": "flour",
+     "start": 15.08,
+     "end": 15.36
+    },
+    {
+     "text": "mill.",
+     "start": 15.44,
+     "end": 15.92
+    }
+   ]
+  },
+  {
+   "generation_id": "ci5thMSd1sp7vDduX6XS",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/B4dRAWnpmAnAanwAZ5Vy/ci5thMSd1sp7vDduX6XS/content.mp3?<redacted>",
+   "prompt": "So he built one of the first clean rooms, and even distilled his own chemicals. It worked. The Earth, he showed, is about four point five five billion years old, a number that still stands. But he could not let it go. If lead was ruining his samples, where had all of it come from?",
+   "duration_secs": 16.8,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "So",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "he",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "text": "built",
+     "start": 0.44,
+     "end": 0.56
+    },
+    {
+     "text": "one",
+     "start": 0.6,
+     "end": 0.64
+    },
+    {
+     "text": "of",
+     "start": 0.72,
+     "end": 0.76
+    },
+    {
+     "text": "the",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "text": "first",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "text": "clean",
+     "start": 1.36,
+     "end": 1.68
+    },
+    {
+     "text": "rooms,",
+     "start": 1.88,
+     "end": 2.24
+    },
+    {
+     "text": "and",
+     "start": 2.32,
+     "end": 2.4
+    },
+    {
+     "text": "even",
+     "start": 2.52,
+     "end": 2.64
+    },
+    {
+     "text": "distilled",
+     "start": 2.8,
+     "end": 3.12
+    },
+    {
+     "text": "his",
+     "start": 3.24,
+     "end": 3.36
+    },
+    {
+     "text": "own",
+     "start": 3.48,
+     "end": 3.6
+    },
+    {
+     "text": "chemicals.",
+     "start": 3.84,
+     "end": 4.64
+    },
+    {
+     "text": "It",
+     "start": 4.72,
+     "end": 4.8
+    },
+    {
+     "text": "worked.",
+     "start": 5,
+     "end": 5.6
+    },
+    {
+     "text": "The",
+     "start": 5.68,
+     "end": 5.76
+    },
+    {
+     "text": "Earth,",
+     "start": 5.92,
+     "end": 6.12
+    },
+    {
+     "text": "he",
+     "start": 6.16,
+     "end": 6.32
+    },
+    {
+     "text": "showed,",
+     "start": 6.44,
+     "end": 6.8
+    },
+    {
+     "text": "is",
+     "start": 6.84,
+     "end": 6.88
+    },
+    {
+     "text": "about",
+     "start": 6.96,
+     "end": 7.2
+    },
+    {
+     "text": "four",
+     "start": 7.28,
+     "end": 7.36
+    },
+    {
+     "text": "point",
+     "start": 7.52,
+     "end": 7.84
+    },
+    {
+     "text": "five",
+     "start": 7.92,
+     "end": 8
+    },
+    {
+     "text": "five",
+     "start": 8.16,
+     "end": 8.4
+    },
+    {
+     "text": "billion",
+     "start": 8.64,
+     "end": 8.96
+    },
+    {
+     "text": "years",
+     "start": 9.04,
+     "end": 9.28
+    },
+    {
+     "text": "old,",
+     "start": 9.4,
+     "end": 9.76
+    },
+    {
+     "text": "a",
+     "start": 9.84,
+     "end": 9.92
+    },
+    {
+     "text": "number",
+     "start": 10.04,
+     "end": 10.16
+    },
+    {
+     "text": "that",
+     "start": 10.28,
+     "end": 10.4
+    },
+    {
+     "text": "still",
+     "start": 10.48,
+     "end": 10.64
+    },
+    {
+     "text": "stands.",
+     "start": 10.72,
+     "end": 11.6
+    },
+    {
+     "text": "But",
+     "start": 11.64,
+     "end": 11.68
+    },
+    {
+     "text": "he",
+     "start": 11.76,
+     "end": 11.84
+    },
+    {
+     "text": "could",
+     "start": 11.96,
+     "end": 12.08
+    },
+    {
+     "text": "not",
+     "start": 12.2,
+     "end": 12.32
+    },
+    {
+     "text": "let",
+     "start": 12.4,
+     "end": 12.48
+    },
+    {
+     "text": "it",
+     "start": 12.56,
+     "end": 12.64
+    },
+    {
+     "text": "go.",
+     "start": 12.8,
+     "end": 13.36
+    },
+    {
+     "text": "If",
+     "start": 13.44,
+     "end": 13.52
+    },
+    {
+     "text": "lead",
+     "start": 13.6,
+     "end": 13.76
+    },
+    {
+     "text": "was",
+     "start": 13.84,
+     "end": 14
+    },
+    {
+     "text": "ruining",
+     "start": 14.08,
+     "end": 14.32
+    },
+    {
+     "text": "his",
+     "start": 14.44,
+     "end": 14.56
+    },
+    {
+     "text": "samples,",
+     "start": 14.84,
+     "end": 15.36
+    },
+    {
+     "text": "where",
+     "start": 15.44,
+     "end": 15.6
+    },
+    {
+     "text": "had",
+     "start": 15.68,
+     "end": 15.76
+    },
+    {
+     "text": "all",
+     "start": 15.8,
+     "end": 15.84
+    },
+    {
+     "text": "of",
+     "start": 15.92,
+     "end": 15.96
+    },
+    {
+     "text": "it",
+     "start": 16,
+     "end": 16.08
+    },
+    {
+     "text": "come",
+     "start": 16.16,
+     "end": 16.32
+    },
+    {
+     "text": "from?",
+     "start": 16.4,
+     "end": 16.88
+    }
+   ]
+  },
+  {
+   "generation_id": "5HOgc50xoZ5U1SgP3IJ5",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/dKA9YoZNO3w1CgquiYgi/5HOgc50xoZ5U1SgP3IJ5/content.mp3?<redacted>",
+   "prompt": "So he built one of the first clean rooms, and even distilled his own chemicals. It worked. The Earth, he showed, is about four point five five billion years old, a number that still stands. But he could not let it go. If lead was ruining his samples, where had all of it come from?",
+   "duration_secs": 17.2,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "So",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "he",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "text": "built",
+     "start": 0.44,
+     "end": 0.56
+    },
+    {
+     "text": "one",
+     "start": 0.6,
+     "end": 0.64
+    },
+    {
+     "text": "of",
+     "start": 0.72,
+     "end": 0.76
+    },
+    {
+     "text": "the",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "text": "first",
+     "start": 1.04,
+     "end": 1.28
+    },
+    {
+     "text": "clean",
+     "start": 1.36,
+     "end": 1.68
+    },
+    {
+     "text": "rooms,",
+     "start": 1.76,
+     "end": 2.32
+    },
+    {
+     "text": "and",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "text": "even",
+     "start": 2.6,
+     "end": 2.72
+    },
+    {
+     "text": "distilled",
+     "start": 2.88,
+     "end": 3.2
+    },
+    {
+     "text": "his",
+     "start": 3.32,
+     "end": 3.44
+    },
+    {
+     "text": "own",
+     "start": 3.52,
+     "end": 3.68
+    },
+    {
+     "text": "chemicals.",
+     "start": 3.76,
+     "end": 4.72
+    },
+    {
+     "text": "It",
+     "start": 4.8,
+     "end": 4.88
+    },
+    {
+     "text": "worked.",
+     "start": 4.96,
+     "end": 5.68
+    },
+    {
+     "text": "The",
+     "start": 5.76,
+     "end": 5.84
+    },
+    {
+     "text": "Earth,",
+     "start": 5.92,
+     "end": 6.32
+    },
+    {
+     "text": "he",
+     "start": 6.4,
+     "end": 6.48
+    },
+    {
+     "text": "showed,",
+     "start": 6.56,
+     "end": 7.04
+    },
+    {
+     "text": "is",
+     "start": 7.08,
+     "end": 7.12
+    },
+    {
+     "text": "about",
+     "start": 7.2,
+     "end": 7.44
+    },
+    {
+     "text": "four",
+     "start": 7.52,
+     "end": 7.6
+    },
+    {
+     "text": "point",
+     "start": 7.76,
+     "end": 8.08
+    },
+    {
+     "text": "five",
+     "start": 8.16,
+     "end": 8.24
+    },
+    {
+     "text": "five",
+     "start": 8.4,
+     "end": 8.56
+    },
+    {
+     "text": "billion",
+     "start": 8.8,
+     "end": 9.2
+    },
+    {
+     "text": "years",
+     "start": 9.28,
+     "end": 9.52
+    },
+    {
+     "text": "old,",
+     "start": 9.64,
+     "end": 10.08
+    },
+    {
+     "text": "a",
+     "start": 10.12,
+     "end": 10.16
+    },
+    {
+     "text": "number",
+     "start": 10.24,
+     "end": 10.4
+    },
+    {
+     "text": "that",
+     "start": 10.52,
+     "end": 10.64
+    },
+    {
+     "text": "still",
+     "start": 10.76,
+     "end": 10.88
+    },
+    {
+     "text": "stands.",
+     "start": 10.96,
+     "end": 11.92
+    },
+    {
+     "text": "But",
+     "start": 11.96,
+     "end": 12
+    },
+    {
+     "text": "he",
+     "start": 12.08,
+     "end": 12.16
+    },
+    {
+     "text": "could",
+     "start": 12.28,
+     "end": 12.4
+    },
+    {
+     "text": "not",
+     "start": 12.52,
+     "end": 12.64
+    },
+    {
+     "text": "let",
+     "start": 12.72,
+     "end": 12.8
+    },
+    {
+     "text": "it",
+     "start": 12.88,
+     "end": 12.96
+    },
+    {
+     "text": "go.",
+     "start": 13.12,
+     "end": 13.68
+    },
+    {
+     "text": "If",
+     "start": 13.76,
+     "end": 13.84
+    },
+    {
+     "text": "lead",
+     "start": 13.92,
+     "end": 14.08
+    },
+    {
+     "text": "was",
+     "start": 14.16,
+     "end": 14.24
+    },
+    {
+     "text": "ruining",
+     "start": 14.32,
+     "end": 14.64
+    },
+    {
+     "text": "his",
+     "start": 14.72,
+     "end": 14.8
+    },
+    {
+     "text": "samples,",
+     "start": 14.88,
+     "end": 15.68
+    },
+    {
+     "text": "where",
+     "start": 15.8,
+     "end": 15.92
+    },
+    {
+     "text": "had",
+     "start": 16,
+     "end": 16.08
+    },
+    {
+     "text": "all",
+     "start": 16.16,
+     "end": 16.24
+    },
+    {
+     "text": "of",
+     "start": 16.28,
+     "end": 16.32
+    },
+    {
+     "text": "it",
+     "start": 16.4,
+     "end": 16.48
+    },
+    {
+     "text": "come",
+     "start": 16.56,
+     "end": 16.72
+    },
+    {
+     "text": "from?",
+     "start": 16.8,
+     "end": 17.28
+    }
+   ]
+  },
+  {
+   "generation_id": "AEmDMFQ60zv8pwqJ9ida",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/gLTz0aIhPfnqSxJ9YNKF/AEmDMFQ60zv8pwqJ9ida/content.mp3?<redacted>",
+   "prompt": "He tested the ocean, and the surface held far more lead than the deep. He tested ice from Greenland, and the newer layers held far more than the old ones. So lead in the world was rising, and the trail led to petrol with lead added to it.",
+   "duration_secs": 13.52,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.12
+    },
+    {
+     "text": "tested",
+     "start": 0.16,
+     "end": 0.453
+    },
+    {
+     "text": "the",
+     "start": 0.48,
+     "end": 0.613
+    },
+    {
+     "text": "ocean,",
+     "start": 0.64,
+     "end": 1.12
+    },
+    {
+     "text": "and",
+     "start": 1.4,
+     "end": 1.44
+    },
+    {
+     "text": "the",
+     "start": 1.52,
+     "end": 1.56
+    },
+    {
+     "text": "surface",
+     "start": 1.6,
+     "end": 2
+    },
+    {
+     "text": "held",
+     "start": 2.16,
+     "end": 2.32
+    },
+    {
+     "text": "far",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "more",
+     "start": 2.64,
+     "end": 2.8
+    },
+    {
+     "text": "lead",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "text": "than",
+     "start": 3.2,
+     "end": 3.28
+    },
+    {
+     "text": "the",
+     "start": 3.32,
+     "end": 3.36
+    },
+    {
+     "text": "deep.",
+     "start": 3.44,
+     "end": 4
+    },
+    {
+     "text": "He",
+     "start": 4.24,
+     "end": 4.32
+    },
+    {
+     "text": "tested",
+     "start": 4.52,
+     "end": 4.72
+    },
+    {
+     "text": "ice",
+     "start": 4.8,
+     "end": 4.96
+    },
+    {
+     "text": "from",
+     "start": 5.04,
+     "end": 5.12
+    },
+    {
+     "text": "Greenland,",
+     "start": 5.2,
+     "end": 5.92
+    },
+    {
+     "text": "and",
+     "start": 5.96,
+     "end": 6
+    },
+    {
+     "text": "the",
+     "start": 6.08,
+     "end": 6.12
+    },
+    {
+     "text": "newer",
+     "start": 6.16,
+     "end": 6.4
+    },
+    {
+     "text": "layers",
+     "start": 6.48,
+     "end": 6.8
+    },
+    {
+     "text": "held",
+     "start": 6.96,
+     "end": 7.12
+    },
+    {
+     "text": "far",
+     "start": 7.24,
+     "end": 7.36
+    },
+    {
+     "text": "more",
+     "start": 7.44,
+     "end": 7.6
+    },
+    {
+     "text": "than",
+     "start": 7.68,
+     "end": 7.76
+    },
+    {
+     "text": "the",
+     "start": 7.8,
+     "end": 7.84
+    },
+    {
+     "text": "old",
+     "start": 7.92,
+     "end": 8
+    },
+    {
+     "text": "ones.",
+     "start": 8.08,
+     "end": 8.64
+    },
+    {
+     "text": "So",
+     "start": 8.88,
+     "end": 9.04
+    },
+    {
+     "text": "lead",
+     "start": 9.12,
+     "end": 9.28
+    },
+    {
+     "text": "in",
+     "start": 9.32,
+     "end": 9.36
+    },
+    {
+     "text": "the",
+     "start": 9.4,
+     "end": 9.44
+    },
+    {
+     "text": "world",
+     "start": 9.52,
+     "end": 9.76
+    },
+    {
+     "text": "was",
+     "start": 9.84,
+     "end": 9.92
+    },
+    {
+     "text": "rising,",
+     "start": 10,
+     "end": 10.72
+    },
+    {
+     "text": "and",
+     "start": 10.76,
+     "end": 10.8
+    },
+    {
+     "text": "the",
+     "start": 10.88,
+     "end": 10.96
+    },
+    {
+     "text": "trail",
+     "start": 11.04,
+     "end": 11.28
+    },
+    {
+     "text": "led",
+     "start": 11.36,
+     "end": 11.52
+    },
+    {
+     "text": "to",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "text": "petrol",
+     "start": 11.8,
+     "end": 12.16
+    },
+    {
+     "text": "with",
+     "start": 12.24,
+     "end": 12.32
+    },
+    {
+     "text": "lead",
+     "start": 12.48,
+     "end": 12.64
+    },
+    {
+     "text": "added",
+     "start": 12.72,
+     "end": 12.96
+    },
+    {
+     "text": "to",
+     "start": 13.04,
+     "end": 13.12
+    },
+    {
+     "text": "it.",
+     "start": 13.2,
+     "end": 13.6
+    }
+   ]
+  },
+  {
+   "generation_id": "fI6ITlnSwa3OCwwNMERT",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/GCAgiJ0VjYIZZqEPn24z/fI6ITlnSwa3OCwwNMERT/content.mp3?<redacted>",
+   "prompt": "He tested the ocean, and the surface held far more lead than the deep. He tested ice from Greenland, and the newer layers held far more than the old ones. So lead in the world was rising, and the trail led to petrol with lead added to it.",
+   "duration_secs": 13.6,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.12
+    },
+    {
+     "text": "tested",
+     "start": 0.16,
+     "end": 0.527
+    },
+    {
+     "text": "the",
+     "start": 0.56,
+     "end": 0.627
+    },
+    {
+     "text": "ocean,",
+     "start": 0.64,
+     "end": 1.12
+    },
+    {
+     "text": "and",
+     "start": 1.4,
+     "end": 1.44
+    },
+    {
+     "text": "the",
+     "start": 1.52,
+     "end": 1.56
+    },
+    {
+     "text": "surface",
+     "start": 1.6,
+     "end": 2
+    },
+    {
+     "text": "held",
+     "start": 2.12,
+     "end": 2.24
+    },
+    {
+     "text": "far",
+     "start": 2.4,
+     "end": 2.64
+    },
+    {
+     "text": "more",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "text": "lead",
+     "start": 2.96,
+     "end": 3.2
+    },
+    {
+     "text": "than",
+     "start": 3.28,
+     "end": 3.36
+    },
+    {
+     "text": "the",
+     "start": 3.4,
+     "end": 3.44
+    },
+    {
+     "text": "deep.",
+     "start": 3.52,
+     "end": 4.08
+    },
+    {
+     "text": "He",
+     "start": 4.32,
+     "end": 4.4
+    },
+    {
+     "text": "tested",
+     "start": 4.6,
+     "end": 4.8
+    },
+    {
+     "text": "ice",
+     "start": 4.92,
+     "end": 5.04
+    },
+    {
+     "text": "from",
+     "start": 5.12,
+     "end": 5.2
+    },
+    {
+     "text": "Greenland,",
+     "start": 5.28,
+     "end": 6
+    },
+    {
+     "text": "and",
+     "start": 6.04,
+     "end": 6.08
+    },
+    {
+     "text": "the",
+     "start": 6.12,
+     "end": 6.16
+    },
+    {
+     "text": "newer",
+     "start": 6.24,
+     "end": 6.48
+    },
+    {
+     "text": "layers",
+     "start": 6.56,
+     "end": 6.88
+    },
+    {
+     "text": "held",
+     "start": 7.04,
+     "end": 7.2
+    },
+    {
+     "text": "far",
+     "start": 7.32,
+     "end": 7.44
+    },
+    {
+     "text": "more",
+     "start": 7.52,
+     "end": 7.68
+    },
+    {
+     "text": "than",
+     "start": 7.76,
+     "end": 7.84
+    },
+    {
+     "text": "the",
+     "start": 7.88,
+     "end": 7.92
+    },
+    {
+     "text": "old",
+     "start": 8,
+     "end": 8.08
+    },
+    {
+     "text": "ones.",
+     "start": 8.16,
+     "end": 8.72
+    },
+    {
+     "text": "So",
+     "start": 8.96,
+     "end": 9.12
+    },
+    {
+     "text": "lead",
+     "start": 9.2,
+     "end": 9.36
+    },
+    {
+     "text": "in",
+     "start": 9.4,
+     "end": 9.44
+    },
+    {
+     "text": "the",
+     "start": 9.48,
+     "end": 9.52
+    },
+    {
+     "text": "world",
+     "start": 9.6,
+     "end": 9.84
+    },
+    {
+     "text": "was",
+     "start": 9.92,
+     "end": 10
+    },
+    {
+     "text": "rising,",
+     "start": 10.08,
+     "end": 10.8
+    },
+    {
+     "text": "and",
+     "start": 10.84,
+     "end": 10.88
+    },
+    {
+     "text": "the",
+     "start": 10.96,
+     "end": 11.04
+    },
+    {
+     "text": "trail",
+     "start": 11.2,
+     "end": 11.36
+    },
+    {
+     "text": "led",
+     "start": 11.44,
+     "end": 11.52
+    },
+    {
+     "text": "to",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "text": "petrol",
+     "start": 11.76,
+     "end": 12.24
+    },
+    {
+     "text": "with",
+     "start": 12.32,
+     "end": 12.4
+    },
+    {
+     "text": "lead",
+     "start": 12.56,
+     "end": 12.8
+    },
+    {
+     "text": "added",
+     "start": 12.88,
+     "end": 13.12
+    },
+    {
+     "text": "to",
+     "start": 13.2,
+     "end": 13.28
+    },
+    {
+     "text": "it.",
+     "start": 13.36,
+     "end": 13.68
+    }
+   ]
+  },
+  {
+   "generation_id": "fqMZEYHsUxDkbv5kIXDg",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/RdW65wbSvwiuDGrOc8TN/fqMZEYHsUxDkbv5kIXDg/content.mp3?<redacted>",
+   "prompt": "Industry leaders pushed back hard, and threatened the money that paid for his work. Over time, leaded petrol was phased out, and in America it was banned for road use in 1996. Blood lead levels fell sharply.",
+   "duration_secs": 13.04,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "Industry",
+     "start": 0,
+     "end": 0.4
+    },
+    {
+     "text": "leaders",
+     "start": 0.48,
+     "end": 0.8
+    },
+    {
+     "text": "pushed",
+     "start": 0.88,
+     "end": 1.12
+    },
+    {
+     "text": "back",
+     "start": 1.2,
+     "end": 1.44
+    },
+    {
+     "text": "hard,",
+     "start": 1.52,
+     "end": 2.16
+    },
+    {
+     "text": "and",
+     "start": 2.24,
+     "end": 2.32
+    },
+    {
+     "text": "threatened",
+     "start": 2.4,
+     "end": 2.72
+    },
+    {
+     "text": "the",
+     "start": 2.8,
+     "end": 2.88
+    },
+    {
+     "text": "money",
+     "start": 3,
+     "end": 3.12
+    },
+    {
+     "text": "that",
+     "start": 3.2,
+     "end": 3.28
+    },
+    {
+     "text": "paid",
+     "start": 3.4,
+     "end": 3.52
+    },
+    {
+     "text": "for",
+     "start": 3.56,
+     "end": 3.6
+    },
+    {
+     "text": "his",
+     "start": 3.72,
+     "end": 3.84
+    },
+    {
+     "text": "work.",
+     "start": 4,
+     "end": 4.64
+    },
+    {
+     "text": "Over",
+     "start": 4.76,
+     "end": 4.88
+    },
+    {
+     "text": "time,",
+     "start": 5.08,
+     "end": 5.44
+    },
+    {
+     "text": "leaded",
+     "start": 5.52,
+     "end": 5.76
+    },
+    {
+     "text": "petrol",
+     "start": 5.88,
+     "end": 6.16
+    },
+    {
+     "text": "was",
+     "start": 6.24,
+     "end": 6.32
+    },
+    {
+     "text": "phased",
+     "start": 6.4,
+     "end": 6.64
+    },
+    {
+     "text": "out,",
+     "start": 6.72,
+     "end": 7.2
+    },
+    {
+     "text": "and",
+     "start": 7.24,
+     "end": 7.28
+    },
+    {
+     "text": "in",
+     "start": 7.36,
+     "end": 7.4
+    },
+    {
+     "text": "America",
+     "start": 7.44,
+     "end": 7.92
+    },
+    {
+     "text": "it",
+     "start": 8.08,
+     "end": 8.12
+    },
+    {
+     "text": "was",
+     "start": 8.16,
+     "end": 8.32
+    },
+    {
+     "text": "banned",
+     "start": 8.36,
+     "end": 8.64
+    },
+    {
+     "text": "for",
+     "start": 8.68,
+     "end": 8.72
+    },
+    {
+     "text": "road",
+     "start": 8.8,
+     "end": 9.04
+    },
+    {
+     "text": "use",
+     "start": 9.12,
+     "end": 9.28
+    },
+    {
+     "text": "in",
+     "start": 9.36,
+     "end": 9.44
+    },
+    {
+     "text": "1996.",
+     "start": 9.52,
+     "end": 11.04
+    },
+    {
+     "text": "Blood",
+     "start": 11.16,
+     "end": 11.28
+    },
+    {
+     "text": "lead",
+     "start": 11.36,
+     "end": 11.44
+    },
+    {
+     "text": "levels",
+     "start": 11.52,
+     "end": 11.92
+    },
+    {
+     "text": "fell",
+     "start": 12,
+     "end": 12.24
+    },
+    {
+     "text": "sharply.",
+     "start": 12.32,
+     "end": 13.12
+    }
+   ]
+  },
+  {
+   "generation_id": "1ap8yheXFM4WaMFFsXGT",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Ud0DauFFgbAbrUdD7mBQ/1ap8yheXFM4WaMFFsXGT/content.mp3?<redacted>",
+   "prompt": "Industry leaders pushed back hard, and threatened the money that paid for his work. Over time, leaded petrol was phased out, and in America it was banned for road use in 1996. Blood lead levels fell sharply.",
+   "duration_secs": 13.28,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "Industry",
+     "start": 0,
+     "end": 0.48
+    },
+    {
+     "text": "leaders",
+     "start": 0.68,
+     "end": 0.88
+    },
+    {
+     "text": "pushed",
+     "start": 0.96,
+     "end": 1.28
+    },
+    {
+     "text": "back",
+     "start": 1.44,
+     "end": 1.6
+    },
+    {
+     "text": "hard,",
+     "start": 1.68,
+     "end": 2.32
+    },
+    {
+     "text": "and",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "text": "threatened",
+     "start": 2.56,
+     "end": 2.88
+    },
+    {
+     "text": "the",
+     "start": 2.92,
+     "end": 2.96
+    },
+    {
+     "text": "money",
+     "start": 3.04,
+     "end": 3.2
+    },
+    {
+     "text": "that",
+     "start": 3.28,
+     "end": 3.44
+    },
+    {
+     "text": "paid",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "text": "for",
+     "start": 3.72,
+     "end": 3.76
+    },
+    {
+     "text": "his",
+     "start": 3.88,
+     "end": 4
+    },
+    {
+     "text": "work.",
+     "start": 4.16,
+     "end": 4.8
+    },
+    {
+     "text": "Over",
+     "start": 4.92,
+     "end": 5.04
+    },
+    {
+     "text": "time,",
+     "start": 5.2,
+     "end": 5.6
+    },
+    {
+     "text": "leaded",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "text": "petrol",
+     "start": 6.04,
+     "end": 6.32
+    },
+    {
+     "text": "was",
+     "start": 6.44,
+     "end": 6.56
+    },
+    {
+     "text": "phased",
+     "start": 6.64,
+     "end": 6.88
+    },
+    {
+     "text": "out,",
+     "start": 6.96,
+     "end": 7.44
+    },
+    {
+     "text": "and",
+     "start": 7.48,
+     "end": 7.52
+    },
+    {
+     "text": "in",
+     "start": 7.6,
+     "end": 7.64
+    },
+    {
+     "text": "America",
+     "start": 7.68,
+     "end": 8.16
+    },
+    {
+     "text": "it",
+     "start": 8.32,
+     "end": 8.36
+    },
+    {
+     "text": "was",
+     "start": 8.4,
+     "end": 8.56
+    },
+    {
+     "text": "banned",
+     "start": 8.6,
+     "end": 8.88
+    },
+    {
+     "text": "for",
+     "start": 8.96,
+     "end": 9.04
+    },
+    {
+     "text": "road",
+     "start": 9.16,
+     "end": 9.28
+    },
+    {
+     "text": "use",
+     "start": 9.36,
+     "end": 9.52
+    },
+    {
+     "text": "in",
+     "start": 9.6,
+     "end": 9.76
+    },
+    {
+     "text": "1996.",
+     "start": 9.8,
+     "end": 11.28
+    },
+    {
+     "text": "Blood",
+     "start": 11.4,
+     "end": 11.52
+    },
+    {
+     "text": "lead",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "text": "levels",
+     "start": 11.76,
+     "end": 12.16
+    },
+    {
+     "text": "fell",
+     "start": 12.24,
+     "end": 12.48
+    },
+    {
+     "text": "sharply.",
+     "start": 12.56,
+     "end": 13.36
+    }
+   ]
+  },
+  {
+   "generation_id": "m0jGsRWBxf6K02oZmYcV",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/5Dsg3PQPJUHEYNMKuWEI/m0jGsRWBxf6K02oZmYcV/content.mp3?<redacted>",
+   "prompt": "He had built a clean room just to date a rock, and in the end it helped get lead out of the world's air.",
+   "duration_secs": 6,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "had",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "text": "built",
+     "start": 0.4,
+     "end": 0.48
+    },
+    {
+     "text": "a",
+     "start": 0.56,
+     "end": 0.64
+    },
+    {
+     "text": "clean",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "text": "room",
+     "start": 1.04,
+     "end": 1.36
+    },
+    {
+     "text": "just",
+     "start": 1.44,
+     "end": 1.68
+    },
+    {
+     "text": "to",
+     "start": 1.76,
+     "end": 1.84
+    },
+    {
+     "text": "date",
+     "start": 1.92,
+     "end": 2
+    },
+    {
+     "text": "a",
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "text": "rock,",
+     "start": 2.24,
+     "end": 2.987
+    },
+    {
+     "text": "and",
+     "start": 3.093,
+     "end": 3.2
+    },
+    {
+     "text": "in",
+     "start": 3.28,
+     "end": 3.36
+    },
+    {
+     "text": "the",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "text": "end",
+     "start": 3.6,
+     "end": 3.84
+    },
+    {
+     "text": "it",
+     "start": 4.08,
+     "end": 4.16
+    },
+    {
+     "text": "helped",
+     "start": 4.24,
+     "end": 4.4
+    },
+    {
+     "text": "get",
+     "start": 4.48,
+     "end": 4.56
+    },
+    {
+     "text": "lead",
+     "start": 4.64,
+     "end": 4.88
+    },
+    {
+     "text": "out",
+     "start": 4.92,
+     "end": 4.96
+    },
+    {
+     "text": "of",
+     "start": 5.04,
+     "end": 5.12
+    },
+    {
+     "text": "the",
+     "start": 5.16,
+     "end": 5.2
+    },
+    {
+     "text": "world's",
+     "start": 5.32,
+     "end": 5.52
+    },
+    {
+     "text": "air.",
+     "start": 5.68,
+     "end": 6.08
+    }
+   ]
+  },
+  {
+   "generation_id": "1bGK1nvzGUa2xrybVsLP",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/K0NG9n8bDMHptZAKRGRN/1bGK1nvzGUa2xrybVsLP/content.mp3?<redacted>",
+   "prompt": "He had built a clean room just to date a rock, and in the end it helped get lead out of the world's air.",
+   "duration_secs": 5.84,
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW"
+   },
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "had",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "text": "built",
+     "start": 0.4,
+     "end": 0.48
+    },
+    {
+     "text": "a",
+     "start": 0.56,
+     "end": 0.64
+    },
+    {
+     "text": "clean",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "text": "room",
+     "start": 1.04,
+     "end": 1.28
+    },
+    {
+     "text": "just",
+     "start": 1.44,
+     "end": 1.68
+    },
+    {
+     "text": "to",
+     "start": 1.76,
+     "end": 1.84
+    },
+    {
+     "text": "date",
+     "start": 1.92,
+     "end": 2
+    },
+    {
+     "text": "a",
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "text": "rock,",
+     "start": 2.24,
+     "end": 2.88
+    },
+    {
+     "text": "and",
+     "start": 2.96,
+     "end": 3.04
+    },
+    {
+     "text": "in",
+     "start": 3.08,
+     "end": 3.12
+    },
+    {
+     "text": "the",
+     "start": 3.2,
+     "end": 3.28
+    },
+    {
+     "text": "end",
+     "start": 3.36,
+     "end": 3.6
+    },
+    {
+     "text": "it",
+     "start": 3.76,
+     "end": 3.84
+    },
+    {
+     "text": "helped",
+     "start": 3.92,
+     "end": 4.08
+    },
+    {
+     "text": "get",
+     "start": 4.16,
+     "end": 4.24
+    },
+    {
+     "text": "lead",
+     "start": 4.4,
+     "end": 4.64
+    },
+    {
+     "text": "out",
+     "start": 4.68,
+     "end": 4.72
+    },
+    {
+     "text": "of",
+     "start": 4.8,
+     "end": 4.88
+    },
+    {
+     "text": "the",
+     "start": 4.92,
+     "end": 4.96
+    },
+    {
+     "text": "world's",
+     "start": 5.04,
+     "end": 5.28
+    },
+    {
+     "text": "air.",
+     "start": 5.36,
+     "end": 5.92
+    }
+   ]
+  }
+ ]
+}

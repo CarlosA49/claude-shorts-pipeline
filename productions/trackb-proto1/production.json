@@ -1,0 +1,26 @@
+{
+ "slug": "trackb-proto1",
+ "title": "The Late Book (Track B prototype)",
+ "preset": "roblox3d",
+ "out": "out/trackb-proto1",
+ "vars": {
+  "comp": "TrackB30",
+  "comp_fps": "30",
+  "public_dir": "trackb-proto1",
+  "frames": "2509",
+  "width": "1080",
+  "height": "1920",
+  "audio_script": "{prod}/audio/trackb_audio.py",
+  "shots_json": "{prod}/shots_30.json",
+  "allowed_pops": "[24, 25, 26, 40, 104, 105, 106, 107, 108, 109, 267, 268, 269, 270, 271, 605, 665, 1204, 1205, 1206, 1234, 1235, 1236, 1237, 1259, 1260, 1306, 1307, 1308, 1322, 1323, 1324, 1325, 1405, 1406, 1407, 1408, 1409, 1596, 1674, 1686, 1687, 1721, 1809, 1810, 1811, 1812, 1817, 1889, 1890, 1891, 1892, 2008, 2009, 2010, 2011, 2043, 2184, 2185, 2186, 2187, 2200, 2201, 2226, 2234, 2235, 2346, 2347, 2384, 2385, 2386, 2389, 2454, 2455]",
+  "_allowed_pops_doc": "Each frame inspected on the 2026-12-05 21:30 render (caption band masked): planned snap zooms/pushes/whips, gestures, decal swaps, hatch swing. Per-cluster causes: PICTURE_NOTES.md 'QA pops'. Re-inspect after any re-render; frames only valid for this cut. Round 3 (2026-12-06 02:33 render): the same frames recur, plus 1817 (s48 paper band wraps the hand) and 2454/2455 (s64 snap push-in on the slip); inspected on out/trackb-proto1/pops3/strip.jpg."
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "tracka-emus",
+ "preset": "cartoon3d",
+ "out": "out/tracka-emus",
+ "vars": {
+  "comp": "EmuWar",
+  "video_dir": "emus",
+  "frames": "1970",
+  "width": "1080",
+  "height": "1920",
+  "scale": "1",
+  "audio_script": "{prod}/audio/emus_audio.py",
+  "shots_json": "{prod}/shots.json",
+  "allowed_pops": "[]"
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  }
+ },
+ "title": "The Army That Lost to Emus (Track A)"
+}

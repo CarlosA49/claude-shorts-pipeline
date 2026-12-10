@@ -1,0 +1,422 @@
+[
+{
+"text": "I",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "said,",
+"type": "word",
+"start": 0.24,
+"end": 0.6
+},
+{
+"text": "\"I'm",
+"type": "word",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "sorry,\"",
+"type": "word",
+"start": 1.04,
+"end": 1.68
+},
+{
+"text": "and",
+"type": "word",
+"start": 1.76,
+"end": 1.84
+},
+{
+"text": "held",
+"type": "word",
+"start": 1.92,
+"end": 2.08
+},
+{
+"text": "out",
+"type": "word",
+"start": 2.12,
+"end": 2.16
+},
+{
+"text": "my",
+"type": "word",
+"start": 2.24,
+"end": 2.4
+},
+{
+"text": "hand.",
+"type": "word",
+"start": 2.56,
+"end": 2.8
+},
+{
+"text": "The",
+"type": "word",
+"start": 3.12,
+"end": 3.2
+},
+{
+"text": "book",
+"type": "word",
+"start": 3.32,
+"end": 3.44
+},
+{
+"text": "stopped",
+"type": "word",
+"start": 3.52,
+"end": 3.84
+},
+{
+"text": "stomping.",
+"type": "word",
+"start": 3.92,
+"end": 4.48
+},
+{
+"text": "It",
+"type": "word",
+"start": 4.72,
+"end": 4.8
+},
+{
+"text": "grabbed",
+"type": "word",
+"start": 4.88,
+"end": 5.12
+},
+{
+"text": "my",
+"type": "word",
+"start": 5.2,
+"end": 5.28
+},
+{
+"text": "finger",
+"type": "word",
+"start": 5.36,
+"end": 5.6
+},
+{
+"text": "with",
+"type": "word",
+"start": 5.68,
+"end": 5.76
+},
+{
+"text": "one",
+"type": "word",
+"start": 5.84,
+"end": 6
+},
+{
+"text": "page,",
+"type": "word",
+"start": 6.08,
+"end": 6.56
+},
+{
+"text": "and",
+"type": "word",
+"start": 6.6,
+"end": 6.64
+},
+{
+"text": "we",
+"type": "word",
+"start": 6.72,
+"end": 6.8
+},
+{
+"text": "walked",
+"type": "word",
+"start": 6.88,
+"end": 7.08
+},
+{
+"text": "to",
+"type": "word",
+"start": 7.12,
+"end": 7.2
+},
+{
+"text": "the",
+"type": "word",
+"start": 7.24,
+"end": 7.28
+},
+{
+"text": "library",
+"type": "word",
+"start": 7.36,
+"end": 7.76
+},
+{
+"text": "together.",
+"type": "word",
+"start": 7.84,
+"end": 8.32
+},
+{
+"text": "At",
+"type": "word",
+"start": 8.48,
+"end": 8.56
+},
+{
+"text": "the",
+"type": "word",
+"start": 8.64,
+"end": 8.72
+},
+{
+"text": "book",
+"type": "word",
+"start": 8.8,
+"end": 8.88
+},
+{
+"text": "drop,",
+"type": "word",
+"start": 8.96,
+"end": 9.36
+},
+{
+"text": "it",
+"type": "word",
+"start": 9.44,
+"end": 9.52
+},
+{
+"text": "climbed",
+"type": "word",
+"start": 9.6,
+"end": 9.92
+},
+{
+"text": "into",
+"type": "word",
+"start": 10.04,
+"end": 10.16
+},
+{
+"text": "the",
+"type": "word",
+"start": 10.2,
+"end": 10.24
+},
+{
+"text": "slot",
+"type": "word",
+"start": 10.32,
+"end": 10.64
+},
+{
+"text": "by",
+"type": "word",
+"start": 10.72,
+"end": 10.88
+},
+{
+"text": "itself.",
+"type": "word",
+"start": 11,
+"end": 11.72
+},
+{
+"text": "Then",
+"type": "word",
+"start": 11.84,
+"end": 12.08
+},
+{
+"text": "it",
+"type": "word",
+"start": 12.24,
+"end": 12.4
+},
+{
+"text": "turned",
+"type": "word",
+"start": 12.52,
+"end": 12.64
+},
+{
+"text": "around",
+"type": "word",
+"start": 12.72,
+"end": 13.12
+},
+{
+"text": "and",
+"type": "word",
+"start": 13.2,
+"end": 13.28
+},
+{
+"text": "waved",
+"type": "word",
+"start": 13.36,
+"end": 13.6
+},
+{
+"text": "goodbye.",
+"type": "word",
+"start": 13.68,
+"end": 14.08
+},
+{
+"text": "The",
+"type": "word",
+"start": 14.32,
+"end": 14.4
+},
+{
+"text": "slot",
+"type": "word",
+"start": 14.56,
+"end": 14.72
+},
+{
+"text": "went",
+"type": "word",
+"start": 14.84,
+"end": 14.96
+},
+{
+"text": "clang.",
+"type": "word",
+"start": 15.12,
+"end": 15.76
+},
+{
+"text": "Best",
+"type": "word",
+"start": 16.08,
+"end": 16.4
+},
+{
+"text": "sound",
+"type": "word",
+"start": 16.56,
+"end": 16.88
+},
+{
+"text": "ever.",
+"type": "word",
+"start": 17.12,
+"end": 17.64
+},
+{
+"text": "I",
+"type": "word",
+"start": 17.76,
+"end": 17.84
+},
+{
+"text": "have",
+"type": "word",
+"start": 17.92,
+"end": 18
+},
+{
+"text": "never",
+"type": "word",
+"start": 18.24,
+"end": 18.48
+},
+{
+"text": "been",
+"type": "word",
+"start": 18.56,
+"end": 18.64
+},
+{
+"text": "late",
+"type": "word",
+"start": 18.72,
+"end": 18.88
+},
+{
+"text": "since.",
+"type": "word",
+"start": 18.96,
+"end": 19.44
+},
+{
+"text": "That",
+"type": "word",
+"start": 19.76,
+"end": 19.92
+},
+{
+"text": "night,",
+"type": "word",
+"start": 20,
+"end": 20.4
+},
+{
+"text": "I",
+"type": "word",
+"start": 20.48,
+"end": 20.56
+},
+{
+"text": "promised",
+"type": "word",
+"start": 20.68,
+"end": 20.96
+},
+{
+"text": "Mom,",
+"type": "word",
+"start": 21.04,
+"end": 21.68
+},
+{
+"text": "never",
+"type": "word",
+"start": 21.84,
+"end": 22.16
+},
+{
+"text": "again.",
+"type": "word",
+"start": 22.24,
+"end": 22.8
+},
+{
+"text": "She",
+"type": "word",
+"start": 23.12,
+"end": 23.28
+},
+{
+"text": "went",
+"type": "word",
+"start": 23.36,
+"end": 23.52
+},
+{
+"text": "pale.",
+"type": "word",
+"start": 23.6,
+"end": 24.16
+},
+{
+"text": "Mom",
+"type": "word",
+"start": 24.32,
+"end": 24.56
+},
+{
+"text": "said,",
+"type": "word",
+"start": 24.64,
+"end": 25.2
+}
+]

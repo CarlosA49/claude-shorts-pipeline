@@ -1,0 +1,128 @@
+[
+{
+"text": "Above",
+"type": "word",
+"start": 0,
+"end": 0.32
+},
+{
+"text": "us,",
+"type": "word",
+"start": 0.4,
+"end": 0.8
+},
+{
+"text": "the",
+"type": "word",
+"start": 0.88,
+"end": 0.96
+},
+{
+"text": "hatch",
+"type": "word",
+"start": 1.04,
+"end": 1.36
+},
+{
+"text": "creaked.",
+"type": "word",
+"start": 1.44,
+"end": 2
+},
+{
+"text": "Out",
+"type": "word",
+"start": 2.48,
+"end": 2.64
+},
+{
+"text": "stepped",
+"type": "word",
+"start": 2.72,
+"end": 2.96
+},
+{
+"text": "a",
+"type": "word",
+"start": 3,
+"end": 3.04
+},
+{
+"text": "book",
+"type": "word",
+"start": 3.12,
+"end": 3.36
+},
+{
+"text": "as",
+"type": "word",
+"start": 3.44,
+"end": 3.6
+},
+{
+"text": "big",
+"type": "word",
+"start": 3.76,
+"end": 3.92
+},
+{
+"text": "as",
+"type": "word",
+"start": 3.96,
+"end": 4
+},
+{
+"text": "a",
+"type": "word",
+"start": 4.08,
+"end": 4.16
+},
+{
+"text": "door,",
+"type": "word",
+"start": 4.32,
+"end": 5.04
+},
+{
+"text": "covered",
+"type": "word",
+"start": 5.12,
+"end": 5.44
+},
+{
+"text": "in",
+"type": "word",
+"start": 5.48,
+"end": 5.52
+},
+{
+"text": "dust,",
+"type": "word",
+"start": 5.6,
+"end": 6.16
+},
+{
+"text": "and",
+"type": "word",
+"start": 6.24,
+"end": 6.32
+},
+{
+"text": "twenty-six",
+"type": "word",
+"start": 6.4,
+"end": 7.2
+},
+{
+"text": "years",
+"type": "word",
+"start": 7.28,
+"end": 7.52
+},
+{
+"text": "late.",
+"type": "word",
+"start": 7.6,
+"end": 8.16
+}
+]

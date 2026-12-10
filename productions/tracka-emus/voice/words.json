@@ -1,0 +1,1514 @@
+[
+{
+"w": "Australia",
+"s": 0.0,
+"e": 0.479,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "sent",
+"s": 0.581,
+"e": 0.684,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "soldiers",
+"s": 0.752,
+"e": 1.094,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "with",
+"s": 1.162,
+"e": 1.231,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "machine",
+"s": 1.402,
+"e": 1.573,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "guns",
+"s": 1.641,
+"e": 1.915,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "to",
+"s": 1.949,
+"e": 1.983,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "fight",
+"s": 2.051,
+"e": 2.256,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "twenty",
+"s": 2.325,
+"e": 2.598,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "thousand",
+"s": 2.803,
+"e": 3.214,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "emus,",
+"s": 3.282,
+"e": 3.966,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "and",
+"s": 4.034,
+"e": 4.103,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "lost.",
+"s": 4.171,
+"e": 4.821,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "In",
+"s": 5.026,
+"e": 5.094,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "1932,",
+"s": 5.128,
+"e": 6.051,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "out",
+"s": 6.12,
+"e": 6.188,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "in",
+"s": 6.256,
+"e": 6.325,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "Western",
+"s": 6.393,
+"e": 6.598,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "Australia,",
+"s": 6.667,
+"e": 7.35,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "veterans",
+"s": 7.419,
+"e": 7.692,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "had",
+"s": 7.761,
+"e": 7.829,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "been",
+"s": 7.897,
+"e": 7.966,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "given",
+"s": 8.068,
+"e": 8.171,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "farms",
+"s": 8.239,
+"e": 8.581,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "to",
+"s": 8.615,
+"e": 8.65,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "grow",
+"s": 8.718,
+"e": 8.855,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "wheat,",
+"s": 8.923,
+"e": 9.333,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "and",
+"s": 9.402,
+"e": 9.47,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "prices",
+"s": 9.538,
+"e": 9.88,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "were",
+"s": 9.949,
+"e": 10.017,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "falling.",
+"s": 10.12,
+"e": 10.632,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "Then",
+"s": 10.838,
+"e": 11.043,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 11.111,
+"e": 11.179,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "emus",
+"s": 11.248,
+"e": 11.521,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "arrived,",
+"s": 11.59,
+"e": 12.137,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "trampling",
+"s": 12.205,
+"e": 12.547,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "crops",
+"s": 12.581,
+"e": 12.889,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "and",
+"s": 12.957,
+"e": 13.026,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "flattening",
+"s": 13.094,
+"e": 13.436,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "fences,",
+"s": 13.504,
+"e": 14.188,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "so",
+"s": 14.256,
+"e": 14.393,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 14.462,
+"e": 14.53,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "farmers",
+"s": 14.598,
+"e": 14.872,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "asked",
+"s": 14.94,
+"e": 15.043,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 15.077,
+"e": 15.111,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "government",
+"s": 15.145,
+"e": 15.487,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "for",
+"s": 15.556,
+"e": 15.624,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "help",
+"s": 15.692,
+"e": 15.829,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "from",
+"s": 15.897,
+"e": 15.966,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 16.0,
+"e": 16.034,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "army.",
+"s": 16.103,
+"e": 16.581,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "So",
+"s": 16.675,
+"e": 16.778,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "the",
+"s": 16.812,
+"e": 16.869,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "army",
+"s": 16.88,
+"e": 17.085,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "sent",
+"s": 17.154,
+"e": 17.333,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "a",
+"s": 17.359,
+"e": 17.393,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "major",
+"s": 17.427,
+"e": 17.837,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "and",
+"s": 17.94,
+"e": 18.043,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "two",
+"s": 18.111,
+"e": 18.179,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "soldiers,",
+"s": 18.316,
+"e": 18.863,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "with",
+"s": 18.966,
+"e": 19.068,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "two",
+"s": 19.137,
+"e": 19.205,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "Lewis",
+"s": 19.273,
+"e": 19.478,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "guns",
+"s": 19.547,
+"e": 19.82,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "and",
+"s": 19.923,
+"e": 20.025,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "ten",
+"s": 20.094,
+"e": 20.231,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "thousand",
+"s": 20.436,
+"e": 20.778,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "rounds.",
+"s": 20.846,
+"e": 21.393,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "But",
+"s": 21.598,
+"e": 21.667,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "the",
+"s": 21.735,
+"e": 21.769,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "emus",
+"s": 21.803,
+"e": 22.145,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "wouldn't",
+"s": 22.214,
+"e": 22.419,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "line",
+"s": 22.487,
+"e": 22.624,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "up.",
+"s": 22.692,
+"e": 23.068,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "They",
+"s": 23.239,
+"e": 23.376,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "split",
+"s": 23.478,
+"e": 23.581,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "into",
+"s": 23.684,
+"e": 23.786,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "small,",
+"s": 23.855,
+"e": 24.333,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "fast",
+"s": 24.47,
+"e": 24.607,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "groups,",
+"s": 24.675,
+"e": 25.154,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "and",
+"s": 25.188,
+"e": 25.222,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "when",
+"s": 25.29,
+"e": 25.359,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "a",
+"s": 25.427,
+"e": 25.496,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "thousand",
+"s": 25.564,
+"e": 25.906,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "finally",
+"s": 25.974,
+"e": 26.316,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "came",
+"s": 26.384,
+"e": 26.453,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "into",
+"s": 26.555,
+"e": 26.658,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "range,",
+"s": 26.829,
+"e": 27.205,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "a",
+"s": 27.239,
+"e": 27.273,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "gun",
+"s": 27.342,
+"e": 27.547,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "jammed",
+"s": 27.615,
+"e": 27.82,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "after",
+"s": 27.923,
+"e": 28.025,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "about",
+"s": 28.094,
+"e": 28.162,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "a",
+"s": 28.231,
+"e": 28.299,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "dozen",
+"s": 28.367,
+"e": 28.572,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "birds",
+"s": 28.641,
+"e": 28.846,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "fell.",
+"s": 28.914,
+"e": 29.393,
+"speaker": "narrator",
+"seg": "seg2_guns"
+},
+{
+"w": "A",
+"s": 29.487,
+"e": 29.555,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "gun",
+"s": 29.624,
+"e": 29.76,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "on",
+"s": 29.795,
+"e": 29.829,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "a",
+"s": 29.897,
+"e": 29.966,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "truck",
+"s": 30.034,
+"e": 30.307,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "couldn't",
+"s": 30.376,
+"e": 30.513,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "keep",
+"s": 30.581,
+"e": 30.649,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "up",
+"s": 30.718,
+"e": 30.854,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "either.",
+"s": 30.991,
+"e": 31.333,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "By",
+"s": 31.538,
+"e": 31.607,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "the",
+"s": 31.675,
+"e": 31.743,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "eighth",
+"s": 31.789,
+"e": 31.88,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "of",
+"s": 31.948,
+"e": 31.983,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "November,",
+"s": 32.017,
+"e": 32.632,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "about",
+"s": 32.769,
+"e": 32.906,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "twenty-five",
+"s": 33.042,
+"e": 33.384,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "hundred",
+"s": 33.521,
+"e": 33.795,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "rounds",
+"s": 33.863,
+"e": 34.113,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "were",
+"s": 34.16,
+"e": 34.205,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "gone,",
+"s": 34.342,
+"e": 34.683,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "at",
+"s": 34.752,
+"e": 34.82,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "best",
+"s": 34.889,
+"e": 35.162,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "a",
+"s": 35.23,
+"e": 35.299,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "few",
+"s": 35.367,
+"e": 35.504,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "hundred",
+"s": 35.572,
+"e": 35.777,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "birds",
+"s": 35.88,
+"e": 35.983,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "were",
+"s": 36.051,
+"e": 36.119,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "down,",
+"s": 36.256,
+"e": 36.598,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "and",
+"s": 36.632,
+"e": 36.666,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "the",
+"s": 36.701,
+"e": 36.735,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "troops",
+"s": 36.803,
+"e": 37.008,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "were",
+"s": 37.077,
+"e": 37.145,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "pulled",
+"s": 37.179,
+"e": 37.35,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "out.",
+"s": 37.419,
+"e": 37.829,
+"speaker": "narrator",
+"seg": "seg3_retreat"
+},
+{
+"w": "But",
+"s": 37.928,
+"e": 38.065,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "the",
+"s": 38.099,
+"e": 38.133,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "farmers",
+"s": 38.202,
+"e": 38.475,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "complained,",
+"s": 38.578,
+"e": 39.296,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "so",
+"s": 39.364,
+"e": 39.501,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "five",
+"s": 39.569,
+"e": 39.706,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "days",
+"s": 39.774,
+"e": 39.979,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "later",
+"s": 40.116,
+"e": 40.253,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "the",
+"s": 40.321,
+"e": 40.458,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "soldiers",
+"s": 40.56,
+"e": 40.8,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "went",
+"s": 40.902,
+"e": 41.005,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "back",
+"s": 41.107,
+"e": 41.21,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "out",
+"s": 41.278,
+"e": 41.415,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "for",
+"s": 41.449,
+"e": 41.484,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "a",
+"s": 41.552,
+"e": 41.62,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "second",
+"s": 41.689,
+"e": 41.894,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "attempt,",
+"s": 42.065,
+"e": 42.441,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "and",
+"s": 42.509,
+"e": 42.578,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "stayed",
+"s": 42.646,
+"e": 42.919,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "almost",
+"s": 43.056,
+"e": 43.193,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "a",
+"s": 43.261,
+"e": 43.398,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "month.",
+"s": 43.466,
+"e": 44.219,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "The",
+"s": 44.253,
+"e": 44.287,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "major",
+"s": 44.39,
+"e": 44.492,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "reported",
+"s": 44.56,
+"e": 44.971,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "nine",
+"s": 45.039,
+"e": 45.244,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "hundred",
+"s": 45.278,
+"e": 45.449,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "and",
+"s": 45.518,
+"e": 45.654,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "eighty-six",
+"s": 45.723,
+"e": 46.133,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "kills,",
+"s": 46.27,
+"e": 46.749,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "with",
+"s": 46.817,
+"e": 46.885,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "nearly",
+"s": 46.919,
+"e": 47.227,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "ten",
+"s": 47.33,
+"e": 47.432,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "thousand",
+"s": 47.637,
+"e": 47.979,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "rounds.",
+"s": 48.15,
+"e": 48.8,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "That",
+"s": 48.834,
+"e": 48.868,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "is",
+"s": 48.902,
+"e": 48.937,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "about",
+"s": 49.005,
+"e": 49.278,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "ten",
+"s": 49.381,
+"e": 49.484,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "bullets",
+"s": 49.552,
+"e": 49.825,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "per",
+"s": 49.894,
+"e": 49.962,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "bird,",
+"s": 50.099,
+"e": 50.509,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "by",
+"s": 50.543,
+"e": 50.578,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "his",
+"s": 50.68,
+"e": 50.783,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "own",
+"s": 50.851,
+"e": 50.988,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "count.",
+"s": 51.159,
+"e": 51.535,
+"speaker": "narrator",
+"seg": "seg4_second"
+},
+{
+"w": "In",
+"s": 51.628,
+"e": 51.765,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "December,",
+"s": 51.97,
+"e": 52.414,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "the",
+"s": 52.448,
+"e": 52.482,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "major",
+"s": 52.551,
+"e": 52.756,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "was",
+"s": 52.824,
+"e": 52.961,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "recalled.",
+"s": 53.064,
+"e": 53.645,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "The",
+"s": 53.85,
+"e": 53.918,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "government",
+"s": 54.089,
+"e": 54.26,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "fell",
+"s": 54.329,
+"e": 54.397,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "back",
+"s": 54.465,
+"e": 54.602,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "on",
+"s": 54.671,
+"e": 54.739,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "bounties",
+"s": 54.807,
+"e": 55.149,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "instead,",
+"s": 55.218,
+"e": 55.833,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "and",
+"s": 55.867,
+"e": 55.901,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "in",
+"s": 55.97,
+"e": 56.038,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "just",
+"s": 56.141,
+"e": 56.243,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "six",
+"s": 56.312,
+"e": 56.517,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "months",
+"s": 56.585,
+"e": 56.859,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "in",
+"s": 56.893,
+"e": 56.927,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "1934,",
+"s": 56.995,
+"e": 58.089,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "farmers",
+"s": 58.158,
+"e": 58.363,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "claimed",
+"s": 58.431,
+"e": 58.636,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "over",
+"s": 58.705,
+"e": 58.841,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "fifty-seven",
+"s": 59.047,
+"e": 59.594,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "thousand",
+"s": 59.799,
+"e": 60.141,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "bounties.",
+"s": 60.209,
+"e": 60.893,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "The",
+"s": 61.098,
+"e": 61.166,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "army",
+"s": 61.235,
+"e": 61.44,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "needed",
+"s": 61.576,
+"e": 61.713,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "ten",
+"s": 61.85,
+"e": 61.987,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "bullets",
+"s": 62.055,
+"e": 62.329,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "for",
+"s": 62.397,
+"e": 62.465,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "every",
+"s": 62.534,
+"e": 62.739,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "bird.",
+"s": 62.807,
+"e": 63.423,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "The",
+"s": 63.491,
+"e": 63.559,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "bounty",
+"s": 63.594,
+"e": 63.97,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "only",
+"s": 64.175,
+"e": 64.38,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "needed",
+"s": 64.482,
+"e": 64.585,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "paperwork.",
+"s": 64.653,
+"e": 65.337,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+}
+]

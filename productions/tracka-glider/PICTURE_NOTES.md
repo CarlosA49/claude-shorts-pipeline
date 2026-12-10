@@ -1,0 +1,5 @@
+# Picture notes: The Jet That Ran Out of Fuel (composition `Glider`)
+Code: `src/videos/glider/` (copied look kit from `ratbounty`: toon, ink, lensblur, grade, shade, cardshade; new story, sets, cards, cast, world, lights). 1080x1920, 30 fps, 1870 frames (voice 61.91 s + 12 tail). 27 shots, every cut on a word start of words.json; dissolves (8 f) only at 876 and 957 (glider flashback). Stills: `out/tracka-glider/stills/`, sheet `review/stills_sheet.jpg`.
+Cuts: 0,40,96,170,251,350,409,456,508,584,624,672,774,833,876,957,1039,1104,1173,1233,1307,1400,1466,1520,1572,1665,1757.
+Simplifications: crew and inserts are screen-anchored cards over simple 3D sets; storyboard shots 10 (alarm) and 11 (engine) are separate shots; shots 26-27 of the storyboard merged (question mark pops after an inner cut at 1734); no captain/FO secondary beats in shots 15-16; plain white jet, no markings.
+Weak spots: crew float above ground in apron shots (hidden by framing); jet is distant and small in shots 1, 18, 22; dotted glide line is sparse; passenger crowd (shot 26) overlaps; family in shot 27 is small; cockpit set is a plain box.

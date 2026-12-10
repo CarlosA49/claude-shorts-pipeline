@@ -1,0 +1,37 @@
+[
+ {
+  "segment": "seg1_hook",
+  "key": "693bcb9e38ebb298",
+  "generation_id": "9iQmQ74zPDhIDUimBnLZ",
+  "credits": 562,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg2_burst",
+  "key": "16d290d70a9c76eb",
+  "generation_id": "I3Idkm56iuHyxSvEP1Me",
+  "credits": 612,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_damage",
+  "key": "2af28010f5215065",
+  "generation_id": "TTOpk0yis5KshmWBv1mQ",
+  "credits": 366,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg4_cold",
+  "key": "64d81f83481a92d2",
+  "generation_id": "So07WHVLdKh8MlOp5tMR",
+  "credits": 358,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg5_payoff",
+  "key": "e8bd4e637adeb5ff",
+  "generation_id": "0EpzFC1FpOsvJ4VzGaCj",
+  "credits": 546,
+  "takes_generated": 2
+ }
+]

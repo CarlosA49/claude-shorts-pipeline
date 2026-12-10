@@ -1,0 +1,14 @@
+# Blocky character "Tom" parts, same dimensions as blender/kit/rig.py build_character (S = 0.3 m per stud).
+# Groups mirror the bone hierarchy. Face decals are NOT here (Forma has no image textures).
+S = 0.3
+Tom_torso = box(2 * S, 1 * S, 2 * S, at=(0, 0, 3.0 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_shirt", color=(0.4845, 0.7354, 0.9777), roughness=0.55) | group("Tom/Hips/Torso")
+Tom_head = cyl(0.62 * S, 1.2 * S, segs=32, at=(0, 0, 4.6 * S)) | bevel(top_rim, 0.05, segs=3) | bevel(bottom_rim, 0.05, segs=3) | mat("Tom_skin", color=(1.0000, 0.9063, 0.7014), roughness=0.55) | group("Tom/Hips/Torso/Head")
+Tom_hair = box(1.36 * S, 1.36 * S, 0.45 * S, at=(0, 0.05 * S, 5.15 * S)) | bevel(all, 0.025) | subsurf(levels=2, crease=true) | mat("Tom_hair", color=(0.5371, 0.4236, 0.3133), roughness=0.7) | group("Tom/Hips/Torso/Head")
+Tom_armL = box(1 * S, 1 * S, 2 * S, at=(-1.5 * S, 0, 3.0 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_skin", color=(1.0000, 0.9063, 0.7014), roughness=0.55) | group("Tom/Hips/Torso/ArmL")
+Tom_armR = box(1 * S, 1 * S, 2 * S, at=(1.5 * S, 0, 3.0 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_skin", color=(1.0000, 0.9063, 0.7014), roughness=0.55) | group("Tom/Hips/Torso/ArmR")
+Tom_sleeveL = box(1.04 * S, 1.04 * S, 0.8 * S, at=(-1.5 * S, 0, 3.6 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_shirt", color=(0.4845, 0.7354, 0.9777), roughness=0.55) | group("Tom/Hips/Torso/ArmL")
+Tom_sleeveR = box(1.04 * S, 1.04 * S, 0.8 * S, at=(1.5 * S, 0, 3.6 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_shirt", color=(0.4845, 0.7354, 0.9777), roughness=0.55) | group("Tom/Hips/Torso/ArmR")
+Tom_legL = box(1 * S, 1 * S, 2 * S, at=(-0.5 * S, 0, 1.0 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_pants", color=(0.4236, 0.4845, 0.6262), roughness=0.55) | group("Tom/Hips/LegL")
+Tom_legR = box(1 * S, 1 * S, 2 * S, at=(0.5 * S, 0, 1.0 * S)) | bevel(all, 0.03) | subsurf(levels=2, crease=true) | mat("Tom_pants", color=(0.4236, 0.4845, 0.6262), roughness=0.55) | group("Tom/Hips/LegR")
+Tom_shoeL = box(1.1 * S, 1.5 * S, 0.45 * S, at=(-0.5 * S, -0.2 * S, 0.225 * S)) | bevel(all, 0.04) | subsurf(levels=2, crease=true) | mat("Tom_shoes", color=(0.9547, 0.4236, 0.4236), roughness=0.4) | group("Tom/Hips/LegL/ShoeL")
+Tom_shoeR = box(1.1 * S, 1.5 * S, 0.45 * S, at=(0.5 * S, -0.2 * S, 0.225 * S)) | bevel(all, 0.04) | subsurf(levels=2, crease=true) | mat("Tom_shoes", color=(0.9547, 0.4236, 0.4236), roughness=0.4) | group("Tom/Hips/LegR/ShoeR")

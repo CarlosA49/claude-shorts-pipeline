@@ -1,0 +1,332 @@
+[
+{
+"text": "A",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "passenger",
+"type": "word",
+"start": 0.28,
+"end": 0.64
+},
+{
+"text": "jet",
+"type": "word",
+"start": 0.72,
+"end": 0.96
+},
+{
+"text": "ran",
+"type": "word",
+"start": 1.04,
+"end": 1.2
+},
+{
+"text": "out",
+"type": "word",
+"start": 1.24,
+"end": 1.28
+},
+{
+"text": "of",
+"type": "word",
+"start": 1.36,
+"end": 1.44
+},
+{
+"text": "fuel",
+"type": "word",
+"start": 1.52,
+"end": 1.84
+},
+{
+"text": "at",
+"type": "word",
+"start": 1.96,
+"end": 2.08
+},
+{
+"text": "41,000",
+"type": "word",
+"start": 2.2,
+"end": 2.48
+},
+{
+"text": "feet,",
+"type": "word",
+"start": 2.64,
+"end": 3.52
+},
+{
+"text": "because",
+"type": "word",
+"start": 3.68,
+"end": 3.84
+},
+{
+"text": "someone",
+"type": "word",
+"start": 4,
+"end": 4.16
+},
+{
+"text": "used",
+"type": "word",
+"start": 4.28,
+"end": 4.4
+},
+{
+"text": "pounds",
+"type": "word",
+"start": 4.48,
+"end": 4.96
+},
+{
+"text": "instead",
+"type": "word",
+"start": 5.12,
+"end": 5.28
+},
+{
+"text": "of",
+"type": "word",
+"start": 5.36,
+"end": 5.44
+},
+{
+"text": "kilograms.",
+"type": "word",
+"start": 5.52,
+"end": 6.48
+},
+{
+"text": "It",
+"type": "word",
+"start": 6.52,
+"end": 6.56
+},
+{
+"text": "was",
+"type": "word",
+"start": 6.64,
+"end": 6.72
+},
+{
+"text": "1983,",
+"type": "word",
+"start": 6.76,
+"end": 7.92
+},
+{
+"text": "the",
+"type": "word",
+"start": 8,
+"end": 8.08
+},
+{
+"text": "airline",
+"type": "word",
+"start": 8.16,
+"end": 8.4
+},
+{
+"text": "was",
+"type": "word",
+"start": 8.48,
+"end": 8.56
+},
+{
+"text": "switching",
+"type": "word",
+"start": 8.68,
+"end": 8.88
+},
+{
+"text": "to",
+"type": "word",
+"start": 8.92,
+"end": 8.96
+},
+{
+"text": "metric,",
+"type": "word",
+"start": 9.04,
+"end": 9.6
+},
+{
+"text": "and",
+"type": "word",
+"start": 9.64,
+"end": 9.68
+},
+{
+"text": "its",
+"type": "word",
+"start": 9.76,
+"end": 9.92
+},
+{
+"text": "Boeing",
+"type": "word",
+"start": 9.96,
+"end": 10.24
+},
+{
+"text": "767",
+"type": "word",
+"start": 10.32,
+"end": 11.12
+},
+{
+"text": "needed",
+"type": "word",
+"start": 11.2,
+"end": 11.44
+},
+{
+"text": "fuel",
+"type": "word",
+"start": 11.52,
+"end": 11.84
+},
+{
+"text": "counted",
+"type": "word",
+"start": 11.96,
+"end": 12.16
+},
+{
+"text": "in",
+"type": "word",
+"start": 12.24,
+"end": 12.32
+},
+{
+"text": "kilograms.",
+"type": "word",
+"start": 12.4,
+"end": 13.36
+},
+{
+"text": "Worse,",
+"type": "word",
+"start": 13.4,
+"end": 14
+},
+{
+"text": "the",
+"type": "word",
+"start": 14.08,
+"end": 14.16
+},
+{
+"text": "fuel",
+"type": "word",
+"start": 14.28,
+"end": 14.4
+},
+{
+"text": "gauges",
+"type": "word",
+"start": 14.48,
+"end": 14.72
+},
+{
+"text": "were",
+"type": "word",
+"start": 14.84,
+"end": 14.96
+},
+{
+"text": "blank,",
+"type": "word",
+"start": 15.16,
+"end": 15.6
+},
+{
+"text": "so",
+"type": "word",
+"start": 15.68,
+"end": 15.76
+},
+{
+"text": "the",
+"type": "word",
+"start": 15.84,
+"end": 15.92
+},
+{
+"text": "tanks",
+"type": "word",
+"start": 16,
+"end": 16.16
+},
+{
+"text": "were",
+"type": "word",
+"start": 16.24,
+"end": 16.32
+},
+{
+"text": "measured",
+"type": "word",
+"start": 16.4,
+"end": 16.64
+},
+{
+"text": "by",
+"type": "word",
+"start": 16.76,
+"end": 16.88
+},
+{
+"text": "hand,",
+"type": "word",
+"start": 17.08,
+"end": 17.44
+},
+{
+"text": "and",
+"type": "word",
+"start": 17.48,
+"end": 17.52
+},
+{
+"text": "the",
+"type": "word",
+"start": 17.6,
+"end": 17.68
+},
+{
+"text": "math",
+"type": "word",
+"start": 17.84,
+"end": 18
+},
+{
+"text": "used",
+"type": "word",
+"start": 18.08,
+"end": 18.24
+},
+{
+"text": "the",
+"type": "word",
+"start": 18.32,
+"end": 18.4
+},
+{
+"text": "wrong",
+"type": "word",
+"start": 18.52,
+"end": 18.64
+},
+{
+"text": "number.",
+"type": "word",
+"start": 18.72,
+"end": 19.36
+}
+]

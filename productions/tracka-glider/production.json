@@ -1,0 +1,25 @@
+{
+ "slug": "tracka-glider",
+ "preset": "cartoon3d",
+ "out": "out/tracka-glider",
+ "vars": {
+  "comp": "Glider",
+  "video_dir": "glider",
+  "frames": "1870",
+  "width": "1080",
+  "height": "1920",
+  "scale": "1",
+  "audio_script": "{prod}/audio/glider_audio.py",
+  "shots_json": "{prod}/shots.json",
+  "allowed_pops": "[]"
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  }
+ },
+ "title": "The Jet That Ran Out of Fuel (Track A)"
+}

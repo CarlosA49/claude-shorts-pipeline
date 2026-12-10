@@ -1,0 +1,2270 @@
+[
+{
+"w": "In",
+"s": 0.0,
+"e": 0.11,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "my",
+"s": 0.193,
+"e": 0.276,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "world,",
+"s": 0.331,
+"e": 0.662,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "a",
+"s": 0.717,
+"e": 0.745,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "library",
+"s": 0.772,
+"e": 1.048,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "book",
+"s": 1.103,
+"e": 1.214,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "that's",
+"s": 1.269,
+"e": 1.379,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "late",
+"s": 1.434,
+"e": 1.6,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "grows",
+"s": 1.71,
+"e": 1.876,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "legs.",
+"s": 1.986,
+"e": 2.428,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "So",
+"s": 2.538,
+"e": 2.648,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "what",
+"s": 2.703,
+"e": 2.759,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "does",
+"s": 2.814,
+"e": 2.869,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "a",
+"s": 2.897,
+"e": 2.924,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "book",
+"s": 2.979,
+"e": 3.145,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "do",
+"s": 3.2,
+"e": 3.31,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "after",
+"s": 3.421,
+"e": 3.531,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "ten",
+"s": 3.586,
+"e": 3.697,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "days?",
+"s": 3.752,
+"e": 4.166,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Day",
+"s": 4.303,
+"e": 4.414,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "one,",
+"s": 4.469,
+"e": 4.855,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "tiny",
+"s": 4.91,
+"e": 5.076,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "legs.",
+"s": 5.131,
+"e": 5.517,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Day",
+"s": 5.628,
+"e": 5.683,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "four,",
+"s": 5.793,
+"e": 6.179,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "it",
+"s": 6.234,
+"e": 6.29,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "learns",
+"s": 6.345,
+"e": 6.455,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "your",
+"s": 6.51,
+"e": 6.621,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "address.",
+"s": 6.676,
+"e": 7.062,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Day",
+"s": 7.228,
+"e": 7.283,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "seven,",
+"s": 7.393,
+"e": 7.779,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "it",
+"s": 7.834,
+"e": 7.89,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "learns",
+"s": 7.945,
+"e": 8.055,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "to",
+"s": 8.11,
+"e": 8.138,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "open",
+"s": 8.166,
+"e": 8.331,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "doors.",
+"s": 8.386,
+"e": 8.8,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Day",
+"s": 8.883,
+"e": 8.993,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "ten,",
+"s": 9.048,
+"e": 9.434,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "it",
+"s": 9.49,
+"e": 9.545,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "comes",
+"s": 9.6,
+"e": 9.766,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "looking",
+"s": 9.821,
+"e": 10.041,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "for",
+"s": 10.097,
+"e": 10.152,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "you.",
+"s": 10.207,
+"e": 10.593,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "I'm",
+"s": 10.648,
+"e": 10.759,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Theo,",
+"s": 10.814,
+"e": 11.2,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "I'm",
+"s": 11.228,
+"e": 11.31,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "ten,",
+"s": 11.366,
+"e": 11.697,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "and",
+"s": 11.779,
+"e": 11.862,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "I",
+"s": 11.917,
+"e": 11.972,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "forget",
+"s": 12.028,
+"e": 12.303,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "everything.",
+"s": 12.469,
+"e": 12.966,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "My",
+"s": 13.076,
+"e": 13.186,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "lunch.",
+"s": 13.241,
+"e": 13.572,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "My",
+"s": 13.738,
+"e": 13.793,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "homework.",
+"s": 13.848,
+"e": 14.4,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Once,",
+"s": 14.51,
+"e": 14.786,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "my",
+"s": 14.841,
+"e": 14.952,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "own",
+"s": 15.007,
+"e": 15.062,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "birthday.",
+"s": 15.117,
+"e": 15.669,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "So",
+"s": 15.834,
+"e": 16.0,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "my",
+"s": 16.055,
+"e": 16.166,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "library",
+"s": 16.303,
+"e": 16.441,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "book,",
+"s": 16.497,
+"e": 16.772,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Big",
+"s": 16.828,
+"e": 16.938,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Volcanoes,",
+"s": 17.021,
+"e": 17.49,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "was",
+"s": 17.572,
+"e": 17.655,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "ten",
+"s": 17.738,
+"e": 17.821,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "days",
+"s": 17.876,
+"e": 18.041,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "late.",
+"s": 18.097,
+"e": 18.428,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "On",
+"s": 18.455,
+"e": 18.483,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "the",
+"s": 18.538,
+"e": 18.566,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "day",
+"s": 18.593,
+"e": 18.703,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "it",
+"s": 18.731,
+"e": 18.759,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "was",
+"s": 18.814,
+"e": 18.869,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "due,",
+"s": 18.924,
+"e": 19.255,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Mom",
+"s": 19.338,
+"e": 19.421,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "said,",
+"s": 19.476,
+"e": 19.862,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Rule",
+"s": 19.99,
+"e": 20.256,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "number",
+"s": 20.323,
+"e": 20.523,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "one",
+"s": 20.656,
+"e": 20.856,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "in",
+"s": 20.89,
+"e": 20.923,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "this",
+"s": 20.99,
+"e": 21.123,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "house.",
+"s": 21.323,
+"e": 21.69,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "We",
+"s": 21.856,
+"e": 22.056,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "always",
+"s": 22.123,
+"e": 22.523,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "give",
+"s": 22.59,
+"e": 22.723,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "things",
+"s": 22.79,
+"e": 22.99,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "back.",
+"s": 23.056,
+"e": 23.59,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "I",
+"s": 23.706,
+"e": 23.816,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "said,",
+"s": 23.899,
+"e": 24.147,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "\"Tomorrow,",
+"s": 24.258,
+"e": 24.534,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Mom.\"",
+"s": 24.644,
+"e": 24.975,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Then",
+"s": 25.03,
+"e": 25.085,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 25.14,
+"e": 25.196,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "said",
+"s": 25.251,
+"e": 25.306,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "it",
+"s": 25.361,
+"e": 25.416,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "nine",
+"s": 25.527,
+"e": 25.747,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "more",
+"s": 25.83,
+"e": 25.913,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "times.",
+"s": 26.106,
+"e": 26.575,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "On",
+"s": 26.658,
+"e": 26.74,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "day",
+"s": 26.823,
+"e": 26.906,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "one,",
+"s": 26.961,
+"e": 27.237,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "my",
+"s": 27.292,
+"e": 27.403,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "book",
+"s": 27.485,
+"e": 27.568,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "grew",
+"s": 27.596,
+"e": 27.789,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "tiny",
+"s": 27.927,
+"e": 28.065,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "legs.",
+"s": 28.12,
+"e": 28.616,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "How",
+"s": 28.672,
+"e": 28.727,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "do",
+"s": 28.754,
+"e": 28.782,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "you",
+"s": 28.809,
+"e": 28.837,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "hide",
+"s": 28.892,
+"e": 28.947,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "a",
+"s": 29.003,
+"e": 29.113,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "book",
+"s": 29.168,
+"e": 29.223,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "that",
+"s": 29.278,
+"e": 29.389,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "walks?",
+"s": 29.444,
+"e": 29.996,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 30.051,
+"e": 30.106,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "tried",
+"s": 30.134,
+"e": 30.216,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "my",
+"s": 30.272,
+"e": 30.382,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "closet,",
+"s": 30.465,
+"e": 30.878,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 30.906,
+"e": 30.934,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "laundry",
+"s": 30.989,
+"e": 31.209,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "pile,",
+"s": 31.265,
+"e": 31.596,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "and",
+"s": 31.678,
+"e": 31.761,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 31.789,
+"e": 31.816,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "cereal",
+"s": 31.872,
+"e": 32.092,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "box.",
+"s": 32.147,
+"e": 32.589,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Every",
+"s": 32.699,
+"e": 32.809,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "time,",
+"s": 32.947,
+"e": 33.14,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 33.168,
+"e": 33.196,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "heard",
+"s": 33.251,
+"e": 33.361,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "thump,",
+"s": 33.472,
+"e": 33.747,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "thump,",
+"s": 33.775,
+"e": 34.023,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "thump",
+"s": 34.051,
+"e": 34.189,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "behind",
+"s": 34.299,
+"e": 34.52,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "me.",
+"s": 34.575,
+"e": 34.906,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "On",
+"s": 34.961,
+"e": 35.016,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "day",
+"s": 35.072,
+"e": 35.182,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "four,",
+"s": 35.292,
+"e": 35.568,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "it",
+"s": 35.623,
+"e": 35.734,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "followed",
+"s": 35.789,
+"e": 35.954,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "me",
+"s": 36.009,
+"e": 36.065,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "around",
+"s": 36.147,
+"e": 36.23,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 36.285,
+"e": 36.34,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "kitchen.",
+"s": 36.396,
+"e": 36.892,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "On",
+"s": 36.947,
+"e": 37.003,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "day",
+"s": 37.058,
+"e": 37.113,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "seven,",
+"s": 37.223,
+"e": 37.554,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 37.609,
+"e": 37.72,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "locked",
+"s": 37.803,
+"e": 37.885,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "my",
+"s": 37.94,
+"e": 37.996,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "bedroom",
+"s": 38.078,
+"e": 38.216,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "door.",
+"s": 38.272,
+"e": 38.713,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "It",
+"s": 38.796,
+"e": 38.878,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "opened",
+"s": 38.934,
+"e": 39.154,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 39.209,
+"e": 39.265,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "door.",
+"s": 39.403,
+"e": 39.816,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "On",
+"s": 39.872,
+"e": 39.927,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "day",
+"s": 39.982,
+"e": 40.037,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "eight,",
+"s": 40.147,
+"e": 40.423,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 40.506,
+"e": 40.589,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "jammed",
+"s": 40.644,
+"e": 40.809,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "a",
+"s": 40.865,
+"e": 40.92,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "chair",
+"s": 41.003,
+"e": 41.085,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "under",
+"s": 41.168,
+"e": 41.251,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 41.278,
+"e": 41.306,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "handle.",
+"s": 41.361,
+"e": 41.803,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "It",
+"s": 41.885,
+"e": 41.968,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "pushed",
+"s": 42.051,
+"e": 42.189,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 42.244,
+"e": 42.299,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "chair.",
+"s": 42.354,
+"e": 42.851,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "On",
+"s": 42.906,
+"e": 42.961,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "day",
+"s": 43.016,
+"e": 43.072,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "ten,",
+"s": 43.127,
+"e": 43.458,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 43.513,
+"e": 43.623,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "woke",
+"s": 43.706,
+"e": 43.789,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "up,",
+"s": 43.844,
+"e": 44.009,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "and",
+"s": 44.037,
+"e": 44.065,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "it",
+"s": 44.092,
+"e": 44.12,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "was",
+"s": 44.175,
+"e": 44.285,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "standing",
+"s": 44.423,
+"e": 44.561,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "on",
+"s": 44.616,
+"e": 44.672,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "my",
+"s": 44.727,
+"e": 44.782,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "pillow.",
+"s": 44.837,
+"e": 45.278,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Its",
+"s": 45.334,
+"e": 45.389,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "cover",
+"s": 45.444,
+"e": 45.609,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "said",
+"s": 45.665,
+"e": 45.83,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "volcanoes.",
+"s": 45.996,
+"e": 46.713,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Its",
+"s": 46.796,
+"e": 46.878,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "face",
+"s": 46.934,
+"e": 47.099,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "looked",
+"s": 47.154,
+"e": 47.375,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "ready",
+"s": 47.458,
+"e": 47.54,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "to",
+"s": 47.596,
+"e": 47.651,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "erupt.",
+"s": 47.706,
+"e": 48.092,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 48.175,
+"e": 48.258,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "screamed",
+"s": 48.313,
+"e": 48.644,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "and",
+"s": 48.699,
+"e": 48.754,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "ran.",
+"s": 48.809,
+"e": 49.196,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "It",
+"s": 49.251,
+"e": 49.306,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "chased",
+"s": 49.334,
+"e": 49.472,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "me",
+"s": 49.527,
+"e": 49.582,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "down",
+"s": 49.637,
+"e": 49.692,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 49.72,
+"e": 49.747,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "hallway,",
+"s": 49.803,
+"e": 50.134,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "pages",
+"s": 50.299,
+"e": 50.465,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "flapping.",
+"s": 50.492,
+"e": 50.961,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Thump,",
+"s": 50.989,
+"e": 51.237,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "thump,",
+"s": 51.265,
+"e": 51.513,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "thump.",
+"s": 51.568,
+"e": 51.954,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 52.009,
+"e": 52.065,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "skidded",
+"s": 52.12,
+"e": 52.285,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "into",
+"s": 52.34,
+"e": 52.451,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 52.506,
+"e": 52.561,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "kitchen,",
+"s": 52.589,
+"e": 52.865,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "and",
+"s": 52.892,
+"e": 52.947,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Mom",
+"s": 53.003,
+"e": 53.113,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "said,",
+"s": 53.168,
+"e": 53.554,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Is",
+"s": 53.739,
+"e": 53.939,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "that",
+"s": 54.006,
+"e": 54.072,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "our",
+"s": 54.139,
+"e": 54.206,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "library",
+"s": 54.339,
+"e": 54.672,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "book?",
+"s": 54.739,
+"e": 55.172,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "Take",
+"s": 55.339,
+"e": 55.472,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "it",
+"s": 55.539,
+"e": 55.606,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "back.",
+"s": 55.739,
+"e": 56.039,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "Right",
+"s": 56.206,
+"e": 56.406,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "now.",
+"s": 56.472,
+"e": 56.939,
+"speaker": "mom",
+"seg": "m2"
+},
+{
+"w": "I",
+"s": 57.071,
+"e": 57.181,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "said,",
+"s": 57.264,
+"e": 57.512,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "\"I'm",
+"s": 57.539,
+"e": 57.622,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "sorry,\"",
+"s": 57.733,
+"e": 58.229,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "and",
+"s": 58.284,
+"e": 58.339,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "held",
+"s": 58.422,
+"e": 58.505,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "out",
+"s": 58.533,
+"e": 58.56,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "my",
+"s": 58.615,
+"e": 58.671,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "hand.",
+"s": 58.726,
+"e": 59.084,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "The",
+"s": 59.222,
+"e": 59.277,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "book",
+"s": 59.36,
+"e": 59.443,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "stopped",
+"s": 59.498,
+"e": 59.719,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "stomping.",
+"s": 59.774,
+"e": 60.105,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "It",
+"s": 60.271,
+"e": 60.381,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "grabbed",
+"s": 60.436,
+"e": 60.546,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "my",
+"s": 60.602,
+"e": 60.712,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "finger",
+"s": 60.795,
+"e": 60.877,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "with",
+"s": 60.933,
+"e": 61.043,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "one",
+"s": 61.098,
+"e": 61.208,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "page,",
+"s": 61.264,
+"e": 61.539,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "and",
+"s": 61.595,
+"e": 61.65,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "we",
+"s": 61.705,
+"e": 61.76,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "walked",
+"s": 61.815,
+"e": 61.926,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "to",
+"s": 61.953,
+"e": 61.981,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "the",
+"s": 62.036,
+"e": 62.064,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "library",
+"s": 62.091,
+"e": 62.367,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "together.",
+"s": 62.422,
+"e": 62.864,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "At",
+"s": 62.919,
+"e": 62.974,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "the",
+"s": 63.002,
+"e": 63.029,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "book",
+"s": 63.084,
+"e": 63.195,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "drop,",
+"s": 63.305,
+"e": 63.526,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "it",
+"s": 63.581,
+"e": 63.636,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "climbed",
+"s": 63.691,
+"e": 63.912,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "into",
+"s": 63.995,
+"e": 64.077,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "the",
+"s": 64.105,
+"e": 64.133,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "slot",
+"s": 64.188,
+"e": 64.408,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "by",
+"s": 64.464,
+"e": 64.519,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "itself.",
+"s": 64.602,
+"e": 65.126,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "Then",
+"s": 65.264,
+"e": 65.402,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "it",
+"s": 65.457,
+"e": 65.512,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "turned",
+"s": 65.567,
+"e": 65.677,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "around",
+"s": 65.733,
+"e": 66.008,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "and",
+"s": 66.064,
+"e": 66.119,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "waved",
+"s": 66.174,
+"e": 66.339,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "goodbye.",
+"s": 66.395,
+"e": 66.781,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "The",
+"s": 66.891,
+"e": 66.946,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "slot",
+"s": 67.002,
+"e": 67.167,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "went",
+"s": 67.222,
+"e": 67.388,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "clang.",
+"s": 67.443,
+"e": 67.884,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "Best",
+"s": 68.077,
+"e": 68.243,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "sound",
+"s": 68.298,
+"e": 68.519,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "ever.",
+"s": 68.684,
+"e": 69.015,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "I",
+"s": 69.126,
+"e": 69.181,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "have",
+"s": 69.291,
+"e": 69.402,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "never",
+"s": 69.484,
+"e": 69.567,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "been",
+"s": 69.622,
+"e": 69.733,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "late",
+"s": 69.815,
+"e": 69.898,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "since.",
+"s": 69.953,
+"e": 70.339,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "That",
+"s": 70.45,
+"e": 70.56,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "night,",
+"s": 70.615,
+"e": 70.891,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "I",
+"s": 70.946,
+"e": 71.002,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "promised",
+"s": 71.084,
+"e": 71.277,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "Mom,",
+"s": 71.388,
+"e": 71.719,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "never",
+"s": 71.829,
+"e": 72.05,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "again.",
+"s": 72.16,
+"e": 72.629,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "She",
+"s": 72.767,
+"e": 72.877,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "went",
+"s": 72.933,
+"e": 73.043,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "pale.",
+"s": 73.098,
+"e": 73.484,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "Mom",
+"s": 73.595,
+"e": 73.76,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "said,",
+"s": 73.871,
+"e": 74.202,
+"speaker": "narrator",
+"seg": "n3"
+},
+{
+"w": "Rule",
+"s": 74.359,
+"e": 74.626,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "number",
+"s": 74.693,
+"e": 74.893,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "two.",
+"s": 74.959,
+"e": 75.559,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "Nobody",
+"s": 75.793,
+"e": 76.193,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "opens",
+"s": 76.326,
+"e": 76.593,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "the",
+"s": 76.626,
+"e": 76.659,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "attic.",
+"s": 76.726,
+"e": 77.326,
+"speaker": "mom",
+"seg": "m3"
+},
+{
+"w": "Above",
+"s": 77.514,
+"e": 77.735,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "us,",
+"s": 77.79,
+"e": 78.066,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "the",
+"s": 78.121,
+"e": 78.176,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "hatch",
+"s": 78.231,
+"e": 78.452,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "creaked.",
+"s": 78.507,
+"e": 79.004,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "Out",
+"s": 79.169,
+"e": 79.335,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "stepped",
+"s": 79.39,
+"e": 79.556,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "a",
+"s": 79.583,
+"e": 79.611,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "book",
+"s": 79.666,
+"e": 79.831,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "as",
+"s": 79.887,
+"e": 79.997,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "big",
+"s": 80.107,
+"e": 80.218,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "as",
+"s": 80.245,
+"e": 80.273,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "a",
+"s": 80.328,
+"e": 80.383,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "door,",
+"s": 80.438,
+"e": 80.935,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "covered",
+"s": 81.045,
+"e": 81.156,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "in",
+"s": 81.211,
+"e": 81.266,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "dust,",
+"s": 81.321,
+"e": 81.707,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "and",
+"s": 81.763,
+"e": 81.818,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "twenty-six",
+"s": 81.873,
+"e": 82.369,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "years",
+"s": 82.425,
+"e": 82.59,
+"speaker": "narrator",
+"seg": "n4"
+},
+{
+"w": "late.",
+"s": 82.645,
+"e": 83.031,
+"speaker": "narrator",
+"seg": "n4"
+}
+]

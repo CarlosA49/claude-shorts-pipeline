@@ -1,0 +1,25 @@
+{
+ "slug": "tracka-lead",
+ "title": "The Clean Room That Cleaned the Air (Track A)",
+ "preset": "cartoon3d",
+ "out": "out/tracka-lead",
+ "vars": {
+  "comp": "LeadClean",
+  "video_dir": "lead",
+  "frames": "1752",
+  "width": "1080",
+  "height": "1920",
+  "scale": "1",
+  "audio_script": "{prod}/audio/lead_audio.py",
+  "shots_json": "{prod}/shots.json",
+  "allowed_pops": "[]"
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_v4",
+ "voices": {
+  "narrator": {
+   "voice_id": "kc6hJOK1QW8vVAVhpSh6",
+   "voice_name": "Omar",
+   "source": "library"
+  },
+  "mom": {
+   "voice_id": "roYauZ4bOLAKvVZTPLre",
+   "voice_name": "Lena",
+   "source": "library"
+  }
+ },
+ "segments": [
+  {
+   "id": "n1",
+   "voice": "narrator",
+   "text": "[excited] In my world, every time you lie, your shoes grow a size. So when Mom asked,",
+   "cache": "fe5e5f1f3a06c5fc",
+   "generation_id": "Cxa7QHHvSv8LU1m9usha"
+  },
+  {
+   "id": "m1",
+   "voice": "mom",
+   "text": "[suspicious] Who ate the last cookie?",
+   "cache": "6cb8d6357ddfef42",
+   "generation_id": "g00kHl3cubL5sth1R0Ov"
+  },
+  {
+   "id": "n2",
+   "voice": "narrator",
+   "text": "I said, \"Not me.\" Then, \"It was the dog.\" Now I live in the hallway.",
+   "cache": "47b34d5b35c762e6",
+   "generation_id": "ss3PzwQphQ3GB5Zaibdj"
+  }
+ ]
+}

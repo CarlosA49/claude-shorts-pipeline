@@ -1,0 +1,2893 @@
+{
+ "flow_id": "z97XJrQ3BpYmMiEHNlwX",
+ "flow_created": false,
+ "url": "https://elevenlabs.io/app/flows/z97XJrQ3BpYmMiEHNlwX?<redacted>",
+ "flow_url": "https://elevenlabs.io/app/flows/z97XJrQ3BpYmMiEHNlwX?<redacted>",
+ "session_id": "0P2obSVykDmYkkiRJxV2",
+ "generations": [
+  {
+   "id": "GFDTkRHW4kUYXQSzd8qv",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "A Boston company painted its giant molasses tank brown, so nobody would notice it was leaking. The fifty-foot tank towered over the North End, built in a rush and never properly tested, and neighbors ",
+   "duration_secs": 16.24,
+   "created_at_unix_ms": 1796528865353,
+   "price": {
+    "credits": 281.00000000000006,
+    "price_cents": 5.620000000000001,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/0P2obSVykDmYkkiRJxV2/GFDTkRHW4kUYXQSzd8qv/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/0P2obSVykDmYkkiRJxV2/GFDTkRHW4kUYXQSzd8qv/content.mp3?<redacted>"
+  },
+  {
+   "id": "9iQmQ74zPDhIDUimBnLZ",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "A Boston company painted its giant molasses tank brown, so nobody would notice it was leaking. The fifty-foot tank towered over the North End, built in a rush and never properly tested, and neighbors ",
+   "duration_secs": 16.24,
+   "created_at_unix_ms": 1796528865390,
+   "price": {
+    "credits": 281.00000000000006,
+    "price_cents": 5.620000000000001,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/xiLbRX1EPEZSjv7ALyng/9iQmQ74zPDhIDUimBnLZ/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/xiLbRX1EPEZSjv7ALyng/9iQmQ74zPDhIDUimBnLZ/content.mp3?<redacted>"
+  },
+  {
+   "id": "I3Idkm56iuHyxSvEP1Me",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "Then, in mid-January 1919, a freezing spell broke and the day turned unusually mild. A fresh shipment had recently arrived. Around midday, the tank burst. More than two million gallons poured into the",
+   "duration_secs": 20.56,
+   "created_at_unix_ms": 1796528866412,
+   "price": {
+    "credits": 306,
+    "price_cents": 6.12,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/RhVHjqqE8vPCyfXQwVuy/I3Idkm56iuHyxSvEP1Me/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/RhVHjqqE8vPCyfXQwVuy/I3Idkm56iuHyxSvEP1Me/content.mp3?<redacted>"
+  },
+  {
+   "id": "THELvnunNclVsDqxrulT",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "Then, in mid-January 1919, a freezing spell broke and the day turned unusually mild. A fresh shipment had recently arrived. Around midday, the tank burst. More than two million gallons poured into the",
+   "duration_secs": 20.96,
+   "created_at_unix_ms": 1796528866445,
+   "price": {
+    "credits": 306,
+    "price_cents": 6.12,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/c2UPXAY2j3bPKUmcu7xj/THELvnunNclVsDqxrulT/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/c2UPXAY2j3bPKUmcu7xj/THELvnunNclVsDqxrulT/content.mp3?<redacted>"
+  },
+  {
+   "id": "MGP4wHBB7pI6W1C0OMUR",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "It swept buildings off their foundations, crashed into the elevated railway, and sent pieces of the steel tank flying. Twenty-one people died, and about a hundred and fifty were hurt.",
+   "duration_secs": 10.96,
+   "created_at_unix_ms": 1796528867498,
+   "price": {
+    "credits": 183,
+    "price_cents": 3.66,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/oSLkPrKSPwveGdl6RYoa/MGP4wHBB7pI6W1C0OMUR/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/oSLkPrKSPwveGdl6RYoa/MGP4wHBB7pI6W1C0OMUR/content.mp3?<redacted>"
+  },
+  {
+   "id": "TTOpk0yis5KshmWBv1mQ",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "It swept buildings off their foundations, crashed into the elevated railway, and sent pieces of the steel tank flying. Twenty-one people died, and about a hundred and fifty were hurt.",
+   "duration_secs": 10.88,
+   "created_at_unix_ms": 1796528867556,
+   "price": {
+    "credits": 183,
+    "price_cents": 3.66,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/l3vdHaJB6qAPEWE9qFsJ/TTOpk0yis5KshmWBv1mQ/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/l3vdHaJB6qAPEWE9qFsJ/TTOpk0yis5KshmWBv1mQ/content.mp3?<redacted>"
+  },
+  {
+   "id": "So07WHVLdKh8MlOp5tMR",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "Then the cold took over. The molasses thickened, and every rescue got much harder. Navy cadets from a nearby ship, police and Red Cross nurses waded in anyway, and kept searching.",
+   "duration_secs": 11.92,
+   "created_at_unix_ms": 1796528868342,
+   "price": {
+    "credits": 179,
+    "price_cents": 3.58,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Mnxjh8VQyBswhBqwE5z1/So07WHVLdKh8MlOp5tMR/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Mnxjh8VQyBswhBqwE5z1/So07WHVLdKh8MlOp5tMR/content.mp3?<redacted>"
+  },
+  {
+   "id": "Kktr0KRNy54octvfDqH2",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "Then the cold took over. The molasses thickened, and every rescue got much harder. Navy cadets from a nearby ship, police and Red Cross nurses waded in anyway, and kept searching.",
+   "duration_secs": 11.84,
+   "created_at_unix_ms": 1796528868377,
+   "price": {
+    "credits": 179,
+    "price_cents": 3.58,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Lhj8ZjeHug2iQXUgbF45/Kktr0KRNy54octvfDqH2/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Lhj8ZjeHug2iQXUgbF45/Kktr0KRNy54octvfDqH2/content.mp3?<redacted>"
+  },
+  {
+   "id": "JF2KQsPn35Zn8HFc4kzG",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "The company blamed anarchists, but in 1925, a court-appointed auditor ruled that its own negligence was to blame, and it had to pay damages. Molasses has a reputation for being slow. But that wave was",
+   "duration_secs": 17.04,
+   "created_at_unix_ms": 1796528869222,
+   "price": {
+    "credits": 273.00000000000006,
+    "price_cents": 5.460000000000001,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/gJOovwojrqIUyKP7kp4E/JF2KQsPn35Zn8HFc4kzG/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/gJOovwojrqIUyKP7kp4E/JF2KQsPn35Zn8HFc4kzG/content.mp3?<redacted>"
+  },
+  {
+   "id": "0EpzFC1FpOsvJ4VzGaCj",
+   "status": "completed",
+   "model_id": "eleven_v4",
+   "modality": "audio",
+   "prompt": "The company blamed anarchists, but in 1925, a court-appointed auditor ruled that its own negligence was to blame, and it had to pay damages. Molasses has a reputation for being slow. But that wave was",
+   "duration_secs": 16.8,
+   "created_at_unix_ms": 1796528869257,
+   "price": {
+    "credits": 273.00000000000006,
+    "price_cents": 5.460000000000001,
+    "cost_fiat_currency": "usd"
+   },
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/o513G35czD91sdnAbFyO/0EpzFC1FpOsvJ4VzGaCj/content.mp3?<redacted>",
+   "thumbnail_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/o513G35czD91sdnAbFyO/0EpzFC1FpOsvJ4VzGaCj/content.mp3?<redacted>"
+  }
+ ],
+ "all_completed": true,
+ "has_failures": false,
+ "session_ids": [
+  "0P2obSVykDmYkkiRJxV2",
+  "xiLbRX1EPEZSjv7ALyng",
+  "RhVHjqqE8vPCyfXQwVuy",
+  "c2UPXAY2j3bPKUmcu7xj",
+  "oSLkPrKSPwveGdl6RYoa",
+  "l3vdHaJB6qAPEWE9qFsJ",
+  "Mnxjh8VQyBswhBqwE5z1",
+  "Lhj8ZjeHug2iQXUgbF45",
+  "gJOovwojrqIUyKP7kp4E",
+  "o513G35czD91sdnAbFyO"
+ ],
+ "media": [
+  {
+   "generation_id": "GFDTkRHW4kUYXQSzd8qv",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/0P2obSVykDmYkkiRJxV2/GFDTkRHW4kUYXQSzd8qv/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "A Boston company painted its giant molasses tank brown, so nobody would notice it was leaking. The fifty-foot tank towered over the North End, built in a rush and never properly tested, and neighbors could see syrup oozing from the seams. People even came with pails to collect it.",
+   "duration_secs": 16.24,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/0P2obSVykDmYkkiRJxV2/GFDTkRHW4kUYXQSzd8qv/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "A",
+     "type": "word",
+     "start": 0,
+     "end": 0.08
+    },
+    {
+     "text": "Boston",
+     "type": "word",
+     "start": 0.28,
+     "end": 0.48
+    },
+    {
+     "text": "company",
+     "type": "word",
+     "start": 0.56,
+     "end": 0.96
+    },
+    {
+     "text": "painted",
+     "type": "word",
+     "start": 1.067,
+     "end": 1.28
+    },
+    {
+     "text": "its",
+     "type": "word",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "text": "giant",
+     "type": "word",
+     "start": 1.6,
+     "end": 1.84
+    },
+    {
+     "text": "molasses",
+     "type": "word",
+     "start": 1.92,
+     "end": 2.4
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 2.48,
+     "end": 2.72
+    },
+    {
+     "text": "brown,",
+     "type": "word",
+     "start": 2.8,
+     "end": 3.44
+    },
+    {
+     "text": "so",
+     "type": "word",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "text": "nobody",
+     "type": "word",
+     "start": 3.76,
+     "end": 4
+    },
+    {
+     "text": "would",
+     "type": "word",
+     "start": 4.08,
+     "end": 4.16
+    },
+    {
+     "text": "notice",
+     "type": "word",
+     "start": 4.24,
+     "end": 4.48
+    },
+    {
+     "text": "it",
+     "type": "word",
+     "start": 4.52,
+     "end": 4.56
+    },
+    {
+     "text": "was",
+     "type": "word",
+     "start": 4.64,
+     "end": 4.72
+    },
+    {
+     "text": "leaking.",
+     "type": "word",
+     "start": 4.8,
+     "end": 5.68
+    },
+    {
+     "text": "The",
+     "type": "word",
+     "start": 5.76,
+     "end": 5.84
+    },
+    {
+     "text": "fifty-foot",
+     "type": "word",
+     "start": 5.92,
+     "end": 6.32
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 6.4,
+     "end": 6.64
+    },
+    {
+     "text": "towered",
+     "type": "word",
+     "start": 6.8,
+     "end": 7.2
+    },
+    {
+     "text": "over",
+     "type": "word",
+     "start": 7.28,
+     "end": 7.36
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 7.44,
+     "end": 7.52
+    },
+    {
+     "text": "North",
+     "type": "word",
+     "start": 7.64,
+     "end": 7.76
+    },
+    {
+     "text": "End,",
+     "type": "word",
+     "start": 7.84,
+     "end": 8.32
+    },
+    {
+     "text": "built",
+     "type": "word",
+     "start": 8.4,
+     "end": 8.56
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 8.64,
+     "end": 8.68
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 8.72,
+     "end": 8.8
+    },
+    {
+     "text": "rush",
+     "type": "word",
+     "start": 9,
+     "end": 9.2
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 9.32,
+     "end": 9.44
+    },
+    {
+     "text": "never",
+     "type": "word",
+     "start": 9.56,
+     "end": 9.68
+    },
+    {
+     "text": "properly",
+     "type": "word",
+     "start": 9.76,
+     "end": 10.16
+    },
+    {
+     "text": "tested,",
+     "type": "word",
+     "start": 10.4,
+     "end": 10.96
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 11.04,
+     "end": 11.12
+    },
+    {
+     "text": "neighbors",
+     "type": "word",
+     "start": 11.32,
+     "end": 11.52
+    },
+    {
+     "text": "could",
+     "type": "word",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "text": "see",
+     "type": "word",
+     "start": 11.76,
+     "end": 11.92
+    },
+    {
+     "text": "syrup",
+     "type": "word",
+     "start": 12,
+     "end": 12.4
+    },
+    {
+     "text": "oozing",
+     "type": "word",
+     "start": 12.48,
+     "end": 12.8
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 12.88,
+     "end": 12.96
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 13.04,
+     "end": 13.12
+    },
+    {
+     "text": "seams.",
+     "type": "word",
+     "start": 13.2,
+     "end": 14
+    },
+    {
+     "text": "People",
+     "type": "word",
+     "start": 14.16,
+     "end": 14.32
+    },
+    {
+     "text": "even",
+     "type": "word",
+     "start": 14.44,
+     "end": 14.56
+    },
+    {
+     "text": "came",
+     "type": "word",
+     "start": 14.64,
+     "end": 14.72
+    },
+    {
+     "text": "with",
+     "type": "word",
+     "start": 14.84,
+     "end": 14.96
+    },
+    {
+     "text": "pails",
+     "type": "word",
+     "start": 15,
+     "end": 15.36
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 15.44,
+     "end": 15.52
+    },
+    {
+     "text": "collect",
+     "type": "word",
+     "start": 15.72,
+     "end": 15.92
+    },
+    {
+     "text": "it.",
+     "type": "word",
+     "start": 16,
+     "end": 16.32
+    }
+   ]
+  },
+  {
+   "generation_id": "9iQmQ74zPDhIDUimBnLZ",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/xiLbRX1EPEZSjv7ALyng/9iQmQ74zPDhIDUimBnLZ/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "A Boston company painted its giant molasses tank brown, so nobody would notice it was leaking. The fifty-foot tank towered over the North End, built in a rush and never properly tested, and neighbors could see syrup oozing from the seams. People even came with pails to collect it.",
+   "duration_secs": 16.24,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/xiLbRX1EPEZSjv7ALyng/9iQmQ74zPDhIDUimBnLZ/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "A",
+     "type": "word",
+     "start": 0,
+     "end": 0.08
+    },
+    {
+     "text": "Boston",
+     "type": "word",
+     "start": 0.28,
+     "end": 0.48
+    },
+    {
+     "text": "company",
+     "type": "word",
+     "start": 0.56,
+     "end": 0.96
+    },
+    {
+     "text": "painted",
+     "type": "word",
+     "start": 1.04,
+     "end": 1.28
+    },
+    {
+     "text": "its",
+     "type": "word",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "text": "giant",
+     "type": "word",
+     "start": 1.6,
+     "end": 1.92
+    },
+    {
+     "text": "molasses",
+     "type": "word",
+     "start": 2,
+     "end": 2.48
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 2.6,
+     "end": 2.72
+    },
+    {
+     "text": "brown,",
+     "type": "word",
+     "start": 2.8,
+     "end": 3.44
+    },
+    {
+     "text": "so",
+     "type": "word",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "text": "nobody",
+     "type": "word",
+     "start": 3.76,
+     "end": 4.08
+    },
+    {
+     "text": "would",
+     "type": "word",
+     "start": 4.16,
+     "end": 4.24
+    },
+    {
+     "text": "notice",
+     "type": "word",
+     "start": 4.32,
+     "end": 4.56
+    },
+    {
+     "text": "it",
+     "type": "word",
+     "start": 4.6,
+     "end": 4.64
+    },
+    {
+     "text": "was",
+     "type": "word",
+     "start": 4.72,
+     "end": 4.8
+    },
+    {
+     "text": "leaking.",
+     "type": "word",
+     "start": 4.88,
+     "end": 5.76
+    },
+    {
+     "text": "The",
+     "type": "word",
+     "start": 5.84,
+     "end": 5.92
+    },
+    {
+     "text": "fifty-foot",
+     "type": "word",
+     "start": 6,
+     "end": 6.48
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 6.64,
+     "end": 6.8
+    },
+    {
+     "text": "towered",
+     "type": "word",
+     "start": 6.88,
+     "end": 7.28
+    },
+    {
+     "text": "over",
+     "type": "word",
+     "start": 7.36,
+     "end": 7.52
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 7.56,
+     "end": 7.6
+    },
+    {
+     "text": "North",
+     "type": "word",
+     "start": 7.68,
+     "end": 7.92
+    },
+    {
+     "text": "End,",
+     "type": "word",
+     "start": 8,
+     "end": 8.48
+    },
+    {
+     "text": "built",
+     "type": "word",
+     "start": 8.56,
+     "end": 8.72
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 8.8,
+     "end": 8.84
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 8.88,
+     "end": 8.96
+    },
+    {
+     "text": "rush",
+     "type": "word",
+     "start": 9.16,
+     "end": 9.36
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 9.48,
+     "end": 9.6
+    },
+    {
+     "text": "never",
+     "type": "word",
+     "start": 9.76,
+     "end": 9.92
+    },
+    {
+     "text": "properly",
+     "type": "word",
+     "start": 10.08,
+     "end": 10.32
+    },
+    {
+     "text": "tested,",
+     "type": "word",
+     "start": 10.56,
+     "end": 11.04
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 11.12,
+     "end": 11.2
+    },
+    {
+     "text": "neighbors",
+     "type": "word",
+     "start": 11.4,
+     "end": 11.6
+    },
+    {
+     "text": "could",
+     "type": "word",
+     "start": 11.68,
+     "end": 11.76
+    },
+    {
+     "text": "see",
+     "type": "word",
+     "start": 11.84,
+     "end": 12
+    },
+    {
+     "text": "syrup",
+     "type": "word",
+     "start": 12.08,
+     "end": 12.48
+    },
+    {
+     "text": "oozing",
+     "type": "word",
+     "start": 12.56,
+     "end": 12.88
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 13.12,
+     "end": 13.2
+    },
+    {
+     "text": "seams.",
+     "type": "word",
+     "start": 13.28,
+     "end": 14.08
+    },
+    {
+     "text": "People",
+     "type": "word",
+     "start": 14.2,
+     "end": 14.32
+    },
+    {
+     "text": "even",
+     "type": "word",
+     "start": 14.44,
+     "end": 14.56
+    },
+    {
+     "text": "came",
+     "type": "word",
+     "start": 14.64,
+     "end": 14.72
+    },
+    {
+     "text": "with",
+     "type": "word",
+     "start": 14.8,
+     "end": 14.96
+    },
+    {
+     "text": "pails",
+     "type": "word",
+     "start": 15,
+     "end": 15.36
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 15.44,
+     "end": 15.52
+    },
+    {
+     "text": "collect",
+     "type": "word",
+     "start": 15.72,
+     "end": 15.92
+    },
+    {
+     "text": "it.",
+     "type": "word",
+     "start": 16,
+     "end": 16.32
+    }
+   ]
+  },
+  {
+   "generation_id": "I3Idkm56iuHyxSvEP1Me",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/RhVHjqqE8vPCyfXQwVuy/I3Idkm56iuHyxSvEP1Me/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "Then, in mid-January 1919, a freezing spell broke and the day turned unusually mild. A fresh shipment had recently arrived. Around midday, the tank burst. More than two million gallons poured into the street as a wall of molasses, estimated at about thirty-five miles an hour. Faster than anyone could run.",
+   "duration_secs": 20.56,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/RhVHjqqE8vPCyfXQwVuy/I3Idkm56iuHyxSvEP1Me/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "Then,",
+     "type": "word",
+     "start": 0,
+     "end": 0.56
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 0.64,
+     "end": 0.72
+    },
+    {
+     "text": "mid-January",
+     "type": "word",
+     "start": 0.8,
+     "end": 1.52
+    },
+    {
+     "text": "1919,",
+     "type": "word",
+     "start": 1.6,
+     "end": 2.8
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 2.88,
+     "end": 2.96
+    },
+    {
+     "text": "freezing",
+     "type": "word",
+     "start": 3.08,
+     "end": 3.36
+    },
+    {
+     "text": "spell",
+     "type": "word",
+     "start": 3.44,
+     "end": 3.68
+    },
+    {
+     "text": "broke",
+     "type": "word",
+     "start": 3.76,
+     "end": 4.08
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 4.24,
+     "end": 4.32
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 4.36,
+     "end": 4.4
+    },
+    {
+     "text": "day",
+     "type": "word",
+     "start": 4.48,
+     "end": 4.64
+    },
+    {
+     "text": "turned",
+     "type": "word",
+     "start": 4.72,
+     "end": 4.96
+    },
+    {
+     "text": "unusually",
+     "type": "word",
+     "start": 5.04,
+     "end": 5.68
+    },
+    {
+     "text": "mild.",
+     "type": "word",
+     "start": 5.76,
+     "end": 6.44
+    },
+    {
+     "text": "A",
+     "type": "word",
+     "start": 6.64,
+     "end": 6.72
+    },
+    {
+     "text": "fresh",
+     "type": "word",
+     "start": 6.84,
+     "end": 6.96
+    },
+    {
+     "text": "shipment",
+     "type": "word",
+     "start": 7.04,
+     "end": 7.44
+    },
+    {
+     "text": "had",
+     "type": "word",
+     "start": 7.52,
+     "end": 7.6
+    },
+    {
+     "text": "recently",
+     "type": "word",
+     "start": 7.76,
+     "end": 8
+    },
+    {
+     "text": "arrived.",
+     "type": "word",
+     "start": 8.12,
+     "end": 8.8
+    },
+    {
+     "text": "Around",
+     "type": "word",
+     "start": 9.04,
+     "end": 9.28
+    },
+    {
+     "text": "midday,",
+     "type": "word",
+     "start": 9.36,
+     "end": 10
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 10.08,
+     "end": 10.16
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 10.24,
+     "end": 10.48
+    },
+    {
+     "text": "burst.",
+     "type": "word",
+     "start": 10.72,
+     "end": 11.36
+    },
+    {
+     "text": "More",
+     "type": "word",
+     "start": 11.52,
+     "end": 11.68
+    },
+    {
+     "text": "than",
+     "type": "word",
+     "start": 11.8,
+     "end": 11.92
+    },
+    {
+     "text": "two",
+     "type": "word",
+     "start": 12.04,
+     "end": 12.16
+    },
+    {
+     "text": "million",
+     "type": "word",
+     "start": 12.4,
+     "end": 12.72
+    },
+    {
+     "text": "gallons",
+     "type": "word",
+     "start": 12.8,
+     "end": 13.2
+    },
+    {
+     "text": "poured",
+     "type": "word",
+     "start": 13.36,
+     "end": 13.6
+    },
+    {
+     "text": "into",
+     "type": "word",
+     "start": 13.68,
+     "end": 13.84
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 13.88,
+     "end": 13.92
+    },
+    {
+     "text": "street",
+     "type": "word",
+     "start": 14,
+     "end": 14.32
+    },
+    {
+     "text": "as",
+     "type": "word",
+     "start": 14.4,
+     "end": 14.48
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 14.52,
+     "end": 14.56
+    },
+    {
+     "text": "wall",
+     "type": "word",
+     "start": 14.72,
+     "end": 14.96
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 15.04,
+     "end": 15.08
+    },
+    {
+     "text": "molasses,",
+     "type": "word",
+     "start": 15.12,
+     "end": 16
+    },
+    {
+     "text": "estimated",
+     "type": "word",
+     "start": 16.24,
+     "end": 16.48
+    },
+    {
+     "text": "at",
+     "type": "word",
+     "start": 16.56,
+     "end": 16.64
+    },
+    {
+     "text": "about",
+     "type": "word",
+     "start": 16.76,
+     "end": 16.88
+    },
+    {
+     "text": "thirty-five",
+     "type": "word",
+     "start": 17.04,
+     "end": 17.6
+    },
+    {
+     "text": "miles",
+     "type": "word",
+     "start": 17.68,
+     "end": 17.92
+    },
+    {
+     "text": "an",
+     "type": "word",
+     "start": 18,
+     "end": 18.08
+    },
+    {
+     "text": "hour.",
+     "type": "word",
+     "start": 18.24,
+     "end": 18.6
+    },
+    {
+     "text": "Faster",
+     "type": "word",
+     "start": 18.8,
+     "end": 19.12
+    },
+    {
+     "text": "than",
+     "type": "word",
+     "start": 19.2,
+     "end": 19.44
+    },
+    {
+     "text": "anyone",
+     "type": "word",
+     "start": 19.6,
+     "end": 19.84
+    },
+    {
+     "text": "could",
+     "type": "word",
+     "start": 19.92,
+     "end": 20
+    },
+    {
+     "text": "run.",
+     "type": "word",
+     "start": 20.08,
+     "end": 20.64
+    }
+   ]
+  },
+  {
+   "generation_id": "THELvnunNclVsDqxrulT",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/c2UPXAY2j3bPKUmcu7xj/THELvnunNclVsDqxrulT/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "Then, in mid-January 1919, a freezing spell broke and the day turned unusually mild. A fresh shipment had recently arrived. Around midday, the tank burst. More than two million gallons poured into the street as a wall of molasses, estimated at about thirty-five miles an hour. Faster than anyone could run.",
+   "duration_secs": 20.96,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/c2UPXAY2j3bPKUmcu7xj/THELvnunNclVsDqxrulT/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "Then,",
+     "type": "word",
+     "start": 0,
+     "end": 0.64
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 0.72,
+     "end": 0.8
+    },
+    {
+     "text": "mid-January",
+     "type": "word",
+     "start": 0.88,
+     "end": 1.6
+    },
+    {
+     "text": "1919,",
+     "type": "word",
+     "start": 1.68,
+     "end": 2.88
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 2.96,
+     "end": 3.04
+    },
+    {
+     "text": "freezing",
+     "type": "word",
+     "start": 3.16,
+     "end": 3.44
+    },
+    {
+     "text": "spell",
+     "type": "word",
+     "start": 3.52,
+     "end": 3.76
+    },
+    {
+     "text": "broke",
+     "type": "word",
+     "start": 3.84,
+     "end": 4.16
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 4.32,
+     "end": 4.4
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 4.48,
+     "end": 4.52
+    },
+    {
+     "text": "day",
+     "type": "word",
+     "start": 4.56,
+     "end": 4.8
+    },
+    {
+     "text": "turned",
+     "type": "word",
+     "start": 4.88,
+     "end": 5.12
+    },
+    {
+     "text": "unusually",
+     "type": "word",
+     "start": 5.2,
+     "end": 5.84
+    },
+    {
+     "text": "mild.",
+     "type": "word",
+     "start": 5.92,
+     "end": 6.56
+    },
+    {
+     "text": "A",
+     "type": "word",
+     "start": 6.8,
+     "end": 6.88
+    },
+    {
+     "text": "fresh",
+     "type": "word",
+     "start": 6.96,
+     "end": 7.2
+    },
+    {
+     "text": "shipment",
+     "type": "word",
+     "start": 7.4,
+     "end": 7.6
+    },
+    {
+     "text": "had",
+     "type": "word",
+     "start": 7.68,
+     "end": 7.76
+    },
+    {
+     "text": "recently",
+     "type": "word",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "text": "arrived.",
+     "type": "word",
+     "start": 8.28,
+     "end": 9
+    },
+    {
+     "text": "Around",
+     "type": "word",
+     "start": 9.28,
+     "end": 9.52
+    },
+    {
+     "text": "midday,",
+     "type": "word",
+     "start": 9.6,
+     "end": 10.24
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 10.32,
+     "end": 10.4
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 10.56,
+     "end": 10.72
+    },
+    {
+     "text": "burst.",
+     "type": "word",
+     "start": 10.88,
+     "end": 11.76
+    },
+    {
+     "text": "More",
+     "type": "word",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "text": "than",
+     "type": "word",
+     "start": 12.04,
+     "end": 12.16
+    },
+    {
+     "text": "two",
+     "type": "word",
+     "start": 12.24,
+     "end": 12.4
+    },
+    {
+     "text": "million",
+     "type": "word",
+     "start": 12.64,
+     "end": 13.04
+    },
+    {
+     "text": "gallons",
+     "type": "word",
+     "start": 13.12,
+     "end": 13.52
+    },
+    {
+     "text": "poured",
+     "type": "word",
+     "start": 13.68,
+     "end": 13.92
+    },
+    {
+     "text": "into",
+     "type": "word",
+     "start": 14.04,
+     "end": 14.16
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 14.24,
+     "end": 14.32
+    },
+    {
+     "text": "street",
+     "type": "word",
+     "start": 14.48,
+     "end": 14.64
+    },
+    {
+     "text": "as",
+     "type": "word",
+     "start": 14.72,
+     "end": 14.8
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 14.88,
+     "end": 14.96
+    },
+    {
+     "text": "wall",
+     "type": "word",
+     "start": 15.04,
+     "end": 15.2
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 15.28,
+     "end": 15.36
+    },
+    {
+     "text": "molasses,",
+     "type": "word",
+     "start": 15.44,
+     "end": 16.24
+    },
+    {
+     "text": "estimated",
+     "type": "word",
+     "start": 16.32,
+     "end": 16.8
+    },
+    {
+     "text": "at",
+     "type": "word",
+     "start": 16.88,
+     "end": 16.96
+    },
+    {
+     "text": "about",
+     "type": "word",
+     "start": 17.12,
+     "end": 17.28
+    },
+    {
+     "text": "thirty-five",
+     "type": "word",
+     "start": 17.36,
+     "end": 17.92
+    },
+    {
+     "text": "miles",
+     "type": "word",
+     "start": 18.08,
+     "end": 18.32
+    },
+    {
+     "text": "an",
+     "type": "word",
+     "start": 18.36,
+     "end": 18.4
+    },
+    {
+     "text": "hour.",
+     "type": "word",
+     "start": 18.48,
+     "end": 19.12
+    },
+    {
+     "text": "Faster",
+     "type": "word",
+     "start": 19.16,
+     "end": 19.52
+    },
+    {
+     "text": "than",
+     "type": "word",
+     "start": 19.6,
+     "end": 19.84
+    },
+    {
+     "text": "anyone",
+     "type": "word",
+     "start": 20,
+     "end": 20.24
+    },
+    {
+     "text": "could",
+     "type": "word",
+     "start": 20.32,
+     "end": 20.48
+    },
+    {
+     "text": "run.",
+     "type": "word",
+     "start": 20.6,
+     "end": 21.04
+    }
+   ]
+  },
+  {
+   "generation_id": "MGP4wHBB7pI6W1C0OMUR",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/oSLkPrKSPwveGdl6RYoa/MGP4wHBB7pI6W1C0OMUR/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "It swept buildings off their foundations, crashed into the elevated railway, and sent pieces of the steel tank flying. Twenty-one people died, and about a hundred and fifty were hurt.",
+   "duration_secs": 10.96,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/oSLkPrKSPwveGdl6RYoa/MGP4wHBB7pI6W1C0OMUR/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "It",
+     "type": "word",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "swept",
+     "type": "word",
+     "start": 0.24,
+     "end": 0.56
+    },
+    {
+     "text": "buildings",
+     "type": "word",
+     "start": 0.64,
+     "end": 1.04
+    },
+    {
+     "text": "off",
+     "type": "word",
+     "start": 1.12,
+     "end": 1.2
+    },
+    {
+     "text": "their",
+     "type": "word",
+     "start": 1.28,
+     "end": 1.36
+    },
+    {
+     "text": "foundations,",
+     "type": "word",
+     "start": 1.44,
+     "end": 2.48
+    },
+    {
+     "text": "crashed",
+     "type": "word",
+     "start": 2.56,
+     "end": 2.96
+    },
+    {
+     "text": "into",
+     "type": "word",
+     "start": 3.04,
+     "end": 3.2
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 3.24,
+     "end": 3.28
+    },
+    {
+     "text": "elevated",
+     "type": "word",
+     "start": 3.36,
+     "end": 3.76
+    },
+    {
+     "text": "railway,",
+     "type": "word",
+     "start": 3.84,
+     "end": 4.56
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 4.6,
+     "end": 4.64
+    },
+    {
+     "text": "sent",
+     "type": "word",
+     "start": 4.72,
+     "end": 4.96
+    },
+    {
+     "text": "pieces",
+     "type": "word",
+     "start": 5.12,
+     "end": 5.28
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 5.36,
+     "end": 5.44
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 5.48,
+     "end": 5.52
+    },
+    {
+     "text": "steel",
+     "type": "word",
+     "start": 5.6,
+     "end": 5.84
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 5.92,
+     "end": 6.24
+    },
+    {
+     "text": "flying.",
+     "type": "word",
+     "start": 6.4,
+     "end": 6.96
+    },
+    {
+     "text": "Twenty-one",
+     "type": "word",
+     "start": 7.44,
+     "end": 7.84
+    },
+    {
+     "text": "people",
+     "type": "word",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "text": "died,",
+     "type": "word",
+     "start": 8.32,
+     "end": 8.88
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 8.92,
+     "end": 8.96
+    },
+    {
+     "text": "about",
+     "type": "word",
+     "start": 9.08,
+     "end": 9.2
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 9.24,
+     "end": 9.28
+    },
+    {
+     "text": "hundred",
+     "type": "word",
+     "start": 9.36,
+     "end": 9.6
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 9.72,
+     "end": 9.84
+    },
+    {
+     "text": "fifty",
+     "type": "word",
+     "start": 9.947,
+     "end": 10.16
+    },
+    {
+     "text": "were",
+     "type": "word",
+     "start": 10.24,
+     "end": 10.4
+    },
+    {
+     "text": "hurt.",
+     "type": "word",
+     "start": 10.44,
+     "end": 11.04
+    }
+   ]
+  },
+  {
+   "generation_id": "TTOpk0yis5KshmWBv1mQ",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/l3vdHaJB6qAPEWE9qFsJ/TTOpk0yis5KshmWBv1mQ/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "It swept buildings off their foundations, crashed into the elevated railway, and sent pieces of the steel tank flying. Twenty-one people died, and about a hundred and fifty were hurt.",
+   "duration_secs": 10.88,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/l3vdHaJB6qAPEWE9qFsJ/TTOpk0yis5KshmWBv1mQ/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "It",
+     "type": "word",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "swept",
+     "type": "word",
+     "start": 0.24,
+     "end": 0.56
+    },
+    {
+     "text": "buildings",
+     "type": "word",
+     "start": 0.72,
+     "end": 1.12
+    },
+    {
+     "text": "off",
+     "type": "word",
+     "start": 1.2,
+     "end": 1.28
+    },
+    {
+     "text": "their",
+     "type": "word",
+     "start": 1.36,
+     "end": 1.44
+    },
+    {
+     "text": "foundations,",
+     "type": "word",
+     "start": 1.52,
+     "end": 2.48
+    },
+    {
+     "text": "crashed",
+     "type": "word",
+     "start": 2.56,
+     "end": 2.96
+    },
+    {
+     "text": "into",
+     "type": "word",
+     "start": 3.04,
+     "end": 3.2
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 3.24,
+     "end": 3.28
+    },
+    {
+     "text": "elevated",
+     "type": "word",
+     "start": 3.36,
+     "end": 3.76
+    },
+    {
+     "text": "railway,",
+     "type": "word",
+     "start": 3.84,
+     "end": 4.56
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 4.64,
+     "end": 4.72
+    },
+    {
+     "text": "sent",
+     "type": "word",
+     "start": 4.84,
+     "end": 4.96
+    },
+    {
+     "text": "pieces",
+     "type": "word",
+     "start": 5.04,
+     "end": 5.36
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 5.44,
+     "end": 5.52
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 5.56,
+     "end": 5.6
+    },
+    {
+     "text": "steel",
+     "type": "word",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "text": "tank",
+     "type": "word",
+     "start": 6,
+     "end": 6.32
+    },
+    {
+     "text": "flying.",
+     "type": "word",
+     "start": 6.48,
+     "end": 7.04
+    },
+    {
+     "text": "Twenty-one",
+     "type": "word",
+     "start": 7.52,
+     "end": 7.92
+    },
+    {
+     "text": "people",
+     "type": "word",
+     "start": 8,
+     "end": 8.24
+    },
+    {
+     "text": "died,",
+     "type": "word",
+     "start": 8.4,
+     "end": 8.96
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 9,
+     "end": 9.04
+    },
+    {
+     "text": "about",
+     "type": "word",
+     "start": 9.12,
+     "end": 9.2
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 9.28,
+     "end": 9.36
+    },
+    {
+     "text": "hundred",
+     "type": "word",
+     "start": 9.4,
+     "end": 9.6
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 9.68,
+     "end": 9.84
+    },
+    {
+     "text": "fifty",
+     "type": "word",
+     "start": 9.88,
+     "end": 10.16
+    },
+    {
+     "text": "were",
+     "type": "word",
+     "start": 10.24,
+     "end": 10.32
+    },
+    {
+     "text": "hurt.",
+     "type": "word",
+     "start": 10.4,
+     "end": 10.96
+    }
+   ]
+  },
+  {
+   "generation_id": "So07WHVLdKh8MlOp5tMR",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Mnxjh8VQyBswhBqwE5z1/So07WHVLdKh8MlOp5tMR/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "Then the cold took over. The molasses thickened, and every rescue got much harder. Navy cadets from a nearby ship, police and Red Cross nurses waded in anyway, and kept searching.",
+   "duration_secs": 11.92,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Mnxjh8VQyBswhBqwE5z1/So07WHVLdKh8MlOp5tMR/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "Then",
+     "type": "word",
+     "start": 0,
+     "end": 0.21
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 0.24,
+     "end": 0.533
+    },
+    {
+     "text": "cold",
+     "type": "word",
+     "start": 0.56,
+     "end": 0.96
+    },
+    {
+     "text": "took",
+     "type": "word",
+     "start": 1.04,
+     "end": 1.2
+    },
+    {
+     "text": "over.",
+     "type": "word",
+     "start": 1.28,
+     "end": 1.84
+    },
+    {
+     "text": "The",
+     "type": "word",
+     "start": 2.08,
+     "end": 2.12
+    },
+    {
+     "text": "molasses",
+     "type": "word",
+     "start": 2.16,
+     "end": 2.72
+    },
+    {
+     "text": "thickened,",
+     "type": "word",
+     "start": 2.8,
+     "end": 3.36
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 3.48,
+     "end": 3.6
+    },
+    {
+     "text": "every",
+     "type": "word",
+     "start": 3.68,
+     "end": 3.92
+    },
+    {
+     "text": "rescue",
+     "type": "word",
+     "start": 4,
+     "end": 4.4
+    },
+    {
+     "text": "got",
+     "type": "word",
+     "start": 4.48,
+     "end": 4.72
+    },
+    {
+     "text": "much",
+     "type": "word",
+     "start": 4.8,
+     "end": 4.96
+    },
+    {
+     "text": "harder.",
+     "type": "word",
+     "start": 5.04,
+     "end": 5.92
+    },
+    {
+     "text": "Navy",
+     "type": "word",
+     "start": 5.96,
+     "end": 6.16
+    },
+    {
+     "text": "cadets",
+     "type": "word",
+     "start": 6.24,
+     "end": 6.56
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 6.6,
+     "end": 6.64
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 6.72,
+     "end": 6.76
+    },
+    {
+     "text": "nearby",
+     "type": "word",
+     "start": 6.8,
+     "end": 7.04
+    },
+    {
+     "text": "ship,",
+     "type": "word",
+     "start": 7.2,
+     "end": 7.76
+    },
+    {
+     "text": "police",
+     "type": "word",
+     "start": 7.84,
+     "end": 8.24
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 8.32,
+     "end": 8.4
+    },
+    {
+     "text": "Red",
+     "type": "word",
+     "start": 8.48,
+     "end": 8.56
+    },
+    {
+     "text": "Cross",
+     "type": "word",
+     "start": 8.72,
+     "end": 8.96
+    },
+    {
+     "text": "nurses",
+     "type": "word",
+     "start": 9.04,
+     "end": 9.44
+    },
+    {
+     "text": "waded",
+     "type": "word",
+     "start": 9.52,
+     "end": 9.84
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 9.96,
+     "end": 10.08
+    },
+    {
+     "text": "anyway,",
+     "type": "word",
+     "start": 10.2,
+     "end": 10.72
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 10.84,
+     "end": 10.96
+    },
+    {
+     "text": "kept",
+     "type": "word",
+     "start": 11.08,
+     "end": 11.2
+    },
+    {
+     "text": "searching.",
+     "type": "word",
+     "start": 11.28,
+     "end": 12
+    }
+   ]
+  },
+  {
+   "generation_id": "Kktr0KRNy54octvfDqH2",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Lhj8ZjeHug2iQXUgbF45/Kktr0KRNy54octvfDqH2/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "Then the cold took over. The molasses thickened, and every rescue got much harder. Navy cadets from a nearby ship, police and Red Cross nurses waded in anyway, and kept searching.",
+   "duration_secs": 11.84,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/Lhj8ZjeHug2iQXUgbF45/Kktr0KRNy54octvfDqH2/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "Then",
+     "type": "word",
+     "start": 0,
+     "end": 0.21
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 0.24,
+     "end": 0.613
+    },
+    {
+     "text": "cold",
+     "type": "word",
+     "start": 0.64,
+     "end": 1.04
+    },
+    {
+     "text": "took",
+     "type": "word",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "text": "over.",
+     "type": "word",
+     "start": 1.36,
+     "end": 1.76
+    },
+    {
+     "text": "The",
+     "type": "word",
+     "start": 2.16,
+     "end": 2.24
+    },
+    {
+     "text": "molasses",
+     "type": "word",
+     "start": 2.32,
+     "end": 2.8
+    },
+    {
+     "text": "thickened,",
+     "type": "word",
+     "start": 2.88,
+     "end": 3.44
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 3.56,
+     "end": 3.68
+    },
+    {
+     "text": "every",
+     "type": "word",
+     "start": 3.76,
+     "end": 4
+    },
+    {
+     "text": "rescue",
+     "type": "word",
+     "start": 4.08,
+     "end": 4.4
+    },
+    {
+     "text": "got",
+     "type": "word",
+     "start": 4.48,
+     "end": 4.64
+    },
+    {
+     "text": "much",
+     "type": "word",
+     "start": 4.8,
+     "end": 4.96
+    },
+    {
+     "text": "harder.",
+     "type": "word",
+     "start": 5.04,
+     "end": 5.6
+    },
+    {
+     "text": "Navy",
+     "type": "word",
+     "start": 5.84,
+     "end": 6.08
+    },
+    {
+     "text": "cadets",
+     "type": "word",
+     "start": 6.16,
+     "end": 6.4
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 6.48,
+     "end": 6.56
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 6.6,
+     "end": 6.64
+    },
+    {
+     "text": "nearby",
+     "type": "word",
+     "start": 6.72,
+     "end": 6.96
+    },
+    {
+     "text": "ship,",
+     "type": "word",
+     "start": 7.12,
+     "end": 7.6
+    },
+    {
+     "text": "police",
+     "type": "word",
+     "start": 7.68,
+     "end": 8.16
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 8.24,
+     "end": 8.32
+    },
+    {
+     "text": "Red",
+     "type": "word",
+     "start": 8.4,
+     "end": 8.48
+    },
+    {
+     "text": "Cross",
+     "type": "word",
+     "start": 8.56,
+     "end": 8.88
+    },
+    {
+     "text": "nurses",
+     "type": "word",
+     "start": 8.92,
+     "end": 9.28
+    },
+    {
+     "text": "waded",
+     "type": "word",
+     "start": 9.44,
+     "end": 9.68
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 9.76,
+     "end": 9.92
+    },
+    {
+     "text": "anyway,",
+     "type": "word",
+     "start": 10.08,
+     "end": 10.64
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 10.72,
+     "end": 10.8
+    },
+    {
+     "text": "kept",
+     "type": "word",
+     "start": 10.88,
+     "end": 11.12
+    },
+    {
+     "text": "searching.",
+     "type": "word",
+     "start": 11.2,
+     "end": 11.92
+    }
+   ]
+  },
+  {
+   "generation_id": "JF2KQsPn35Zn8HFc4kzG",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/gJOovwojrqIUyKP7kp4E/JF2KQsPn35Zn8HFc4kzG/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "The company blamed anarchists, but in 1925, a court-appointed auditor ruled that its own negligence was to blame, and it had to pay damages. Molasses has a reputation for being slow. But that wave was fast, and for decades, residents said the North End still smelled of it.",
+   "duration_secs": 17.04,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/gJOovwojrqIUyKP7kp4E/JF2KQsPn35Zn8HFc4kzG/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "The",
+     "type": "word",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "company",
+     "type": "word",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "text": "blamed",
+     "type": "word",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "text": "anarchists,",
+     "type": "word",
+     "start": 0.96,
+     "end": 1.92
+    },
+    {
+     "text": "but",
+     "type": "word",
+     "start": 2,
+     "end": 2.08
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 2.12,
+     "end": 2.16
+    },
+    {
+     "text": "1925,",
+     "type": "word",
+     "start": 2.24,
+     "end": 3.36
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "text": "court-appointed",
+     "type": "word",
+     "start": 3.6,
+     "end": 4.08
+    },
+    {
+     "text": "auditor",
+     "type": "word",
+     "start": 4.24,
+     "end": 4.56
+    },
+    {
+     "text": "ruled",
+     "type": "word",
+     "start": 4.64,
+     "end": 4.88
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 4.96,
+     "end": 5.04
+    },
+    {
+     "text": "its",
+     "type": "word",
+     "start": 5.16,
+     "end": 5.28
+    },
+    {
+     "text": "own",
+     "type": "word",
+     "start": 5.36,
+     "end": 5.52
+    },
+    {
+     "text": "negligence",
+     "type": "word",
+     "start": 5.6,
+     "end": 6.08
+    },
+    {
+     "text": "was",
+     "type": "word",
+     "start": 6.16,
+     "end": 6.24
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 6.32,
+     "end": 6.4
+    },
+    {
+     "text": "blame,",
+     "type": "word",
+     "start": 6.44,
+     "end": 6.96
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 7,
+     "end": 7.04
+    },
+    {
+     "text": "it",
+     "type": "word",
+     "start": 7.12,
+     "end": 7.2
+    },
+    {
+     "text": "had",
+     "type": "word",
+     "start": 7.28,
+     "end": 7.36
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 7.4,
+     "end": 7.44
+    },
+    {
+     "text": "pay",
+     "type": "word",
+     "start": 7.52,
+     "end": 7.6
+    },
+    {
+     "text": "damages.",
+     "type": "word",
+     "start": 7.68,
+     "end": 8.56
+    },
+    {
+     "text": "Molasses",
+     "type": "word",
+     "start": 8.88,
+     "end": 9.36
+    },
+    {
+     "text": "has",
+     "type": "word",
+     "start": 9.44,
+     "end": 9.52
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 9.6,
+     "end": 9.64
+    },
+    {
+     "text": "reputation",
+     "type": "word",
+     "start": 9.68,
+     "end": 10.32
+    },
+    {
+     "text": "for",
+     "type": "word",
+     "start": 10.4,
+     "end": 10.48
+    },
+    {
+     "text": "being",
+     "type": "word",
+     "start": 10.56,
+     "end": 10.72
+    },
+    {
+     "text": "slow.",
+     "type": "word",
+     "start": 10.88,
+     "end": 11.36
+    },
+    {
+     "text": "But",
+     "type": "word",
+     "start": 11.76,
+     "end": 11.92
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 12,
+     "end": 12.08
+    },
+    {
+     "text": "wave",
+     "type": "word",
+     "start": 12.16,
+     "end": 12.4
+    },
+    {
+     "text": "was",
+     "type": "word",
+     "start": 12.52,
+     "end": 12.64
+    },
+    {
+     "text": "fast,",
+     "type": "word",
+     "start": 12.8,
+     "end": 13.52
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 13.56,
+     "end": 13.6
+    },
+    {
+     "text": "for",
+     "type": "word",
+     "start": 13.72,
+     "end": 13.84
+    },
+    {
+     "text": "decades,",
+     "type": "word",
+     "start": 13.96,
+     "end": 14.48
+    },
+    {
+     "text": "residents",
+     "type": "word",
+     "start": 14.56,
+     "end": 14.88
+    },
+    {
+     "text": "said",
+     "type": "word",
+     "start": 14.96,
+     "end": 15.12
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 15.16,
+     "end": 15.2
+    },
+    {
+     "text": "North",
+     "type": "word",
+     "start": 15.28,
+     "end": 15.52
+    },
+    {
+     "text": "End",
+     "type": "word",
+     "start": 15.64,
+     "end": 15.76
+    },
+    {
+     "text": "still",
+     "type": "word",
+     "start": 15.84,
+     "end": 16.16
+    },
+    {
+     "text": "smelled",
+     "type": "word",
+     "start": 16.24,
+     "end": 16.56
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 16.6,
+     "end": 16.64
+    },
+    {
+     "text": "it.",
+     "type": "word",
+     "start": 16.72,
+     "end": 17.12
+    }
+   ]
+  },
+  {
+   "generation_id": "0EpzFC1FpOsvJ4VzGaCj",
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/o513G35czD91sdnAbFyO/0EpzFC1FpOsvJ4VzGaCj/content.mp3?<redacted>",
+   "product_link": {
+    "product": "text_to_speech",
+    "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?<redacted>"
+   },
+   "prompt": "The company blamed anarchists, but in 1925, a court-appointed auditor ruled that its own negligence was to blame, and it had to pay damages. Molasses has a reputation for being slow. But that wave was fast, and for decades, residents said the North End still smelled of it.",
+   "duration_secs": 16.8,
+   "master_url": "https://elevenlabsusercontent.com/database/workspace/07d6076ce94b4548bf1cb05a2e9ac4fc/content_generation/o513G35czD91sdnAbFyO/0EpzFC1FpOsvJ4VzGaCj/content.mp3?<redacted>",
+   "model_id": "eleven_v4",
+   "voice": {
+    "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+    "name": "Miles - Clear Explainer Narrator",
+    "orb_url": "https://elevenlabsusercontent.com/database/workspace/3cedf30e9cb24700bc6eebc708071544/voice/wL5XZMjDi4k4GNoG3ZFW/orb/thumbnail_64.webp?<redacted>"
+   },
+   "words": [
+    {
+     "text": "The",
+     "type": "word",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "company",
+     "type": "word",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "text": "blamed",
+     "type": "word",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "text": "anarchists,",
+     "type": "word",
+     "start": 0.96,
+     "end": 1.92
+    },
+    {
+     "text": "but",
+     "type": "word",
+     "start": 2,
+     "end": 2.08
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 2.12,
+     "end": 2.16
+    },
+    {
+     "text": "1925,",
+     "type": "word",
+     "start": 2.24,
+     "end": 3.36
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 3.4,
+     "end": 3.44
+    },
+    {
+     "text": "court-appointed",
+     "type": "word",
+     "start": 3.52,
+     "end": 4.08
+    },
+    {
+     "text": "auditor",
+     "type": "word",
+     "start": 4.16,
+     "end": 4.48
+    },
+    {
+     "text": "ruled",
+     "type": "word",
+     "start": 4.64,
+     "end": 4.88
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 4.92,
+     "end": 4.96
+    },
+    {
+     "text": "its",
+     "type": "word",
+     "start": 5.08,
+     "end": 5.2
+    },
+    {
+     "text": "own",
+     "type": "word",
+     "start": 5.28,
+     "end": 5.44
+    },
+    {
+     "text": "negligence",
+     "type": "word",
+     "start": 5.52,
+     "end": 6
+    },
+    {
+     "text": "was",
+     "type": "word",
+     "start": 6.08,
+     "end": 6.16
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 6.24,
+     "end": 6.28
+    },
+    {
+     "text": "blame,",
+     "type": "word",
+     "start": 6.32,
+     "end": 6.88
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 6.92,
+     "end": 6.96
+    },
+    {
+     "text": "it",
+     "type": "word",
+     "start": 7,
+     "end": 7.04
+    },
+    {
+     "text": "had",
+     "type": "word",
+     "start": 7.12,
+     "end": 7.2
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 7.28,
+     "end": 7.32
+    },
+    {
+     "text": "pay",
+     "type": "word",
+     "start": 7.36,
+     "end": 7.44
+    },
+    {
+     "text": "damages.",
+     "type": "word",
+     "start": 7.52,
+     "end": 8.36
+    },
+    {
+     "text": "Molasses",
+     "type": "word",
+     "start": 8.64,
+     "end": 9.2
+    },
+    {
+     "text": "has",
+     "type": "word",
+     "start": 9.28,
+     "end": 9.36
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 9.4,
+     "end": 9.44
+    },
+    {
+     "text": "reputation",
+     "type": "word",
+     "start": 9.52,
+     "end": 10.16
+    },
+    {
+     "text": "for",
+     "type": "word",
+     "start": 10.24,
+     "end": 10.32
+    },
+    {
+     "text": "being",
+     "type": "word",
+     "start": 10.4,
+     "end": 10.56
+    },
+    {
+     "text": "slow.",
+     "type": "word",
+     "start": 10.72,
+     "end": 11.32
+    },
+    {
+     "text": "But",
+     "type": "word",
+     "start": 11.52,
+     "end": 11.68
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 11.8,
+     "end": 11.92
+    },
+    {
+     "text": "wave",
+     "type": "word",
+     "start": 12.08,
+     "end": 12.24
+    },
+    {
+     "text": "was",
+     "type": "word",
+     "start": 12.36,
+     "end": 12.48
+    },
+    {
+     "text": "fast,",
+     "type": "word",
+     "start": 12.56,
+     "end": 13.28
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 13.36,
+     "end": 13.44
+    },
+    {
+     "text": "for",
+     "type": "word",
+     "start": 13.52,
+     "end": 13.6
+    },
+    {
+     "text": "decades,",
+     "type": "word",
+     "start": 13.68,
+     "end": 14.32
+    },
+    {
+     "text": "residents",
+     "type": "word",
+     "start": 14.4,
+     "end": 14.72
+    },
+    {
+     "text": "said",
+     "type": "word",
+     "start": 14.8,
+     "end": 14.96
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 15,
+     "end": 15.04
+    },
+    {
+     "text": "North",
+     "type": "word",
+     "start": 15.12,
+     "end": 15.36
+    },
+    {
+     "text": "End",
+     "type": "word",
+     "start": 15.48,
+     "end": 15.6
+    },
+    {
+     "text": "still",
+     "type": "word",
+     "start": 15.68,
+     "end": 16
+    },
+    {
+     "text": "smelled",
+     "type": "word",
+     "start": 16.08,
+     "end": 16.32
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 16.36,
+     "end": 16.4
+    },
+    {
+     "text": "it.",
+     "type": "word",
+     "start": 16.48,
+     "end": 16.88
+    }
+   ]
+  }
+ ]
+}

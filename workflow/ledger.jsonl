@@ -1,0 +1,9 @@
+{"at": "2026-12-04T17:48:02", "service": "elevenlabs", "chars": 0, "what": "starting balance from account_get_usage (starter, 14522/40000 used)", "remaining_reported": 25478}
+{"at": "2026-12-05T01:35:19", "service": "elevenlabs", "chars": 6065, "what": "tracka-proto1 auditions (3 voices) + narration 5 seg, trackb-proto1 narration 7 seg; eleven_v4, 2 takes each", "remaining_reported": 18897}
+{"at": "2026-12-06T11:36:05", "service": "elevenlabs", "chars": 0, "what": "balance check before 5 Track A shorts", "remaining_reported": 18788}
+{"at": "2026-12-06T11:45:11", "service": "elevenlabs", "chars": 2404, "what": "tracka-glider narration 5 seg x2", "remaining_reported": null}
+{"at": "2026-12-06T11:51:30", "service": "elevenlabs", "chars": 2244, "what": "tracka-lead narration", "remaining_reported": null}
+{"at": "2026-12-06T11:56:22", "service": "elevenlabs", "chars": 2316, "what": "tracka-pump narration 5 seg x2", "remaining_reported": null}
+{"at": "2026-12-06T11:56:24", "service": "elevenlabs", "chars": 2486, "what": "tracka-emus narration 5 seg x2", "remaining_reported": null}
+{"at": "2026-12-06T11:56:26", "service": "elevenlabs", "chars": 2444, "what": "tracka-molasses narration 5 seg x2", "remaining_reported": 6894}
+{"at": "2026-12-07T12:23:07", "service": "elevenlabs", "chars": 576, "what": "tracka-pump seg3 fix", "remaining_reported": null}

@@ -1,0 +1,464 @@
+[
+{
+"text": "In",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "my",
+"type": "word",
+"start": 0.28,
+"end": 0.4
+},
+{
+"text": "world,",
+"type": "word",
+"start": 0.48,
+"end": 0.96
+},
+{
+"text": "a",
+"type": "word",
+"start": 1.04,
+"end": 1.08
+},
+{
+"text": "library",
+"type": "word",
+"start": 1.12,
+"end": 1.52
+},
+{
+"text": "book",
+"type": "word",
+"start": 1.6,
+"end": 1.76
+},
+{
+"text": "that's",
+"type": "word",
+"start": 1.84,
+"end": 2
+},
+{
+"text": "late",
+"type": "word",
+"start": 2.08,
+"end": 2.32
+},
+{
+"text": "grows",
+"type": "word",
+"start": 2.48,
+"end": 2.72
+},
+{
+"text": "legs.",
+"type": "word",
+"start": 2.88,
+"end": 3.52
+},
+{
+"text": "So",
+"type": "word",
+"start": 3.68,
+"end": 3.84
+},
+{
+"text": "what",
+"type": "word",
+"start": 3.92,
+"end": 4
+},
+{
+"text": "does",
+"type": "word",
+"start": 4.08,
+"end": 4.16
+},
+{
+"text": "a",
+"type": "word",
+"start": 4.2,
+"end": 4.24
+},
+{
+"text": "book",
+"type": "word",
+"start": 4.32,
+"end": 4.56
+},
+{
+"text": "do",
+"type": "word",
+"start": 4.64,
+"end": 4.8
+},
+{
+"text": "after",
+"type": "word",
+"start": 4.96,
+"end": 5.12
+},
+{
+"text": "ten",
+"type": "word",
+"start": 5.2,
+"end": 5.36
+},
+{
+"text": "days?",
+"type": "word",
+"start": 5.44,
+"end": 6.04
+},
+{
+"text": "Day",
+"type": "word",
+"start": 6.24,
+"end": 6.4
+},
+{
+"text": "one,",
+"type": "word",
+"start": 6.48,
+"end": 7.04
+},
+{
+"text": "tiny",
+"type": "word",
+"start": 7.12,
+"end": 7.36
+},
+{
+"text": "legs.",
+"type": "word",
+"start": 7.44,
+"end": 8
+},
+{
+"text": "Day",
+"type": "word",
+"start": 8.16,
+"end": 8.24
+},
+{
+"text": "four,",
+"type": "word",
+"start": 8.4,
+"end": 8.96
+},
+{
+"text": "it",
+"type": "word",
+"start": 9.04,
+"end": 9.12
+},
+{
+"text": "learns",
+"type": "word",
+"start": 9.2,
+"end": 9.36
+},
+{
+"text": "your",
+"type": "word",
+"start": 9.44,
+"end": 9.6
+},
+{
+"text": "address.",
+"type": "word",
+"start": 9.68,
+"end": 10.24
+},
+{
+"text": "Day",
+"type": "word",
+"start": 10.48,
+"end": 10.56
+},
+{
+"text": "seven,",
+"type": "word",
+"start": 10.72,
+"end": 11.28
+},
+{
+"text": "it",
+"type": "word",
+"start": 11.36,
+"end": 11.44
+},
+{
+"text": "learns",
+"type": "word",
+"start": 11.52,
+"end": 11.68
+},
+{
+"text": "to",
+"type": "word",
+"start": 11.76,
+"end": 11.8
+},
+{
+"text": "open",
+"type": "word",
+"start": 11.84,
+"end": 12.08
+},
+{
+"text": "doors.",
+"type": "word",
+"start": 12.16,
+"end": 12.76
+},
+{
+"text": "Day",
+"type": "word",
+"start": 12.88,
+"end": 13.04
+},
+{
+"text": "ten,",
+"type": "word",
+"start": 13.12,
+"end": 13.68
+},
+{
+"text": "it",
+"type": "word",
+"start": 13.76,
+"end": 13.84
+},
+{
+"text": "comes",
+"type": "word",
+"start": 13.92,
+"end": 14.16
+},
+{
+"text": "looking",
+"type": "word",
+"start": 14.24,
+"end": 14.56
+},
+{
+"text": "for",
+"type": "word",
+"start": 14.64,
+"end": 14.72
+},
+{
+"text": "you.",
+"type": "word",
+"start": 14.8,
+"end": 15.36
+},
+{
+"text": "I'm",
+"type": "word",
+"start": 15.44,
+"end": 15.6
+},
+{
+"text": "Theo,",
+"type": "word",
+"start": 15.68,
+"end": 16.24
+},
+{
+"text": "I'm",
+"type": "word",
+"start": 16.28,
+"end": 16.4
+},
+{
+"text": "ten,",
+"type": "word",
+"start": 16.48,
+"end": 16.96
+},
+{
+"text": "and",
+"type": "word",
+"start": 17.08,
+"end": 17.2
+},
+{
+"text": "I",
+"type": "word",
+"start": 17.28,
+"end": 17.36
+},
+{
+"text": "forget",
+"type": "word",
+"start": 17.44,
+"end": 17.84
+},
+{
+"text": "everything.",
+"type": "word",
+"start": 18.08,
+"end": 18.8
+},
+{
+"text": "My",
+"type": "word",
+"start": 18.96,
+"end": 19.12
+},
+{
+"text": "lunch.",
+"type": "word",
+"start": 19.2,
+"end": 19.68
+},
+{
+"text": "My",
+"type": "word",
+"start": 19.92,
+"end": 20
+},
+{
+"text": "homework.",
+"type": "word",
+"start": 20.08,
+"end": 20.88
+},
+{
+"text": "Once,",
+"type": "word",
+"start": 21.04,
+"end": 21.44
+},
+{
+"text": "my",
+"type": "word",
+"start": 21.52,
+"end": 21.68
+},
+{
+"text": "own",
+"type": "word",
+"start": 21.76,
+"end": 21.84
+},
+{
+"text": "birthday.",
+"type": "word",
+"start": 21.92,
+"end": 22.72
+},
+{
+"text": "So",
+"type": "word",
+"start": 22.96,
+"end": 23.2
+},
+{
+"text": "my",
+"type": "word",
+"start": 23.28,
+"end": 23.44
+},
+{
+"text": "library",
+"type": "word",
+"start": 23.64,
+"end": 23.84
+},
+{
+"text": "book,",
+"type": "word",
+"start": 23.92,
+"end": 24.32
+},
+{
+"text": "Big",
+"type": "word",
+"start": 24.4,
+"end": 24.56
+},
+{
+"text": "Volcanoes,",
+"type": "word",
+"start": 24.68,
+"end": 25.36
+},
+{
+"text": "was",
+"type": "word",
+"start": 25.48,
+"end": 25.6
+},
+{
+"text": "ten",
+"type": "word",
+"start": 25.72,
+"end": 25.84
+},
+{
+"text": "days",
+"type": "word",
+"start": 25.92,
+"end": 26.16
+},
+{
+"text": "late.",
+"type": "word",
+"start": 26.24,
+"end": 26.72
+},
+{
+"text": "On",
+"type": "word",
+"start": 26.76,
+"end": 26.8
+},
+{
+"text": "the",
+"type": "word",
+"start": 26.88,
+"end": 26.92
+},
+{
+"text": "day",
+"type": "word",
+"start": 26.96,
+"end": 27.12
+},
+{
+"text": "it",
+"type": "word",
+"start": 27.16,
+"end": 27.2
+},
+{
+"text": "was",
+"type": "word",
+"start": 27.28,
+"end": 27.36
+},
+{
+"text": "due,",
+"type": "word",
+"start": 27.44,
+"end": 27.92
+},
+{
+"text": "Mom",
+"type": "word",
+"start": 28.04,
+"end": 28.16
+},
+{
+"text": "said,",
+"type": "word",
+"start": 28.24,
+"end": 28.8
+}
+]

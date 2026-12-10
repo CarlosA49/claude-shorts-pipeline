@@ -1,0 +1,23 @@
+[
+ {
+  "segment": "n1",
+  "key": "fe5e5f1f3a06c5fc",
+  "generation_id": "Cxa7QHHvSv8LU1m9usha",
+  "credits": 170,
+  "takes_generated": 2
+ },
+ {
+  "segment": "m1",
+  "key": "6cb8d6357ddfef42",
+  "generation_id": "g00kHl3cubL5sth1R0Ov",
+  "credits": 74,
+  "takes_generated": 2
+ },
+ {
+  "segment": "n2",
+  "key": "47b34d5b35c762e6",
+  "generation_id": "ss3PzwQphQ3GB5Zaibdj",
+  "credits": 136,
+  "takes_generated": 2
+ }
+]

@@ -1,0 +1,68 @@
+[
+{
+"text": "Rule",
+"type": "word",
+"start": 0,
+"end": 0.32
+},
+{
+"text": "number",
+"type": "word",
+"start": 0.4,
+"end": 0.64
+},
+{
+"text": "one",
+"type": "word",
+"start": 0.8,
+"end": 1.04
+},
+{
+"text": "in",
+"type": "word",
+"start": 1.08,
+"end": 1.12
+},
+{
+"text": "this",
+"type": "word",
+"start": 1.2,
+"end": 1.36
+},
+{
+"text": "house.",
+"type": "word",
+"start": 1.6,
+"end": 2.04
+},
+{
+"text": "We",
+"type": "word",
+"start": 2.24,
+"end": 2.48
+},
+{
+"text": "always",
+"type": "word",
+"start": 2.56,
+"end": 3.04
+},
+{
+"text": "give",
+"type": "word",
+"start": 3.12,
+"end": 3.28
+},
+{
+"text": "things",
+"type": "word",
+"start": 3.36,
+"end": 3.6
+},
+{
+"text": "back.",
+"type": "word",
+"start": 3.68,
+"end": 4.32
+}
+]

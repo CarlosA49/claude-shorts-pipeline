@@ -1,0 +1,1486 @@
+[
+{
+"w": "In",
+"s": 0.0,
+"e": 0.104,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "1902,",
+"s": 0.139,
+"e": 0.835,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 1.043,
+"e": 1.078,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "French",
+"s": 1.148,
+"e": 1.357,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "government",
+"s": 1.426,
+"e": 1.704,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "in",
+"s": 1.774,
+"e": 1.843,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "Hanoi",
+"s": 1.878,
+"e": 2.261,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "paid",
+"s": 2.33,
+"e": 2.609,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "one",
+"s": 2.678,
+"e": 2.817,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "cent",
+"s": 2.957,
+"e": 3.165,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "for",
+"s": 3.235,
+"e": 3.443,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "every",
+"s": 3.513,
+"e": 3.722,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "rat",
+"s": 3.791,
+"e": 3.93,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "tail",
+"s": 4.0,
+"e": 4.209,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "you",
+"s": 4.243,
+"e": 4.278,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "brought",
+"s": 4.348,
+"e": 4.487,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "in.",
+"s": 4.557,
+"e": 5.113,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "They",
+"s": 5.183,
+"e": 5.252,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "had",
+"s": 5.287,
+"e": 5.322,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "a",
+"s": 5.391,
+"e": 5.53,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "real",
+"s": 5.635,
+"e": 5.739,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "problem.",
+"s": 5.809,
+"e": 6.574,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "Shiny",
+"s": 6.609,
+"e": 6.852,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "new",
+"s": 6.922,
+"e": 6.991,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "sewers",
+"s": 7.13,
+"e": 7.409,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "under",
+"s": 7.478,
+"e": 7.548,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 7.617,
+"e": 7.687,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "French",
+"s": 7.791,
+"e": 7.896,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "quarter",
+"s": 7.965,
+"e": 8.243,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "gave",
+"s": 8.313,
+"e": 8.452,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "rats",
+"s": 8.522,
+"e": 8.73,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "a",
+"s": 8.8,
+"e": 8.87,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "hidden",
+"s": 9.009,
+"e": 9.148,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "highway",
+"s": 9.217,
+"e": 9.496,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "into",
+"s": 9.565,
+"e": 9.704,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "people's",
+"s": 9.774,
+"e": 10.052,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "homes,",
+"s": 10.261,
+"e": 10.678,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "and",
+"s": 10.713,
+"e": 10.748,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "officials",
+"s": 10.817,
+"e": 11.304,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "feared",
+"s": 11.374,
+"e": 11.583,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "the",
+"s": 11.617,
+"e": 11.652,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "plague.",
+"s": 11.722,
+"e": 12.348,
+"speaker": "narrator",
+"seg": "seg1_hook"
+},
+{
+"w": "So",
+"s": 12.44,
+"e": 12.544,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "they",
+"s": 12.579,
+"e": 12.701,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "hired",
+"s": 12.718,
+"e": 12.909,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "rat",
+"s": 12.927,
+"e": 13.159,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "catchers",
+"s": 13.205,
+"e": 13.692,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "to",
+"s": 13.762,
+"e": 13.831,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "hunt",
+"s": 13.935,
+"e": 14.04,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "in",
+"s": 14.075,
+"e": 14.109,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 14.144,
+"e": 14.179,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "tunnels,",
+"s": 14.248,
+"e": 14.875,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "paid",
+"s": 15.014,
+"e": 15.153,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "per",
+"s": 15.222,
+"e": 15.292,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "rat,",
+"s": 15.362,
+"e": 15.779,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "and",
+"s": 15.848,
+"e": 15.988,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "in",
+"s": 16.057,
+"e": 16.127,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "a",
+"s": 16.196,
+"e": 16.266,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "single",
+"s": 16.405,
+"e": 16.544,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "day",
+"s": 16.614,
+"e": 16.892,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 17.031,
+"e": 17.101,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "crews",
+"s": 17.17,
+"e": 17.379,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "killed",
+"s": 17.448,
+"e": 17.657,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "over",
+"s": 17.727,
+"e": 17.935,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "twenty",
+"s": 18.109,
+"e": 18.283,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "thousand.",
+"s": 18.492,
+"e": 19.327,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "For",
+"s": 19.362,
+"e": 19.396,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "a",
+"s": 19.466,
+"e": 19.535,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "few",
+"s": 19.605,
+"e": 19.675,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "weeks,",
+"s": 19.744,
+"e": 20.162,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 20.231,
+"e": 20.266,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "numbers",
+"s": 20.301,
+"e": 20.579,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "looked",
+"s": 20.614,
+"e": 20.718,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "like",
+"s": 20.753,
+"e": 20.788,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "a",
+"s": 20.857,
+"e": 20.927,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "victory.",
+"s": 20.962,
+"e": 21.692,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "But",
+"s": 21.727,
+"e": 21.762,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 21.796,
+"e": 21.831,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "rats",
+"s": 21.901,
+"e": 22.179,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "kept",
+"s": 22.248,
+"e": 22.457,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "coming,",
+"s": 22.527,
+"e": 23.083,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "so",
+"s": 23.153,
+"e": 23.292,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 23.362,
+"e": 23.396,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "government",
+"s": 23.431,
+"e": 23.709,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "opened",
+"s": 23.779,
+"e": 23.988,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 24.034,
+"e": 24.081,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "job",
+"s": 24.127,
+"e": 24.266,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "to",
+"s": 24.335,
+"e": 24.405,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "everyone",
+"s": 24.475,
+"e": 24.892,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "and",
+"s": 24.962,
+"e": 25.031,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "said,",
+"s": 25.101,
+"e": 25.448,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "just",
+"s": 25.518,
+"e": 25.657,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "bring",
+"s": 25.796,
+"e": 25.935,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "us",
+"s": 26.005,
+"e": 26.075,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "the",
+"s": 26.144,
+"e": 26.214,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "tail",
+"s": 26.353,
+"e": 26.492,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "as",
+"s": 26.562,
+"e": 26.631,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "proof.",
+"s": 26.701,
+"e": 27.257,
+"speaker": "narrator",
+"seg": "seg2_crews"
+},
+{
+"w": "Which",
+"s": 27.353,
+"e": 27.492,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "is",
+"s": 27.526,
+"e": 27.561,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "when",
+"s": 27.631,
+"e": 27.7,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "officials",
+"s": 27.874,
+"e": 28.187,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "spotted",
+"s": 28.257,
+"e": 28.535,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "something",
+"s": 28.674,
+"e": 28.813,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "strange.",
+"s": 28.953,
+"e": 29.718,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "Rats",
+"s": 29.926,
+"e": 30.205,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "were",
+"s": 30.274,
+"e": 30.344,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "running",
+"s": 30.448,
+"e": 30.553,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "around",
+"s": 30.657,
+"e": 30.761,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "the",
+"s": 30.831,
+"e": 30.9,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "city",
+"s": 30.97,
+"e": 31.179,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "with",
+"s": 31.283,
+"e": 31.387,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "no",
+"s": 31.457,
+"e": 31.596,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "tails.",
+"s": 31.666,
+"e": 32.431,
+"speaker": "narrator",
+"seg": "seg3_twist"
+},
+{
+"w": "Look",
+"s": 32.528,
+"e": 32.667,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "at",
+"s": 32.702,
+"e": 32.737,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "it",
+"s": 32.806,
+"e": 32.876,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "from",
+"s": 32.946,
+"e": 33.015,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "a",
+"s": 33.05,
+"e": 33.085,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "catcher's",
+"s": 33.154,
+"e": 33.433,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "side.",
+"s": 33.502,
+"e": 33.954,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "A",
+"s": 34.128,
+"e": 34.163,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "dead",
+"s": 34.198,
+"e": 34.337,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "rat",
+"s": 34.406,
+"e": 34.615,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "pays",
+"s": 34.685,
+"e": 34.893,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "once,",
+"s": 34.963,
+"e": 35.589,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "but",
+"s": 35.624,
+"e": 35.659,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "a",
+"s": 35.728,
+"e": 35.763,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "rat",
+"s": 35.798,
+"e": 35.937,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "you",
+"s": 35.972,
+"e": 36.006,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "let",
+"s": 36.076,
+"e": 36.215,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "go",
+"s": 36.285,
+"e": 36.493,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "makes",
+"s": 36.563,
+"e": 36.772,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "more",
+"s": 36.911,
+"e": 37.05,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "rats,",
+"s": 37.224,
+"e": 37.606,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "and",
+"s": 37.711,
+"e": 37.815,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "every",
+"s": 37.885,
+"e": 38.093,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "one",
+"s": 38.163,
+"e": 38.233,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "of",
+"s": 38.302,
+"e": 38.372,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "them",
+"s": 38.441,
+"e": 38.511,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "has",
+"s": 38.58,
+"e": 38.65,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "a",
+"s": 38.72,
+"e": 38.754,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "tail",
+"s": 38.789,
+"e": 38.998,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "to",
+"s": 39.067,
+"e": 39.137,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "sell.",
+"s": 39.276,
+"e": 39.589,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "So",
+"s": 39.763,
+"e": 39.972,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "people",
+"s": 40.111,
+"e": 40.32,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "snipped",
+"s": 40.389,
+"e": 40.598,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "the",
+"s": 40.667,
+"e": 40.702,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "tail,",
+"s": 40.737,
+"e": 41.224,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "set",
+"s": 41.293,
+"e": 41.433,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "the",
+"s": 41.467,
+"e": 41.502,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "rat",
+"s": 41.606,
+"e": 41.711,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "free,",
+"s": 41.78,
+"e": 42.198,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "and",
+"s": 42.267,
+"e": 42.337,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "waited",
+"s": 42.406,
+"e": 42.615,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "for",
+"s": 42.65,
+"e": 42.685,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "the",
+"s": 42.72,
+"e": 42.754,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "next",
+"s": 42.824,
+"e": 42.963,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "batch.",
+"s": 43.033,
+"e": 43.589,
+"speaker": "narrator",
+"seg": "seg4_logic"
+},
+{
+"w": "Health",
+"s": 43.683,
+"e": 43.892,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "inspectors",
+"s": 44.065,
+"e": 44.448,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "even",
+"s": 44.552,
+"e": 44.657,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "reported",
+"s": 44.865,
+"e": 45.074,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "rat",
+"s": 45.144,
+"e": 45.352,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "farms",
+"s": 45.422,
+"e": 45.7,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "outside",
+"s": 45.874,
+"e": 46.048,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "town,",
+"s": 46.118,
+"e": 46.605,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "where",
+"s": 46.674,
+"e": 46.744,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "people",
+"s": 46.848,
+"e": 46.952,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "raised",
+"s": 47.022,
+"e": 47.3,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "rats",
+"s": 47.37,
+"e": 47.648,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "just",
+"s": 47.857,
+"e": 47.996,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "for",
+"s": 48.065,
+"e": 48.135,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "their",
+"s": 48.239,
+"e": 48.344,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "tails.",
+"s": 48.552,
+"e": 49.005,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "The",
+"s": 49.213,
+"e": 49.283,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "tails",
+"s": 49.422,
+"e": 49.561,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "piled",
+"s": 49.631,
+"e": 49.909,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "up,",
+"s": 49.979,
+"e": 50.326,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "but",
+"s": 50.396,
+"e": 50.465,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "the",
+"s": 50.5,
+"e": 50.535,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "rats",
+"s": 50.605,
+"e": 50.883,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "never",
+"s": 51.022,
+"e": 51.161,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "went",
+"s": 51.231,
+"e": 51.3,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "away.",
+"s": 51.37,
+"e": 52.065,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "In",
+"s": 52.1,
+"e": 52.135,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "the",
+"s": 52.205,
+"e": 52.274,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "end,",
+"s": 52.344,
+"e": 52.692,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "the",
+"s": 52.761,
+"e": 52.796,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "French",
+"s": 52.831,
+"e": 53.109,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "cancelled",
+"s": 53.283,
+"e": 53.457,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "the",
+"s": 53.492,
+"e": 53.526,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "bounty,",
+"s": 53.561,
+"e": 54.013,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "because",
+"s": 54.118,
+"e": 54.222,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "it",
+"s": 54.257,
+"e": 54.292,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "was",
+"s": 54.361,
+"e": 54.431,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "making",
+"s": 54.535,
+"e": 54.639,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "the",
+"s": 54.709,
+"e": 54.779,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "problem",
+"s": 54.952,
+"e": 55.126,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "worse.",
+"s": 55.196,
+"e": 55.892,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "They",
+"s": 55.961,
+"e": 56.031,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "wanted",
+"s": 56.17,
+"e": 56.309,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "fewer",
+"s": 56.413,
+"e": 56.587,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "rats,",
+"s": 56.657,
+"e": 57.144,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "and",
+"s": 57.179,
+"e": 57.213,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "they",
+"s": 57.283,
+"e": 57.352,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "paid",
+"s": 57.422,
+"e": 57.631,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "people",
+"s": 57.77,
+"e": 57.909,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "to",
+"s": 57.979,
+"e": 58.048,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "make",
+"s": 58.118,
+"e": 58.187,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+},
+{
+"w": "more.",
+"s": 58.257,
+"e": 58.744,
+"speaker": "narrator",
+"seg": "seg5_payoff"
+}
+]

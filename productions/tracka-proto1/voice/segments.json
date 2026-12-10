@@ -1,0 +1,117 @@
+[
+ {
+  "key": "seg1_hook",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "In 1902, the French government in Hanoi paid one cent for every rat tail you brought in. They had a real problem. Shiny new sewers under the French quarter gave rats a hidden highway into people's homes, and officials feared the plague.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "a10c6f4eefacb286",
+  "generation_id": "eanpNc2ACpY894UNGgWA",
+  "takes": [
+   {
+    "generation_id": "eanpNc2ACpY894UNGgWA",
+    "max_gap_s": 0.36,
+    "dur_s": 14.24,
+    "words": 42
+   },
+   {
+    "generation_id": "7f09lxuI0kya5XTUEAHG",
+    "max_gap_s": 0.4,
+    "dur_s": 14.4,
+    "words": 42
+   }
+  ]
+ },
+ {
+  "key": "seg2_crews",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "So they hired rat catchers to hunt in the tunnels, paid per rat, and in a single day the crews killed over twenty thousand. For a few weeks, the numbers looked like a victory. But the rats kept coming, so the government opened the job to everyone and said, just bring us the tail as proof.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "c71c8adadca2fa4f",
+  "generation_id": "18eH1tgheY4EEPDW8IuK",
+  "takes": [
+   {
+    "generation_id": "18eH1tgheY4EEPDW8IuK",
+    "max_gap_s": 0.24,
+    "dur_s": 16.96,
+    "words": 56
+   },
+   {
+    "generation_id": "JFxKqhCuqaOh7Bct4eRK",
+    "max_gap_s": 0.32,
+    "dur_s": 16.72,
+    "words": 56
+   }
+  ]
+ },
+ {
+  "key": "seg3_twist",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Which is when officials spotted something strange. Rats were running around the city with no tails.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "ed0610e8ef32d5b7",
+  "generation_id": "FndGdA1HCb4Qfh5H34Yf",
+  "takes": [
+   {
+    "generation_id": "FndGdA1HCb4Qfh5H34Yf",
+    "max_gap_s": 0.24,
+    "dur_s": 5.76,
+    "words": 16
+   },
+   {
+    "generation_id": "4YETQlHaoRsQRbIuswjt",
+    "max_gap_s": 0.24,
+    "dur_s": 5.84,
+    "words": 16
+   }
+  ]
+ },
+ {
+  "key": "seg4_logic",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Look at it from a catcher's side. A dead rat pays once, but a rat you let go makes more rats, and every one of them has a tail to sell. So people snipped the tail, set the rat free, and waited for the next batch.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "8815a8a2a9e56eae",
+  "generation_id": "VJiXxB4DNfAgh7Ixj6tq",
+  "takes": [
+   {
+    "generation_id": "VJiXxB4DNfAgh7Ixj6tq",
+    "max_gap_s": 0.2,
+    "dur_s": 12.64,
+    "words": 46
+   },
+   {
+    "generation_id": "R5hwRGEzw2T6xwCUPW8x",
+    "max_gap_s": 0.2,
+    "dur_s": 12.72,
+    "words": 46
+   }
+  ]
+ },
+ {
+  "key": "seg5_payoff",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Health inspectors even reported rat farms outside town, where people raised rats just for their tails. The tails piled up, but the rats never went away. In the end, the French cancelled the bounty, because it was making the problem worse. They wanted fewer rats, and they paid people to make more.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "1071ca2d2ea424eb",
+  "generation_id": "hjcOKIXqzkWMBJC17WiL",
+  "takes": [
+   {
+    "generation_id": "hjcOKIXqzkWMBJC17WiL",
+    "max_gap_s": 0.28,
+    "dur_s": 17.28,
+    "words": 52
+   },
+   {
+    "generation_id": "gNE7RxNZKjf1ZuQdtg4o",
+    "max_gap_s": 0.28,
+    "dur_s": 17.44,
+    "words": 52
+   }
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "words": 17,
+ "speech_span_s": 6.0,
+ "rate_wps": 2.83,
+ "pauses_per_min": 10.0,
+ "pause_median_s": 0.16,
+ "pause_p90_s": 0.16,
+ "phrase_words_median": 17.0,
+ "phrase_words_max": 17,
+ "phrase_rate_median_wps": 2.83,
+ "phrase_rate_iqr_wps": 0.0,
+ "f0_voiced_frames": 161,
+ "f0_median_hz": 158.4,
+ "f0_range_p10_p90_st": 11.0,
+ "f0_std_st": 4.22,
+ "energy_std_db": 6.15,
+ "crest_db": 21.3,
+ "centroid_median_hz": 1253.0
+}

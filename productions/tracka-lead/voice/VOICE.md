@@ -1,0 +1,7 @@
+# Voice: tracka-lead (2026-12-06)
+- Narrator: ElevenLabs library voice **Miles - Clear Explainer Narrator** (`wL5XZMjDi4k4GNoG3ZFW`), model eleven_v4 (approved Track A voice; no audition).
+- Takes: 5 segments x 2 takes (flow 6ktvH8HuNuH6BvfCHlSS), all 10 completed, none failed (one take auto-retried after a concurrency limit, no extra charge). Merged status in `el_status.json` (trimmed to the fields `tools/el_takes.py` reads). Cached by sha1 key in `takes/`, both takes in `takes/cand/`; pick = smallest longest gap. Ledger: `ledger.json`.
+- Assembly: `assemble.py` -> `tools/voice_assemble.py` with `assemble.json` (gap cap 0.24 s source, 0.16 s between segments, lead 0). **Tempo 1.14, not glider's 1.15**: at 1.15 the rate was 3.82 w/s, just over the 3.8 profile ceiling; 1.14 gives 3.79. Output `voice.wav` 58.00 s, 48 kHz mono; `words.json` (MCP word timestamps, re-timed; no Whisper alignment needed).
+- Checks (`metrics.json`, vs `research/track-a/VOICE_PROFILE.md`): 220 words, rate 3.79 w/s (profile 3.3-3.8), gaps >= 0.15 s 9.3/min, median 0.21 s, p90 0.21 s, longest 0.21 s, none over 0.25 s; F0 p10-p90 10.8 st; first word at 0.00 s. PASS.
+- Transcribed back with faster-whisper medium (no script prompt): no word errors. Only "four point five five" is written as "4.55", plus punctuation differences.
+- Credits: narration 2,244 (292+281+238+207+104, x2), recorded in `workflow/ledger.jsonl`. Account remaining after: about 14,140 of 40,000 by ElevenLabs count before this run (16,384) minus 2,244; workflow budget reports 18,788 remaining.

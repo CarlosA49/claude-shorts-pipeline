@@ -1,0 +1,37 @@
+[
+ {
+  "segment": "seg1_hook",
+  "key": "a10c6f4eefacb286",
+  "generation_id": "eanpNc2ACpY894UNGgWA",
+  "credits": 472,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg2_crews",
+  "key": "c71c8adadca2fa4f",
+  "generation_id": "18eH1tgheY4EEPDW8IuK",
+  "credits": 578,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_twist",
+  "key": "ed0610e8ef32d5b7",
+  "generation_id": "FndGdA1HCb4Qfh5H34Yf",
+  "credits": 198,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg4_logic",
+  "key": "8815a8a2a9e56eae",
+  "generation_id": "VJiXxB4DNfAgh7Ixj6tq",
+  "credits": 424,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg5_payoff",
+  "key": "1071ca2d2ea424eb",
+  "generation_id": "hjcOKIXqzkWMBJC17WiL",
+  "credits": 594,
+  "takes_generated": 2
+ }
+]

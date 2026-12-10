@@ -1,0 +1,254 @@
+[
+{
+"w": "In",
+"s": 0.03,
+"e": 0.061,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "my",
+"s": 0.134,
+"e": 0.279,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "world,",
+"s": 0.352,
+"e": 0.788,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "every",
+"s": 0.934,
+"e": 1.152,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "time",
+"s": 1.225,
+"e": 1.37,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "you",
+"s": 1.443,
+"e": 1.515,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "lie,",
+"s": 1.588,
+"e": 1.915,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "your",
+"s": 2.025,
+"e": 2.17,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "shoes",
+"s": 2.243,
+"e": 2.534,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "grow",
+"s": 2.643,
+"e": 2.752,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "a",
+"s": 2.825,
+"e": 2.897,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "size.",
+"s": 3.079,
+"e": 3.406,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "So",
+"s": 3.552,
+"e": 3.625,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "when",
+"s": 3.697,
+"e": 3.77,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Mom",
+"s": 3.879,
+"e": 3.988,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "asked,",
+"s": 4.134,
+"e": 4.643,
+"speaker": "narrator",
+"seg": "n1"
+},
+{
+"w": "Who",
+"s": 4.731,
+"e": 4.891,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "ate",
+"s": 4.971,
+"e": 5.211,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "the",
+"s": 5.291,
+"e": 5.371,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "last",
+"s": 5.451,
+"e": 5.771,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "cookie?",
+"s": 5.931,
+"e": 6.571,
+"speaker": "mom",
+"seg": "m1"
+},
+{
+"w": "I",
+"s": 6.741,
+"e": 6.814,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "said,",
+"s": 6.959,
+"e": 7.396,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "\"Not",
+"s": 7.505,
+"e": 7.614,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "me.\"",
+"s": 7.686,
+"e": 8.341,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Then,",
+"s": 8.486,
+"e": 8.777,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "\"It",
+"s": 8.923,
+"e": 8.996,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "was",
+"s": 9.068,
+"e": 9.141,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 9.214,
+"e": 9.286,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "dog.\"",
+"s": 9.359,
+"e": 10.086,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "Now",
+"s": 10.196,
+"e": 10.305,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "I",
+"s": 10.45,
+"e": 10.523,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "live",
+"s": 10.596,
+"e": 10.668,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "in",
+"s": 10.705,
+"e": 10.741,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "the",
+"s": 10.777,
+"e": 10.814,
+"speaker": "narrator",
+"seg": "n2"
+},
+{
+"w": "hallway.",
+"s": 10.886,
+"e": 11.541,
+"speaker": "narrator",
+"seg": "n2"
+}
+]

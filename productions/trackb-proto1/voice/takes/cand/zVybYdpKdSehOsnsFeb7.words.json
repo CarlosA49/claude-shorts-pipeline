@@ -1,0 +1,62 @@
+[
+{
+"text": "Is",
+"type": "word",
+"start": 0,
+"end": 0.24
+},
+{
+"text": "that",
+"type": "word",
+"start": 0.32,
+"end": 0.4
+},
+{
+"text": "our",
+"type": "word",
+"start": 0.48,
+"end": 0.56
+},
+{
+"text": "library",
+"type": "word",
+"start": 0.72,
+"end": 1.12
+},
+{
+"text": "book?",
+"type": "word",
+"start": 1.2,
+"end": 1.72
+},
+{
+"text": "Take",
+"type": "word",
+"start": 1.92,
+"end": 2.08
+},
+{
+"text": "it",
+"type": "word",
+"start": 2.16,
+"end": 2.24
+},
+{
+"text": "back.",
+"type": "word",
+"start": 2.4,
+"end": 2.76
+},
+{
+"text": "Right",
+"type": "word",
+"start": 2.96,
+"end": 3.2
+},
+{
+"text": "now.",
+"type": "word",
+"start": 3.28,
+"end": 3.84
+}
+]

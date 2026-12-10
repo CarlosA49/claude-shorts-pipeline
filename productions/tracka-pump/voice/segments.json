@@ -1,0 +1,117 @@
+[
+ {
+  "key": "seg1_hook",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "He got the handle removed from one water pump in London, to stop a deadly outbreak. In August 1854, cholera hit Soho, and about five hundred people died in ten days. Doctors then blamed bad air, a theory called miasma, but a doctor named John Snow had a different idea.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "cb7f1b888954913e",
+  "generation_id": "XykVVRG6jStFe6GY272K",
+  "takes": [
+   {
+    "generation_id": "XykVVRG6jStFe6GY272K",
+    "max_gap_s": 0.28,
+    "dur_s": 18,
+    "words": 50
+   },
+   {
+    "generation_id": "wrOCvY9ljIZhcaacDMQx",
+    "max_gap_s": 0.4,
+    "dur_s": 17.68,
+    "words": 50
+   }
+  ]
+ },
+ {
+  "key": "seg2_map",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "He visited the families and asked what the dead had been drinking. Then he marked every death on a map of the streets, one bar for each person lost. The marks piled up around a single spot, the water pump on Broad Street, and most of the dead had drunk from it.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "175f4fa042ed33b0",
+  "generation_id": "AWJnsft6q4jYXloVM8MD",
+  "takes": [
+   {
+    "generation_id": "AWJnsft6q4jYXloVM8MD",
+    "max_gap_s": 0.16,
+    "dur_s": 14.64,
+    "words": 52
+   },
+   {
+    "generation_id": "RyJhBrwNYFwMOBxgiWNy",
+    "max_gap_s": 0.24,
+    "dur_s": 14.96,
+    "words": 52
+   }
+  ]
+ },
+ {
+  "key": "seg3_handle",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "On September seventh, Snow took his findings to the local board, and the next day the handle came off. Soon after, new cases became very few. To be fair, the outbreak was already fading, and Snow said so himself. But his map later made the case, and the water was traced to leaking waste.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "1fd5e5873f8b771a",
+  "generation_id": "Gm3g1WVlMS8918JksMTH",
+  "takes": [
+   {
+    "generation_id": "Gm3g1WVlMS8918JksMTH",
+    "max_gap_s": 0.28,
+    "dur_s": 18,
+    "words": 54
+   },
+   {
+    "generation_id": "k0aJVKFqgAtEcwSZBS4F",
+    "max_gap_s": 0.28,
+    "dur_s": 18.08,
+    "words": 54
+   }
+  ]
+ },
+ {
+  "key": "seg4_logic",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Snow checked the people who should have been safe. If the water was guilty, anyone who avoided it should have stayed well. And near the pump stood a brewery full of workers.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "20efb0c8e797ba37",
+  "generation_id": "xC0MnODx8Va8uTOYjo8p",
+  "takes": [
+   {
+    "generation_id": "xC0MnODx8Va8uTOYjo8p",
+    "max_gap_s": 0.24,
+    "dur_s": 9.68,
+    "words": 32
+   },
+   {
+    "generation_id": "DE4sV8OChyuAGA3oF09J",
+    "max_gap_s": 0.24,
+    "dur_s": 9.76,
+    "words": 32
+   }
+  ]
+ },
+ {
+  "key": "seg5_payoff",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Not one of them caught cholera. They got a daily allowance of beer and seldom drank from the pump. While their neighbours drank the water, the brewery workers drank beer.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "4dca5ad93986bc50",
+  "generation_id": "jyE6FRXakUTRP4nNNArO",
+  "takes": [
+   {
+    "generation_id": "jyE6FRXakUTRP4nNNArO",
+    "max_gap_s": 0.24,
+    "dur_s": 9.28,
+    "words": 30
+   },
+   {
+    "generation_id": "mTaw4yeGlEOLdL4iGQ12",
+    "max_gap_s": 0.24,
+    "dur_s": 9.52,
+    "words": 30
+   }
+  ]
+ }
+]

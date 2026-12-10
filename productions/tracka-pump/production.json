@@ -1,0 +1,25 @@
+{
+ "slug": "tracka-pump",
+ "preset": "cartoon3d",
+ "out": "out/tracka-pump",
+ "vars": {
+  "comp": "PumpHandle",
+  "video_dir": "pump",
+  "frames": "1841",
+  "width": "1080",
+  "height": "1920",
+  "scale": "1",
+  "audio_script": "{prod}/audio/pump_audio.py",
+  "shots_json": "{prod}/shots.json",
+  "allowed_pops": "[]"
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  }
+ },
+ "title": "He Got the Handle Removed From One Pump (Track A)"
+}

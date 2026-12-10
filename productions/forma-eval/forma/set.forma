@@ -1,0 +1,14 @@
+# Hallway set, same dimensions as blender/kit/env.py hallway(origin=(0,0,0), width=1.4, length=8). Z-up, metres. Colours are the kit's linear values converted to sRGB (Forma treats color= as sRGB).
+w = 1.4
+L = 8.0
+h_floor = box(w + 0.4, L, 0.2, at=(0, 0, -0.1)) | mat("hall_floor", color=(0.7674, 0.6343, 0.5064), roughness=0.55) | group("hallway")
+h_wallL = box(0.2, L, 2.8, at=(-(w / 2 + 0.1), 0, 1.4)) | mat("hall_wall", color=(0.9063, 0.8489, 0.7152), roughness=0.85) | group("hallway")
+h_wallR = box(0.2, L, 2.8, at=(w / 2 + 0.1, 0, 1.4)) | mat("hall_wall", color=(0.9063, 0.8489, 0.7152), roughness=0.85) | group("hallway")
+_frame = box(0.04, 0.7, 0.55) | bevel(all, 0.005) | subsurf(levels=2, crease=true) | mat("hall_frame", color=(0.4845, 0.4236, 0.3492), roughness=0.5)
+h_frame = inst(_frame, at=[(-(w / 2 - 0.01), -2.2, 1.7), (-(w / 2 - 0.01), 0.6, 1.7), (-(w / 2 - 0.01), 2.8, 1.7), (w / 2 - 0.01, -2.2, 1.7), (w / 2 - 0.01, 0.6, 1.7), (w / 2 - 0.01, 2.8, 1.7)], group="hallway", name="h_frame")
+_pic1 = box(0.05, 0.58, 0.43) | bevel(all, 0.005) | subsurf(levels=2, crease=true) | mat("hall_pic1", color=(0.6652, 0.8543, 0.9777), roughness=0.6)
+_pic2 = box(0.05, 0.58, 0.43) | bevel(all, 0.005) | subsurf(levels=2, crease=true) | mat("hall_pic2", color=(0.9777, 0.7674, 0.6652), roughness=0.6)
+h_pic1 = inst(_pic1, at=[(-(w / 2 - 0.02), -2.2, 1.7), (-(w / 2 - 0.02), 2.8, 1.7), (w / 2 - 0.02, 0.6, 1.7)], group="hallway", name="h_pic1")
+h_pic2 = inst(_pic2, at=[(-(w / 2 - 0.02), 0.6, 1.7), (w / 2 - 0.02, -2.2, 1.7), (w / 2 - 0.02, 2.8, 1.7)], group="hallway", name="h_pic2")
+h_door = box(w * 0.7, 0.1, 2.1, at=(0, L / 2 - 0.05, 1.05)) | bevel(all, 0.01) | subsurf(levels=2, crease=true) | mat("hall_door", color=(0.7674, 0.5838, 0.4845), roughness=0.5) | group("hallway")
+h_knob = sphere(0.04, at=(0.36, L / 2 - 0.12, 1.0)) | mat("hall_knob", color=(0.9309, 0.8543, 0.5838), metallic=0.9, roughness=0.3) | group("hallway")

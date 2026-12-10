@@ -1,0 +1,265 @@
+{
+ "comp": "MolassesFlood",
+ "fps": 30,
+ "frames": 1904,
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 39
+  },
+  {
+   "id": 2,
+   "a": 39,
+   "b": 88
+  },
+  {
+   "id": 3,
+   "a": 88,
+   "b": 144
+  },
+  {
+   "id": 4,
+   "a": 144,
+   "b": 211
+  },
+  {
+   "id": 5,
+   "a": 211,
+   "b": 240
+  },
+  {
+   "id": 6,
+   "a": 240,
+   "b": 280
+  },
+  {
+   "id": 7,
+   "a": 280,
+   "b": 349
+  },
+  {
+   "id": 8,
+   "a": 349,
+   "b": 404
+  },
+  {
+   "id": 9,
+   "a": 404,
+   "b": 475
+  },
+  {
+   "id": 10,
+   "a": 475,
+   "b": 520
+  },
+  {
+   "id": 11,
+   "a": 520,
+   "b": 567
+  },
+  {
+   "id": 12,
+   "a": 567,
+   "b": 626
+  },
+  {
+   "id": 13,
+   "a": 626,
+   "b": 652
+  },
+  {
+   "id": 14,
+   "a": 652,
+   "b": 687
+  },
+  {
+   "id": 15,
+   "a": 687,
+   "b": 741
+  },
+  {
+   "id": 16,
+   "a": 741,
+   "b": 803
+  },
+  {
+   "id": 17,
+   "a": 803,
+   "b": 866
+  },
+  {
+   "id": 18,
+   "a": 866,
+   "b": 915
+  },
+  {
+   "id": 19,
+   "a": 915,
+   "b": 978
+  },
+  {
+   "id": 20,
+   "a": 978,
+   "b": 1029
+  },
+  {
+   "id": 21,
+   "a": 1029,
+   "b": 1094
+  },
+  {
+   "id": 22,
+   "a": 1094,
+   "b": 1130
+  },
+  {
+   "id": 23,
+   "a": 1130,
+   "b": 1181
+  },
+  {
+   "id": 24,
+   "a": 1181,
+   "b": 1232
+  },
+  {
+   "id": 25,
+   "a": 1232,
+   "b": 1267
+  },
+  {
+   "id": 26,
+   "a": 1267,
+   "b": 1328
+  },
+  {
+   "id": 27,
+   "a": 1328,
+   "b": 1374
+  },
+  {
+   "id": 28,
+   "a": 1374,
+   "b": 1448
+  },
+  {
+   "id": 29,
+   "a": 1448,
+   "b": 1479
+  },
+  {
+   "id": 30,
+   "a": 1479,
+   "b": 1528
+  },
+  {
+   "id": 31,
+   "a": 1528,
+   "b": 1563
+  },
+  {
+   "id": 32,
+   "a": 1563,
+   "b": 1615
+  },
+  {
+   "id": 33,
+   "a": 1615,
+   "b": 1649
+  },
+  {
+   "id": 34,
+   "a": 1649,
+   "b": 1690
+  },
+  {
+   "id": 35,
+   "a": 1690,
+   "b": 1762
+  },
+  {
+   "id": 36,
+   "a": 1762,
+   "b": 1807
+  },
+  {
+   "id": 37,
+   "a": 1807,
+   "b": 1904
+  }
+ ],
+ "xfade": [
+  [
+   400,
+   408
+  ],
+  [
+   1090,
+   1098
+  ],
+  [
+   1475,
+   1483
+  ],
+  [
+   1686,
+   1694
+  ],
+  [
+   1803,
+   1811
+  ]
+ ],
+ "inner_cuts": [
+  297,
+  1874
+ ],
+ "mask_band": [
+  0.56,
+  0.66
+ ],
+ "planned": [
+  [
+   0,
+   5
+  ],
+  [
+   296,
+   299
+  ],
+  [
+   627,
+   640
+  ],
+  [
+   664,
+   690
+  ],
+  [
+   1029,
+   1060
+  ],
+  [
+   1649,
+   1660
+  ],
+  [
+   1664,
+   1668
+  ],
+  [
+   1762,
+   1790
+  ],
+  [
+   1874,
+   1884
+  ],
+  [
+   1068,
+   1076
+  ]
+ ],
+ "_planned_doc": "designed effects, not pops: opening tilt levels in 4 frames (f0-4); burst whip-back with FOV stretch and kick (f664-690); steel panels cartwheel across the lens with a splat (f1029-1094); stamp thud kick (f1649-1660); snap zoom on 'smelled' (inner cut f1874); slab streak across the lens (f1762-1807). Hard cuts are on word starts; dissolves are 8 f at 404, 1094, 1479, 1690, 1807. Inner cut f297: neighbours swap to the syrup-bead macro on 'syrup'. Coins card appears at f1664 (designed). Wading crews are static (no bob) to avoid stepping; progress cards use fine steps.; steel tank panel flies past the lens on \"flying\" (f1068-1076, designed fast foreground pass)"
+}

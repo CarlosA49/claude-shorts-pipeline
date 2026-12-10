@@ -1,0 +1,98 @@
+[
+{
+"text": "Which",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "is",
+"type": "word",
+"start": 0.2,
+"end": 0.24
+},
+{
+"text": "when",
+"type": "word",
+"start": 0.32,
+"end": 0.4
+},
+{
+"text": "officials",
+"type": "word",
+"start": 0.6,
+"end": 0.88
+},
+{
+"text": "spotted",
+"type": "word",
+"start": 0.96,
+"end": 1.36
+},
+{
+"text": "something",
+"type": "word",
+"start": 1.52,
+"end": 1.68
+},
+{
+"text": "strange.",
+"type": "word",
+"start": 1.84,
+"end": 2.72
+},
+{
+"text": "Rats",
+"type": "word",
+"start": 2.96,
+"end": 3.28
+},
+{
+"text": "were",
+"type": "word",
+"start": 3.36,
+"end": 3.44
+},
+{
+"text": "running",
+"type": "word",
+"start": 3.56,
+"end": 3.68
+},
+{
+"text": "around",
+"type": "word",
+"start": 3.8,
+"end": 3.92
+},
+{
+"text": "the",
+"type": "word",
+"start": 4,
+"end": 4.08
+},
+{
+"text": "city",
+"type": "word",
+"start": 4.16,
+"end": 4.4
+},
+{
+"text": "with",
+"type": "word",
+"start": 4.52,
+"end": 4.64
+},
+{
+"text": "no",
+"type": "word",
+"start": 4.8,
+"end": 4.96
+},
+{
+"text": "tails.",
+"type": "word",
+"start": 5.04,
+"end": 5.92
+}
+]

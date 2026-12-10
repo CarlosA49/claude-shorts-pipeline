@@ -1,0 +1,117 @@
+[
+ {
+  "key": "seg1_hook",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Australia sent soldiers with machine guns to fight twenty thousand emus, and lost. In 1932, out in Western Australia, veterans had been given farms to grow wheat, and prices were falling. Then the emus arrived, trampling crops and flattening fences, so the farmers asked the government for help from the army.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "65ba8bdb40260610",
+  "generation_id": "N2VAuLRVNbf5Jxn0xEek",
+  "takes": [
+   {
+    "generation_id": "N2VAuLRVNbf5Jxn0xEek",
+    "max_gap_s": 0.28,
+    "dur_s": 19.36,
+    "words": 51
+   },
+   {
+    "generation_id": "tQS3ZK8KLWsrJzajmDOS",
+    "max_gap_s": 0.28,
+    "dur_s": 19.76,
+    "words": 51
+   }
+  ]
+ },
+ {
+  "key": "seg2_guns",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "So the army sent a major and two soldiers, with two Lewis guns and ten thousand rounds. But the emus wouldn't line up. They split into small, fast groups, and when a thousand finally came into range, a gun jammed after about a dozen birds fell.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "14072e3d7209d904",
+  "generation_id": "a6ds6HmowFeAW0eLs03j",
+  "takes": [
+   {
+    "generation_id": "a6ds6HmowFeAW0eLs03j",
+    "max_gap_s": 0.24,
+    "dur_s": 14.8,
+    "words": 46
+   },
+   {
+    "generation_id": "spGr8ZSjYOgrJge5oaCW",
+    "max_gap_s": 0.4,
+    "dur_s": 14.8,
+    "words": 46
+   }
+  ]
+ },
+ {
+  "key": "seg3_retreat",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "A gun on a truck couldn't keep up either. By the eighth of November, about twenty-five hundred rounds were gone, at best a few hundred birds were down, and the troops were pulled out.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "05392156695ce5b1",
+  "generation_id": "0u61CKxBBL2sizEKyL1o",
+  "takes": [
+   {
+    "generation_id": "0u61CKxBBL2sizEKyL1o",
+    "max_gap_s": 0.24,
+    "dur_s": 9.68,
+    "words": 34
+   },
+   {
+    "generation_id": "I58xV0ptiFvQzgWLFjBy",
+    "max_gap_s": 0.4,
+    "dur_s": 9.6,
+    "words": 34
+   }
+  ]
+ },
+ {
+  "key": "seg4_second",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "But the farmers complained, so five days later the soldiers went back out for a second attempt, and stayed almost a month. The major reported nine hundred and eighty-six kills, with nearly ten thousand rounds. That is about ten bullets per bird, by his own count.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "5aea6ac36a40c5ae",
+  "generation_id": "eirjue4KA8ARRVQH8r5T",
+  "takes": [
+   {
+    "generation_id": "eirjue4KA8ARRVQH8r5T",
+    "max_gap_s": 0.24,
+    "dur_s": 15.84,
+    "words": 46
+   },
+   {
+    "generation_id": "mgZ8LGUVDdCygU7Kr1zF",
+    "max_gap_s": 0.28,
+    "dur_s": 15.92,
+    "words": 46
+   }
+  ]
+ },
+ {
+  "key": "seg5_payoff",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "In December, the major was recalled. The government fell back on bounties instead, and in just six months in 1934, farmers claimed over fifty-seven thousand bounties. The army needed ten bullets for every bird. The bounty only needed paperwork.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "d4cdf940258c33c1",
+  "generation_id": "BEubjKk9QXkqt9fYJwdn",
+  "takes": [
+   {
+    "generation_id": "BEubjKk9QXkqt9fYJwdn",
+    "max_gap_s": 0.28,
+    "dur_s": 16,
+    "words": 39
+   },
+   {
+    "generation_id": "LOQVwLXaV7qdlmksqQhA",
+    "max_gap_s": 0.4,
+    "dur_s": 15.92,
+    "words": 39
+   }
+  ]
+ }
+]

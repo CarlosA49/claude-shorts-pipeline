@@ -1,0 +1,428 @@
+{
+  "_doc": "Blocky-avatar ('Roblox-style') original shorts. Blender builds characters, sets, clip-based animation and cameras and bakes them per frame; three.js plays the exported GLB inside Remotion (frame-exact, chunk-resumable); Eevee frames are an optional per-shot route. Voice and SFX via the ElevenLabs MCP (word timestamps from the MCP). See docs/ROBLOX_STYLE_WORKFLOW.md.",
+  "name": "roblox3d",
+  "track": "B",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": [
+      10,
+      170
+    ]
+  },
+  "defaults": {
+    "scale": "1",
+    "crf": "16",
+    "chunk": "150",
+    "lufs_lo": "-18.0",
+    "lufs_hi": "-16.0",
+    "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "gl": "angle",
+    "timeout_ms": "180000",
+    "concurrency": "4",
+    "fps": "30",
+    "blender": "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe",
+    "comp_fps": "30",
+    "max_peak": "-2.0",
+    "_doc_loudness": "Track B: -17 LUFS +/- 1 LU, true peak <= -2 dBTP (workflow/rubric.json technical.loudness.track_b)."
+  },
+  "env": {
+    "REMOTION_TMP": "D:/remotion-tmp"
+  },
+  "stages": [
+    {
+      "name": "script",
+      "kind": "agent",
+      "owner": "story-writer",
+      "skill": "shorts-producer",
+      "instructions": "Write SCRIPT.md, narration.txt and voice/segments.json (one entry per line, speaker per line) in the track's style (research/track-b/STYLE_GUIDE.md); original story only.",
+      "inputs": [],
+      "outputs": [
+        "{prod}/SCRIPT.md",
+        "{prod}/narration.txt"
+      ]
+    },
+    {
+      "name": "voice",
+      "kind": "agent",
+      "owner": "audio-director",
+      "skill": "elevenlabs-voice",
+      "instructions": "For each segment without a cached take: creative_generate_speech (voice ids from voice/segments.json, model eleven_v4), poll, then save the chosen take and its MCP 'words' timestamps with voice/fetch_takes.py. Never regenerate a cached segment.",
+      "inputs": [
+        "{prod}/voice/segments.json"
+      ],
+      "outputs": [
+        "{prod}/voice/takes"
+      ]
+    },
+    {
+      "name": "voice_assemble",
+      "kind": "cmd",
+      "owner": "audio-director",
+      "inputs": [
+        "{prod}/voice/segments.json",
+        "{prod}/voice/assemble.py",
+        "{prod}/voice/takes/*"
+      ],
+      "cmd": [
+        [
+          "{py}",
+          "-I",
+          "{prod}/voice/assemble.py"
+        ]
+      ],
+      "outputs": [
+        "{prod}/voice/voice.wav",
+        "{prod}/voice/words.json"
+      ],
+      "accept": [
+        {
+          "type": "json",
+          "path": "{prod}/voice/words.json"
+        },
+        {
+          "type": "media",
+          "path": "{prod}/voice/voice.wav",
+          "sample_rate": 48000
+        }
+      ]
+    },
+    {
+      "name": "forma",
+      "kind": "cmd",
+      "owner": "animator",
+      "inputs": [
+        "{prod}/forma/*.forma",
+        "{root}/tools/forma_build.py"
+      ],
+      "cmd": [
+        [
+          "{py}",
+          "-I",
+          "{root}/tools/forma_build.py",
+          "{prod}",
+          "--report",
+          "{out}/forma_build.json"
+        ]
+      ],
+      "outputs": [
+        "{out}/forma_build.json"
+      ],
+      "accept": [
+        {
+          "type": "json",
+          "path": "{out}/forma_build.json"
+        }
+      ],
+      "recover": "Read {prod}/forma/out/<name>.log (Forma strict checks: exit 3 = not watertight). Never pass --no-strict. Forma is pinned at D:/tools/forma-0.4.5 (docs/FORMA.md). A production without {prod}/forma/ is a no-op."
+    },
+    {
+      "name": "scene",
+      "kind": "cmd",
+      "owner": "animator",
+      "inputs": [
+        "{prod}/scene.py",
+        "{root}/blender/kit/*.py",
+        "{root}/blender/assets/*",
+        "{prod}/voice/words.json",
+        "{prod}/forma/out/*.glb"
+      ],
+      "cmd": [
+        [
+          "{blender}",
+          "-b",
+          "--factory-startup",
+          "--python",
+          "{prod}/scene.py",
+          "--",
+          "--save",
+          "--export"
+        ],
+        [
+          "{py}",
+          "-I",
+          "-c",
+          "import shutil,sys; shutil.copy(sys.argv[1], sys.argv[2])",
+          "{prod}/voice/words.json",
+          "{root}/public/{public_dir}/words.json"
+        ]
+      ],
+      "outputs": [
+        "{root}/public/{public_dir}/scene.glb",
+        "{root}/public/{public_dir}/camera.json",
+        "{root}/public/{public_dir}/words.json"
+      ],
+      "accept": [
+        {
+          "type": "exists",
+          "path": "{root}/public/{public_dir}/scene.glb"
+        },
+        {
+          "type": "json",
+          "path": "{root}/public/{public_dir}/camera.json"
+        }
+      ],
+      "recover": "Read runs/{slug}/logs/scene.log (Blender traceback). Check stills with scripts/bridge-stills.mjs (COMP={comp})."
+    },
+    {
+      "name": "audio",
+      "kind": "cmd",
+      "owner": "audio-director",
+      "inputs": [
+        "{audio_script}",
+        "{root}/audio/*.py",
+        "{prod}/voice/voice.wav",
+        "{prod}/audio/sfx/*"
+      ],
+      "cmd": [
+        [
+          "{py}",
+          "-I",
+          "{audio_script}"
+        ]
+      ],
+      "outputs": [
+        "{prod}/audio/mix.wav"
+      ],
+      "accept": [
+        {
+          "type": "media",
+          "path": "{prod}/audio/mix.wav",
+          "sample_rate": 48000
+        }
+      ],
+      "recover": "Read runs/{slug}/logs/audio.log. The mix script must match the picture timing in story.ts."
+    },
+    {
+      "name": "bundle",
+      "kind": "cmd",
+      "owner": "producer",
+      "inputs": [
+        "{root}/src/**/*.ts",
+        "{root}/src/**/*.tsx",
+        "{root}/public/**/*",
+        "{root}/package-lock.json"
+      ],
+      "cmd": [
+        [
+          "npx",
+          "remotion",
+          "bundle",
+          "src/index.ts",
+          "--out-dir",
+          "{out}/bundle"
+        ]
+      ],
+      "outputs": [
+        "{out}/bundle/index.html"
+      ],
+      "recover": "Run `npx tsc --noEmit` to find the type error; keep pinned versions (CONTEXT.md)."
+    },
+    {
+      "name": "render",
+      "kind": "chunks",
+      "owner": "producer",
+      "inputs": [
+        "{out}/bundle/index.html",
+        "{root}/src/**/*.ts",
+        "{root}/src/**/*.tsx",
+        "{root}/public/**/*"
+      ],
+      "chunks": {
+        "total": "{frames}",
+        "size": "{chunk}",
+        "dir": "{out}/chunks",
+        "retries": 2,
+        "retry_vars": {
+          "concurrency": "1"
+        }
+      },
+      "cmd_chunk": [
+        "npx",
+        "remotion",
+        "render",
+        "{out}/bundle",
+        "{comp}",
+        "{part}",
+        "--frames={a}-{b}",
+        "--codec",
+        "h264",
+        "--crf",
+        "{crf}",
+        "--scale",
+        "{scale}",
+        "--color-space=bt709",
+        "--image-format=png",
+        "--muted",
+        "--browser-executable={chrome}",
+        "--gl={gl}",
+        "--timeout={timeout_ms}",
+        "--concurrency={concurrency}"
+      ],
+      "cmd_still": ["npx", "remotion", "still", "{out}/bundle", "{comp}", "{still}", "--frame={frame}", "--scale", "{scale}", "--image-format=png", "--browser-executable={chrome}", "--gl={gl}", "--timeout={timeout_ms}"],
+      "_doc_still": "Used only by --var rerender=A-B (selective re-render): one middle frame per kept chunk is re-rendered as a still and compared before the chunk is reused (pipeline/core.py reusable_chunks).",
+      "cmd_join": [
+        [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-f",
+          "concat",
+          "-safe",
+          "0",
+          "-i",
+          "{parts_list}",
+          "-c",
+          "copy",
+          "-bsf:v",
+          "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+          "{out}/video.mp4"
+        ]
+      ],
+      "outputs": [
+        "{out}/video.mp4"
+      ],
+      "accept": [
+        {
+          "type": "media",
+          "path": "{out}/video.mp4",
+          "width": "{width}",
+          "height": "{height}",
+          "fps": "{comp_fps}",
+          "frames": "{frames}"
+        }
+      ],
+      "recover": "Re-run produce.py: finished chunks are kept and re-validated (blank check). Blank frames = WebGL failure: lower concurrency.",
+      "_doc_color": "Limited-range BT.709 output. Remotion converts with --color-space=bt709 AND --image-format=png (with the default JPEG frames, 4.0.290 writes BT.601-matrix pixels but tags them BT.709: visible colour shift, verified against a lossless PNG still 2026-12-04). The join then tags primaries/transfer losslessly with the h264_metadata bitstream filter. Earlier exports: full-range yuvj420p tagged bt470bg (correct matrix, untagged primaries)."
+    },
+    {
+      "name": "mux",
+      "kind": "cmd",
+      "owner": "producer",
+      "inputs": [
+        "{out}/video.mp4",
+        "{prod}/audio/mix.wav"
+      ],
+      "cmd": [
+        [
+          "ffmpeg",
+          "-v",
+          "error",
+          "-y",
+          "-i",
+          "{out}/video.mp4",
+          "-i",
+          "{prod}/audio/mix.wav",
+          "-map",
+          "0:v:0",
+          "-map",
+          "1:a:0",
+          "-c:v",
+          "copy",
+          "-c:a",
+          "aac",
+          "-b:a",
+          "320k",
+          "{out}/final.mp4"
+        ]
+      ],
+      "outputs": [
+        "{out}/final.mp4"
+      ],
+      "accept": [
+        {
+          "type": "media",
+          "path": "{out}/final.mp4",
+          "audio": true,
+          "frames": "{frames}"
+        }
+      ]
+    },
+    {
+      "name": "qa",
+      "kind": "cmd",
+      "owner": "technical-validator",
+      "inputs": [
+        "{out}/final.mp4",
+        "{shots_json}"
+      ],
+      "cmd": [
+        [
+          "{py}",
+          "-I",
+          "{root}/scripts/short_qa.py",
+          "{out}/final.mp4",
+          "{out}/qa",
+          "{shots_json}"
+        ]
+      ],
+      "outputs": [
+        "{out}/qa/report.md"
+      ],
+      "accept": [
+        {
+          "type": "qa_report",
+          "path": "{out}/qa/report.md",
+          "lufs": [
+            "{lufs_lo}",
+            "{lufs_hi}"
+          ],
+          "allowed_pops": "{allowed_pops}",
+          "max_peak": "{max_peak}"
+        }
+      ],
+      "recover": "Open {out}/qa/report.md and the contact sheets; route picture faults to animator, sound faults to sound-designer."
+    },
+    {
+      "name": "platform",
+      "kind": "cmd",
+      "owner": "technical-validator",
+      "_doc": "Platform QA (tools/platform_check.py): MP4/H.264/yuv420p/{width}x{height}/9:16/{comp_fps} fps/AAC, duration vs YouTube Shorts (<=180 s) and TikTok (>=3 s) and the preset window, zone sheets per shot. The caption-box zone test needs a captions-off render (--captions-off); run it at final QA, see docs/ROBLOX_STYLE_WORKFLOW.md.",
+      "inputs": [
+        "{out}/final.mp4",
+        "{shots_json}"
+      ],
+      "cmd": [
+        [
+          "{py}",
+          "-I",
+          "{root}/tools/platform_check.py",
+          "{out}/final.mp4",
+          "--fps",
+          "{comp_fps}",
+          "--size",
+          "{width}x{height}",
+          "--shots",
+          "{shots_json}",
+          "--out",
+          "{out}/platform"
+        ]
+      ],
+      "outputs": [
+        "{out}/platform/platform.json"
+      ],
+      "recover": "Read {out}/platform/platform.json: hard_fail lists spec or duration faults (route to producer)."
+    },
+    {
+      "name": "critique",
+      "kind": "agent",
+      "owner": "final-critic",
+      "skill": "critique-short",
+      "instructions": "Independent Opus xhigh review of {out}/final.mp4 against the style guide; write {prod}/review/CRITIQUE.md with a VERDICT line.",
+      "inputs": [
+        "{out}/final.mp4"
+      ],
+      "outputs": [
+        "{prod}/review/CRITIQUE.md"
+      ],
+      "accept": [
+        {
+          "type": "critic_pass",
+          "path": "{prod}/review/CRITIQUE.md"
+        }
+      ]
+    }
+  ]
+}

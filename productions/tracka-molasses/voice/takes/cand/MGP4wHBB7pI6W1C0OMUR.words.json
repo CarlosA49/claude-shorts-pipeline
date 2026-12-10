@@ -1,0 +1,182 @@
+[
+{
+"text": "It",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "swept",
+"type": "word",
+"start": 0.24,
+"end": 0.56
+},
+{
+"text": "buildings",
+"type": "word",
+"start": 0.64,
+"end": 1.04
+},
+{
+"text": "off",
+"type": "word",
+"start": 1.12,
+"end": 1.2
+},
+{
+"text": "their",
+"type": "word",
+"start": 1.28,
+"end": 1.36
+},
+{
+"text": "foundations,",
+"type": "word",
+"start": 1.44,
+"end": 2.48
+},
+{
+"text": "crashed",
+"type": "word",
+"start": 2.56,
+"end": 2.96
+},
+{
+"text": "into",
+"type": "word",
+"start": 3.04,
+"end": 3.2
+},
+{
+"text": "the",
+"type": "word",
+"start": 3.24,
+"end": 3.28
+},
+{
+"text": "elevated",
+"type": "word",
+"start": 3.36,
+"end": 3.76
+},
+{
+"text": "railway,",
+"type": "word",
+"start": 3.84,
+"end": 4.56
+},
+{
+"text": "and",
+"type": "word",
+"start": 4.6,
+"end": 4.64
+},
+{
+"text": "sent",
+"type": "word",
+"start": 4.72,
+"end": 4.96
+},
+{
+"text": "pieces",
+"type": "word",
+"start": 5.12,
+"end": 5.28
+},
+{
+"text": "of",
+"type": "word",
+"start": 5.36,
+"end": 5.44
+},
+{
+"text": "the",
+"type": "word",
+"start": 5.48,
+"end": 5.52
+},
+{
+"text": "steel",
+"type": "word",
+"start": 5.6,
+"end": 5.84
+},
+{
+"text": "tank",
+"type": "word",
+"start": 5.92,
+"end": 6.24
+},
+{
+"text": "flying.",
+"type": "word",
+"start": 6.4,
+"end": 6.96
+},
+{
+"text": "Twenty-one",
+"type": "word",
+"start": 7.44,
+"end": 7.84
+},
+{
+"text": "people",
+"type": "word",
+"start": 7.92,
+"end": 8.16
+},
+{
+"text": "died,",
+"type": "word",
+"start": 8.32,
+"end": 8.88
+},
+{
+"text": "and",
+"type": "word",
+"start": 8.92,
+"end": 8.96
+},
+{
+"text": "about",
+"type": "word",
+"start": 9.08,
+"end": 9.2
+},
+{
+"text": "a",
+"type": "word",
+"start": 9.24,
+"end": 9.28
+},
+{
+"text": "hundred",
+"type": "word",
+"start": 9.36,
+"end": 9.6
+},
+{
+"text": "and",
+"type": "word",
+"start": 9.72,
+"end": 9.84
+},
+{
+"text": "fifty",
+"type": "word",
+"start": 9.947,
+"end": 10.16
+},
+{
+"text": "were",
+"type": "word",
+"start": 10.24,
+"end": 10.4
+},
+{
+"text": "hurt.",
+"type": "word",
+"start": 10.44,
+"end": 11.04
+}
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "key": "n1",
+  "speaker": "narrator",
+  "voice_id": "kc6hJOK1QW8vVAVhpSh6",
+  "text": "In my world, a library book that's late grows legs. So what does a book do after ten days? Day one, tiny legs. Day four, it learns your address. Day seven, it learns to open doors. Day ten, it comes looking for you. I'm Theo, I'm ten, and I forget everything. My lunch. My homework. Once, my own birthday. So my library book, Big Volcanoes, was ten days late. On the day it was due, Mom said,",
+  "cache": "7b89b33431d7fe99",
+  "generation_id": "1FJ8xQzaxDEnMdYgnALL",
+  "takes": [
+   {
+    "generation_id": "1FJ8xQzaxDEnMdYgnALL",
+    "max_gap_s": 0.24,
+    "dur_s": 28.72,
+    "words": 77
+   },
+   {
+    "generation_id": "pbF7YHg07yo63wcrmNZe",
+    "max_gap_s": 0.24,
+    "dur_s": 29.52,
+    "words": 77
+   }
+  ]
+ },
+ {
+  "key": "m1",
+  "speaker": "mom",
+  "voice_id": "roYauZ4bOLAKvVZTPLre",
+  "text": "Rule number one in this house. We always give things back.",
+  "cache": "f5df37014388f84b",
+  "generation_id": "DVYaEmzY0pqNi9UAUJTs",
+  "takes": [
+   {
+    "generation_id": "DVYaEmzY0pqNi9UAUJTs",
+    "max_gap_s": 0.24,
+    "dur_s": 4.24,
+    "words": 11
+   },
+   {
+    "generation_id": "0TX8igfJwQn4ug0g3ZSH",
+    "max_gap_s": 0.4,
+    "dur_s": 4.24,
+    "words": 11
+   }
+  ]
+ },
+ {
+  "key": "n2",
+  "speaker": "narrator",
+  "voice_id": "kc6hJOK1QW8vVAVhpSh6",
+  "text": "I said, \"Tomorrow, Mom.\" Then I said it nine more times. On day one, my book grew tiny legs. How do you hide a book that walks? I tried my closet, the laundry pile, and the cereal box. Every time, I heard thump, thump, thump behind me. On day four, it followed me around the kitchen. On day seven, I locked my bedroom door. It opened the door. On day eight, I jammed a chair under the handle. It pushed the chair. On day ten, I woke up, and it was standing on my pillow. Its cover said volcanoes. Its face looked ready to erupt. I screamed and ran. It chased me down the hallway, pages flapping. Thump, thump, thump. I skidded into the kitchen, and Mom said,",
+  "cache": "235c61b5d70071aa",
+  "generation_id": "6CyhYjoNLUzgTZwR6WGf",
+  "takes": [
+   {
+    "generation_id": "6CyhYjoNLUzgTZwR6WGf",
+    "max_gap_s": 0.28,
+    "dur_s": 43.28,
+    "words": 128
+   },
+   {
+    "generation_id": "gsxJAHEHSIxCuvH3FvKf",
+    "max_gap_s": 0.4,
+    "dur_s": 44,
+    "words": 128
+   }
+  ]
+ },
+ {
+  "key": "m2",
+  "speaker": "mom",
+  "voice_id": "roYauZ4bOLAKvVZTPLre",
+  "text": "Is that our library book? Take it back. Right now.",
+  "cache": "d7ca4881745b83b5",
+  "generation_id": "zVybYdpKdSehOsnsFeb7",
+  "takes": [
+   {
+    "generation_id": "zVybYdpKdSehOsnsFeb7",
+    "max_gap_s": 0.2,
+    "dur_s": 3.76,
+    "words": 10
+   },
+   {
+    "generation_id": "tJHqk87U8bHXDrn7zMId",
+    "max_gap_s": 0.4,
+    "dur_s": 4.08,
+    "words": 10
+   }
+  ]
+ },
+ {
+  "key": "n3",
+  "speaker": "narrator",
+  "voice_id": "kc6hJOK1QW8vVAVhpSh6",
+  "text": "I said, \"I'm sorry,\" and held out my hand. The book stopped stomping. It grabbed my finger with one page, and we walked to the library together. At the book drop, it climbed into the slot by itself. Then it turned around and waved goodbye. The slot went clang. Best sound ever. I have never been late since. That night, I promised Mom, never again. She went pale. Mom said,",
+  "cache": "c2d1bbca0c5492a0",
+  "generation_id": "HcKF6wuZ02VM6m85IyCa",
+  "takes": [
+   {
+    "generation_id": "HcKF6wuZ02VM6m85IyCa",
+    "max_gap_s": 0.32,
+    "dur_s": 24.8,
+    "words": 70
+   },
+   {
+    "generation_id": "Mop9zlgiA2o6t9x7yJtM",
+    "max_gap_s": 0.32,
+    "dur_s": 25.12,
+    "words": 70
+   }
+  ]
+ },
+ {
+  "key": "m3",
+  "speaker": "mom",
+  "voice_id": "roYauZ4bOLAKvVZTPLre",
+  "text": "[nervous] Rule number two. Nobody opens the attic.",
+  "cache": "9a32e94c88eb7b7d",
+  "generation_id": "G84EeMY0jcubKzWsSllQ",
+  "takes": [
+   {
+    "generation_id": "G84EeMY0jcubKzWsSllQ",
+    "max_gap_s": 0.4,
+    "dur_s": 4,
+    "words": 7
+   },
+   {
+    "generation_id": "AWRRys8cZ7AccoybsrIE",
+    "max_gap_s": 0.4,
+    "dur_s": 4.16,
+    "words": 7
+   }
+  ]
+ },
+ {
+  "key": "n4",
+  "speaker": "narrator",
+  "voice_id": "kc6hJOK1QW8vVAVhpSh6",
+  "text": "Above us, the hatch creaked. Out stepped a book as big as a door, covered in dust, and twenty-six years late.",
+  "cache": "02af61343b490d1c",
+  "generation_id": "rYK88G5LulV3TEvNMxdp",
+  "takes": [
+   {
+    "generation_id": "rYK88G5LulV3TEvNMxdp",
+    "max_gap_s": 0.24,
+    "dur_s": 7.92,
+    "words": 21
+   },
+   {
+    "generation_id": "KzQ1fH0HySX5ai7q8sff",
+    "max_gap_s": 0.48,
+    "dur_s": 8.08,
+    "words": 21
+   }
+  ]
+ }
+]

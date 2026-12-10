@@ -1,0 +1,269 @@
+{
+ "comp": "EmuWar",
+ "fps": 30,
+ "frames": 1970,
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 59
+  },
+  {
+   "id": 2,
+   "a": 59,
+   "b": 98
+  },
+  {
+   "id": 3,
+   "a": 98,
+   "b": 151
+  },
+  {
+   "id": 4,
+   "a": 151,
+   "b": 242
+  },
+  {
+   "id": 5,
+   "a": 242,
+   "b": 282
+  },
+  {
+   "id": 6,
+   "a": 282,
+   "b": 325
+  },
+  {
+   "id": 7,
+   "a": 325,
+   "b": 366
+  },
+  {
+   "id": 8,
+   "a": 366,
+   "b": 428
+  },
+  {
+   "id": 9,
+   "a": 428,
+   "b": 454
+  },
+  {
+   "id": 10,
+   "a": 454,
+   "b": 500
+  },
+  {
+   "id": 11,
+   "a": 500,
+   "b": 569
+  },
+  {
+   "id": 12,
+   "a": 569,
+   "b": 648
+  },
+  {
+   "id": 13,
+   "a": 648,
+   "b": 697
+  },
+  {
+   "id": 14,
+   "a": 697,
+   "b": 756
+  },
+  {
+   "id": 15,
+   "a": 756,
+   "b": 817
+  },
+  {
+   "id": 16,
+   "a": 817,
+   "b": 885
+  },
+  {
+   "id": 17,
+   "a": 885,
+   "b": 946
+  },
+  {
+   "id": 18,
+   "a": 946,
+   "b": 983
+  },
+  {
+   "id": 19,
+   "a": 983,
+   "b": 1043
+  },
+  {
+   "id": 20,
+   "a": 1043,
+   "b": 1099
+  },
+  {
+   "id": 21,
+   "a": 1099,
+   "b": 1138
+  },
+  {
+   "id": 22,
+   "a": 1138,
+   "b": 1181
+  },
+  {
+   "id": 23,
+   "a": 1181,
+   "b": 1217
+  },
+  {
+   "id": 24,
+   "a": 1217,
+   "b": 1275
+  },
+  {
+   "id": 25,
+   "a": 1275,
+   "b": 1328
+  },
+  {
+   "id": 26,
+   "a": 1328,
+   "b": 1465
+  },
+  {
+   "id": 27,
+   "a": 1465,
+   "b": 1516
+  },
+  {
+   "id": 28,
+   "a": 1516,
+   "b": 1549
+  },
+  {
+   "id": 29,
+   "a": 1549,
+   "b": 1616
+  },
+  {
+   "id": 30,
+   "a": 1616,
+   "b": 1676
+  },
+  {
+   "id": 31,
+   "a": 1676,
+   "b": 1745
+  },
+  {
+   "id": 32,
+   "a": 1745,
+   "b": 1833
+  },
+  {
+   "id": 33,
+   "a": 1833,
+   "b": 1905
+  },
+  {
+   "id": 34,
+   "a": 1905,
+   "b": 1970
+  }
+ ],
+ "xfade": [
+  [
+   147,
+   155
+  ],
+  [
+   450,
+   458
+  ],
+  [
+   496,
+   504
+  ],
+  [
+   942,
+   950
+  ],
+  [
+   1134,
+   1142
+  ],
+  [
+   1271,
+   1279
+  ],
+  [
+   1545,
+   1553
+  ],
+  [
+   1612,
+   1620
+  ]
+ ],
+ "flashes": [],
+ "planned_pops": [],
+ "inner_cuts": [
+  805,
+  1358,
+  1644
+ ],
+ "mask_band": [
+  0.56,
+  0.66
+ ],
+ "planned": [
+  [
+   0,
+   5
+  ],
+  [
+   483,
+   490
+  ],
+  [
+   828,
+   835
+  ],
+  [
+   1160,
+   1167
+  ],
+  [
+   1644,
+   1651
+  ],
+  [
+   954,
+   966
+  ],
+  [
+   991,
+   1018
+  ],
+  [
+   1187,
+   1198
+  ],
+  [
+   1516,
+   1526
+  ],
+  [
+   1934,
+   1947
+  ],
+  [
+   242,
+   246
+  ]
+ ],
+ "_planned_doc": "designed effects, not pops: opening tilt levels in 4 frames; ARMY stamp thud + green flood (f483-490); gun jam spark + kick (f828-835); purple flood on the minister (f1160-1167); PAID stamp + kick (f1644-1651). inner_cuts: f805 (major close-up replaces the ambush wide), f1358 (report macro replaces the major), f1644 (stamp macro replaces the poster). QA round 1: calendar flips f954-966 (shot 18) and f1187-1198 (shot 23), board digits rolling f991-1018 (shot 19), snap zoom on the minister's eyebrow f1516-1526 (shot 28, storyboard 'snap zoom'), snap zoom on TALL at 'needed' f1934-1947 (shot 34). f243 was a wheat-ear wobble step: fixed by finer quantisation. f242-246: macro push start (wheat ears)."
+}

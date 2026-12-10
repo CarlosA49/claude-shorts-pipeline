@@ -1,0 +1,278 @@
+[
+{
+"text": "So",
+"type": "word",
+"start": 0,
+"end": 0.12
+},
+{
+"text": "the",
+"type": "word",
+"start": 0.16,
+"end": 0.227
+},
+{
+"text": "army",
+"type": "word",
+"start": 0.24,
+"end": 0.48
+},
+{
+"text": "sent",
+"type": "word",
+"start": 0.56,
+"end": 0.77
+},
+{
+"text": "a",
+"type": "word",
+"start": 0.8,
+"end": 0.84
+},
+{
+"text": "major",
+"type": "word",
+"start": 0.88,
+"end": 1.36
+},
+{
+"text": "and",
+"type": "word",
+"start": 1.48,
+"end": 1.6
+},
+{
+"text": "two",
+"type": "word",
+"start": 1.68,
+"end": 1.76
+},
+{
+"text": "soldiers,",
+"type": "word",
+"start": 1.92,
+"end": 2.56
+},
+{
+"text": "with",
+"type": "word",
+"start": 2.68,
+"end": 2.8
+},
+{
+"text": "two",
+"type": "word",
+"start": 2.88,
+"end": 2.96
+},
+{
+"text": "Lewis",
+"type": "word",
+"start": 3.04,
+"end": 3.28
+},
+{
+"text": "guns",
+"type": "word",
+"start": 3.36,
+"end": 3.68
+},
+{
+"text": "and",
+"type": "word",
+"start": 3.8,
+"end": 3.92
+},
+{
+"text": "ten",
+"type": "word",
+"start": 4,
+"end": 4.16
+},
+{
+"text": "thousand",
+"type": "word",
+"start": 4.4,
+"end": 4.8
+},
+{
+"text": "rounds.",
+"type": "word",
+"start": 4.88,
+"end": 5.52
+},
+{
+"text": "But",
+"type": "word",
+"start": 5.76,
+"end": 5.84
+},
+{
+"text": "the",
+"type": "word",
+"start": 5.92,
+"end": 5.96
+},
+{
+"text": "emus",
+"type": "word",
+"start": 6,
+"end": 6.4
+},
+{
+"text": "wouldn't",
+"type": "word",
+"start": 6.48,
+"end": 6.72
+},
+{
+"text": "line",
+"type": "word",
+"start": 6.8,
+"end": 6.96
+},
+{
+"text": "up.",
+"type": "word",
+"start": 7.04,
+"end": 7.48
+},
+{
+"text": "They",
+"type": "word",
+"start": 7.68,
+"end": 7.84
+},
+{
+"text": "split",
+"type": "word",
+"start": 7.96,
+"end": 8.08
+},
+{
+"text": "into",
+"type": "word",
+"start": 8.2,
+"end": 8.32
+},
+{
+"text": "small,",
+"type": "word",
+"start": 8.4,
+"end": 8.96
+},
+{
+"text": "fast",
+"type": "word",
+"start": 9.12,
+"end": 9.28
+},
+{
+"text": "groups,",
+"type": "word",
+"start": 9.36,
+"end": 9.92
+},
+{
+"text": "and",
+"type": "word",
+"start": 9.96,
+"end": 10
+},
+{
+"text": "when",
+"type": "word",
+"start": 10.08,
+"end": 10.16
+},
+{
+"text": "a",
+"type": "word",
+"start": 10.24,
+"end": 10.32
+},
+{
+"text": "thousand",
+"type": "word",
+"start": 10.4,
+"end": 10.8
+},
+{
+"text": "finally",
+"type": "word",
+"start": 10.88,
+"end": 11.28
+},
+{
+"text": "came",
+"type": "word",
+"start": 11.36,
+"end": 11.44
+},
+{
+"text": "into",
+"type": "word",
+"start": 11.56,
+"end": 11.68
+},
+{
+"text": "range,",
+"type": "word",
+"start": 11.88,
+"end": 12.32
+},
+{
+"text": "a",
+"type": "word",
+"start": 12.36,
+"end": 12.4
+},
+{
+"text": "gun",
+"type": "word",
+"start": 12.48,
+"end": 12.72
+},
+{
+"text": "jammed",
+"type": "word",
+"start": 12.8,
+"end": 13.04
+},
+{
+"text": "after",
+"type": "word",
+"start": 13.16,
+"end": 13.28
+},
+{
+"text": "about",
+"type": "word",
+"start": 13.36,
+"end": 13.44
+},
+{
+"text": "a",
+"type": "word",
+"start": 13.52,
+"end": 13.6
+},
+{
+"text": "dozen",
+"type": "word",
+"start": 13.68,
+"end": 13.92
+},
+{
+"text": "birds",
+"type": "word",
+"start": 14,
+"end": 14.24
+},
+{
+"text": "fell.",
+"type": "word",
+"start": 14.32,
+"end": 14.88
+}
+]

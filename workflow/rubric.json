@@ -1,0 +1,57 @@
+{
+  "_doc": "Review rubric, fixed before evaluating any prototype (2026-12-04). Scores 1-5 with anchors. Scores are review aids, not predictions of views or retention. Any blocker finding => REVISE regardless of totals.",
+  "version": "1.0.0",
+  "scale": {"1": "broken / absent", "2": "clearly below the reference style", "3": "acceptable, noticeable gaps", "4": "comparable to the references with minor gaps", "5": "indistinguishable in quality from the reference style"},
+  "acceptance": {
+    "no_blockers": true,
+    "technical_all_pass": true,
+    "min_each_editorial": 3,
+    "min_mean_editorial": 3.6,
+    "min_style_fidelity": 3
+  },
+  "groups": {
+    "technical": {
+      "kind": "objective",
+      "items": {
+        "specs": "1080x1920 (or 1440x2560 for 2K), preset fps, duration within the preset window, h264 + AAC",
+        "loudness": {"default": "integrated -16.5..-13.5 LUFS, true peak <= -1.0 dBFS (cartoon3d and Track A references, about -14 LUFS)", "track_b": "integrated -17.0 LUFS +/- 1.0 LU (-18.0..-16.0), true peak <= -2.0 dBTP (mix target -3)", "_why_track_b": "Six current Track B references measure -17.0 to -17.8 LUFS integrated (mean -17.35), true peak -1.4 to -3.4 dBTP, LRA 1.8-3.7 LU (research/track-b/STYLE_GUIDE.md, Audio). +/-1 LU around -17 covers the whole measured spread plus the run-to-run variation of integrated loudness on short programmes, and 1 LU is about the smallest level step listeners notice. Trade-off: YouTube and TikTok turn loud uploads down toward about -14 LUFS but do not raise quiet ones, so -17 plays about 3 dB under -14 content, as the references do. Decided 2026-12-04.", "_scope": "Technical only. Checked by scripts/short_qa.py and pipeline/checks.py (preset lufs_lo/lufs_hi/max_peak) and the technical-validator. Editorial reviewers do not score loudness; they judge masking, balance and timing only."},
+        "frame_integrity": "no black, unplanned white, frozen (>= 12 f) or unplanned pop frames (short_qa.py)",
+        "audio_integrity": "no unintended silences, clipping or dropouts; voice intelligible over music (voice stem >= 6 LU above music in speech)",
+        "caption_sync": "caption onsets within 2 frames (67 ms at 30 fps) of the word onset in words.json at 5 sampled lines",
+        "safe_area": "captions and key action inside the central safe area (top 12% / bottom 20% clear of UI overlays)"
+      }
+    },
+    "editorial": {
+      "kind": "anchored judgment",
+      "items": {
+        "hook": {"1": "no reason to keep watching in the first 2 s", "3": "clear premise by 2 s, mild curiosity", "5": "first frame and line create a specific question the video answers"},
+        "promise_payoff": {"1": "ending unrelated to the hook", "3": "payoff answers the hook plainly", "5": "payoff answers the hook and adds a twist or callback"},
+        "story_logic": {"1": "confusing cause and effect", "3": "followable with minor gaps", "5": "every beat causes the next"},
+        "pacing": {"1": "drags or rushes so beats are lost", "3": "mostly matches the track's measured pacing", "5": "matches the measured shot length and speaking rate with deliberate variation"},
+        "originality": {"1": "copies a reference premise or jokes", "3": "original but generic", "5": "original premise with a fresh angle"},
+        "visual_storytelling": {"1": "picture does not show the narration", "3": "picture illustrates the line", "5": "picture adds jokes or information beyond the line"},
+        "character_acting": {"1": "static or unreadable poses", "3": "readable poses, limited expression", "5": "clear silhouettes, expressive timing, readable at phone size"},
+        "voice_delivery": {"1": "monotone or mistimed", "3": "fits the profile's rate and energy", "5": "rate, pauses and emphasis match the profile; punchlines land"},
+        "sound_design": {"1": "missing or distracting", "3": "supports the picture", "5": "SFX and music sync with action and sharpen the jokes"},
+        "caption_readability": {"1": "unreadable", "3": "readable, style differs from the guide", "5": "matches the guide's placement, size, timing and emphasis"}
+      }
+    },
+    "style_fidelity": {
+      "kind": "anchored judgment against research/track-<x>/STYLE_GUIDE.md",
+      "items": {
+        "style_fidelity": {"1": "unrelated style", "3": "recognizably in the track's style with several deviations", "5": "follows every guide rule that applies"}
+      }
+    },
+    "domain": {
+      "kind": "specialist profile",
+      "roblox": ["Roblox terminology and mechanics are accurate and current (sourced)", "Character behaviour and animation read as Roblox-native", "Scene authenticity (materials, avatars, UI conventions)", "Camera work typical of Roblox content", "Humor and audience fit"],
+      "stickman": ["Pose readability and silhouettes", "Staging", "Motion continuity", "Expressive acting", "Comedic timing", "Clarity of visual storytelling"]
+    }
+  },
+  "loop_rules": {
+    "max_revision_cycles": 3,
+    "stop_after_no_improvement_cycles": 2,
+    "meaningful_improvement": "a blocker removed, or a major finding fixed with no new major regression, or editorial mean +0.3",
+    "keep_best_passing": true
+  }
+}

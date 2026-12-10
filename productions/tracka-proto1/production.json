@@ -1,0 +1,25 @@
+{
+ "slug": "tracka-proto1",
+ "title": "The Bounty That Bred Rats (Track A prototype)",
+ "preset": "cartoon3d",
+ "out": "out/tracka-proto1",
+ "vars": {
+  "comp": "RatBounty",
+  "video_dir": "ratbounty",
+  "frames": "1775",
+  "width": "1080",
+  "height": "1920",
+  "scale": "1",
+  "audio_script": "{prod}/audio/ratbounty_audio.py",
+  "shots_json": "{prod}/shots.json",
+  "allowed_pops": "[]"
+ },
+ "stages": {
+  "script": {
+   "skip": true
+  },
+  "voice": {
+   "skip": true
+  }
+ }
+}

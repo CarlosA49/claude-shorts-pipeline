@@ -1,0 +1,55 @@
+{
+ "slug": "golf-ball-dents",
+ "title": "Why Golf Balls Are Covered in Holes",
+ "preset": "cartoon3d",
+ "out": "out/golf",
+ "vars": {
+  "comp": "GolfShort",
+  "video_dir": "golf",
+  "frames": "1938",
+  "width": "1440",
+  "height": "2560",
+  "audio_script": "{prod}/audio/golf_audio.py",
+  "shots_json": "{prod}/shots.json",
+  "allowed_pops": "[356, 360, 500, 735, 1278, 1281, 1410, 1490, 1559, 1560, 1561, 1562, 1835]"
+ },
+ "stages": {
+  "critique": {
+   "skip": true
+  }
+ },
+ "append_stages": [
+  {
+   "name": "regression",
+   "kind": "cmd",
+   "owner": "technical-validator",
+   "inputs": [
+    "{out}/final.mp4"
+   ],
+   "cmd": [
+    [
+     "{py}",
+     "-I",
+     "{root}/tools/compare_videos.py",
+     "{out}/final.mp4",
+     "{root}/baselines/golf/media/golf_final.mp4",
+     "--json",
+     "{out}/regression.json"
+    ]
+   ],
+   "outputs": [
+    "{out}/regression.json"
+   ],
+   "accept": [
+    {
+     "type": "regression",
+     "new": "{out}/final.mp4",
+     "baseline": "{root}/baselines/golf/media/golf_final.mp4",
+     "psnr_min": 35,
+     "audio_corr": 0.999,
+     "report": "{out}/regression.json"
+    }
+   ]
+  }
+ ]
+}

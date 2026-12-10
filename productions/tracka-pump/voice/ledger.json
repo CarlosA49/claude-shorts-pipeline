@@ -1,0 +1,44 @@
+[
+ {
+  "segment": "seg1_hook",
+  "key": "cb7f1b888954913e",
+  "generation_id": "XykVVRG6jStFe6GY272K",
+  "credits": 538,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg2_map",
+  "key": "175f4fa042ed33b0",
+  "generation_id": "AWJnsft6q4jYXloVM8MD",
+  "credits": 522,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_handle",
+  "key": "b62d38036abd27bf",
+  "generation_id": "OoiQsrzt9nQNSuIgelDy",
+  "credits": 570,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg4_logic",
+  "key": "20efb0c8e797ba37",
+  "generation_id": "xC0MnODx8Va8uTOYjo8p",
+  "credits": 346,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg5_payoff",
+  "key": "4dca5ad93986bc50",
+  "generation_id": "jyE6FRXakUTRP4nNNArO",
+  "credits": 340,
+  "takes_generated": 2
+ },
+ {
+  "segment": "seg3_handle",
+  "key": "1fd5e5873f8b771a",
+  "generation_id": "Gm3g1WVlMS8918JksMTH",
+  "credits": 576,
+  "takes_generated": 2
+ }
+]

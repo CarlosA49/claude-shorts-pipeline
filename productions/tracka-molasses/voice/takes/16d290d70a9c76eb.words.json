@@ -1,0 +1,308 @@
+[
+{
+"text": "Then,",
+"type": "word",
+"start": 0,
+"end": 0.56
+},
+{
+"text": "in",
+"type": "word",
+"start": 0.64,
+"end": 0.72
+},
+{
+"text": "mid-January",
+"type": "word",
+"start": 0.8,
+"end": 1.52
+},
+{
+"text": "1919,",
+"type": "word",
+"start": 1.6,
+"end": 2.8
+},
+{
+"text": "a",
+"type": "word",
+"start": 2.88,
+"end": 2.96
+},
+{
+"text": "freezing",
+"type": "word",
+"start": 3.08,
+"end": 3.36
+},
+{
+"text": "spell",
+"type": "word",
+"start": 3.44,
+"end": 3.68
+},
+{
+"text": "broke",
+"type": "word",
+"start": 3.76,
+"end": 4.08
+},
+{
+"text": "and",
+"type": "word",
+"start": 4.24,
+"end": 4.32
+},
+{
+"text": "the",
+"type": "word",
+"start": 4.36,
+"end": 4.4
+},
+{
+"text": "day",
+"type": "word",
+"start": 4.48,
+"end": 4.64
+},
+{
+"text": "turned",
+"type": "word",
+"start": 4.72,
+"end": 4.96
+},
+{
+"text": "unusually",
+"type": "word",
+"start": 5.04,
+"end": 5.68
+},
+{
+"text": "mild.",
+"type": "word",
+"start": 5.76,
+"end": 6.44
+},
+{
+"text": "A",
+"type": "word",
+"start": 6.64,
+"end": 6.72
+},
+{
+"text": "fresh",
+"type": "word",
+"start": 6.84,
+"end": 6.96
+},
+{
+"text": "shipment",
+"type": "word",
+"start": 7.04,
+"end": 7.44
+},
+{
+"text": "had",
+"type": "word",
+"start": 7.52,
+"end": 7.6
+},
+{
+"text": "recently",
+"type": "word",
+"start": 7.76,
+"end": 8
+},
+{
+"text": "arrived.",
+"type": "word",
+"start": 8.12,
+"end": 8.8
+},
+{
+"text": "Around",
+"type": "word",
+"start": 9.04,
+"end": 9.28
+},
+{
+"text": "midday,",
+"type": "word",
+"start": 9.36,
+"end": 10
+},
+{
+"text": "the",
+"type": "word",
+"start": 10.08,
+"end": 10.16
+},
+{
+"text": "tank",
+"type": "word",
+"start": 10.24,
+"end": 10.48
+},
+{
+"text": "burst.",
+"type": "word",
+"start": 10.72,
+"end": 11.36
+},
+{
+"text": "More",
+"type": "word",
+"start": 11.52,
+"end": 11.68
+},
+{
+"text": "than",
+"type": "word",
+"start": 11.8,
+"end": 11.92
+},
+{
+"text": "two",
+"type": "word",
+"start": 12.04,
+"end": 12.16
+},
+{
+"text": "million",
+"type": "word",
+"start": 12.4,
+"end": 12.72
+},
+{
+"text": "gallons",
+"type": "word",
+"start": 12.8,
+"end": 13.2
+},
+{
+"text": "poured",
+"type": "word",
+"start": 13.36,
+"end": 13.6
+},
+{
+"text": "into",
+"type": "word",
+"start": 13.68,
+"end": 13.84
+},
+{
+"text": "the",
+"type": "word",
+"start": 13.88,
+"end": 13.92
+},
+{
+"text": "street",
+"type": "word",
+"start": 14,
+"end": 14.32
+},
+{
+"text": "as",
+"type": "word",
+"start": 14.4,
+"end": 14.48
+},
+{
+"text": "a",
+"type": "word",
+"start": 14.52,
+"end": 14.56
+},
+{
+"text": "wall",
+"type": "word",
+"start": 14.72,
+"end": 14.96
+},
+{
+"text": "of",
+"type": "word",
+"start": 15.04,
+"end": 15.08
+},
+{
+"text": "molasses,",
+"type": "word",
+"start": 15.12,
+"end": 16
+},
+{
+"text": "estimated",
+"type": "word",
+"start": 16.24,
+"end": 16.48
+},
+{
+"text": "at",
+"type": "word",
+"start": 16.56,
+"end": 16.64
+},
+{
+"text": "about",
+"type": "word",
+"start": 16.76,
+"end": 16.88
+},
+{
+"text": "thirty-five",
+"type": "word",
+"start": 17.04,
+"end": 17.6
+},
+{
+"text": "miles",
+"type": "word",
+"start": 17.68,
+"end": 17.92
+},
+{
+"text": "an",
+"type": "word",
+"start": 18,
+"end": 18.08
+},
+{
+"text": "hour.",
+"type": "word",
+"start": 18.24,
+"end": 18.6
+},
+{
+"text": "Faster",
+"type": "word",
+"start": 18.8,
+"end": 19.12
+},
+{
+"text": "than",
+"type": "word",
+"start": 19.2,
+"end": 19.44
+},
+{
+"text": "anyone",
+"type": "word",
+"start": 19.6,
+"end": 19.84
+},
+{
+"text": "could",
+"type": "word",
+"start": 19.92,
+"end": 20
+},
+{
+"text": "run.",
+"type": "word",
+"start": 20.08,
+"end": 20.64
+}
+]

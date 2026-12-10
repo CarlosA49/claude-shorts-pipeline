@@ -1,0 +1,326 @@
+[
+{
+"text": "On",
+"type": "word",
+"start": 0,
+"end": 0.16
+},
+{
+"text": "September",
+"type": "word",
+"start": 0.36,
+"end": 0.56
+},
+{
+"text": "seventh,",
+"type": "word",
+"start": 0.64,
+"end": 1.36
+},
+{
+"text": "Snow",
+"type": "word",
+"start": 1.44,
+"end": 1.68
+},
+{
+"text": "showed",
+"type": "word",
+"start": 1.76,
+"end": 1.92
+},
+{
+"text": "his",
+"type": "word",
+"start": 2,
+"end": 2.08
+},
+{
+"text": "map",
+"type": "word",
+"start": 2.16,
+"end": 2.4
+},
+{
+"text": "to",
+"type": "word",
+"start": 2.44,
+"end": 2.48
+},
+{
+"text": "the",
+"type": "word",
+"start": 2.56,
+"end": 2.6
+},
+{
+"text": "local",
+"type": "word",
+"start": 2.64,
+"end": 2.88
+},
+{
+"text": "board,",
+"type": "word",
+"start": 3.04,
+"end": 3.6
+},
+{
+"text": "and",
+"type": "word",
+"start": 3.64,
+"end": 3.68
+},
+{
+"text": "the",
+"type": "word",
+"start": 3.76,
+"end": 3.8
+},
+{
+"text": "next",
+"type": "word",
+"start": 3.84,
+"end": 4.08
+},
+{
+"text": "day",
+"type": "word",
+"start": 4.2,
+"end": 4.32
+},
+{
+"text": "the",
+"type": "word",
+"start": 4.56,
+"end": 4.64
+},
+{
+"text": "handle",
+"type": "word",
+"start": 4.72,
+"end": 5.04
+},
+{
+"text": "came",
+"type": "word",
+"start": 5.16,
+"end": 5.28
+},
+{
+"text": "off.",
+"type": "word",
+"start": 5.44,
+"end": 5.88
+},
+{
+"text": "Soon",
+"type": "word",
+"start": 6.16,
+"end": 6.32
+},
+{
+"text": "after,",
+"type": "word",
+"start": 6.4,
+"end": 6.96
+},
+{
+"text": "new",
+"type": "word",
+"start": 7.04,
+"end": 7.12
+},
+{
+"text": "cases",
+"type": "word",
+"start": 7.2,
+"end": 7.6
+},
+{
+"text": "became",
+"type": "word",
+"start": 7.68,
+"end": 7.92
+},
+{
+"text": "very",
+"type": "word",
+"start": 8.08,
+"end": 8.32
+},
+{
+"text": "few.",
+"type": "word",
+"start": 8.48,
+"end": 9
+},
+{
+"text": "To",
+"type": "word",
+"start": 9.28,
+"end": 9.36
+},
+{
+"text": "be",
+"type": "word",
+"start": 9.44,
+"end": 9.52
+},
+{
+"text": "fair,",
+"type": "word",
+"start": 9.6,
+"end": 10.08
+},
+{
+"text": "the",
+"type": "word",
+"start": 10.12,
+"end": 10.16
+},
+{
+"text": "outbreak",
+"type": "word",
+"start": 10.24,
+"end": 10.56
+},
+{
+"text": "was",
+"type": "word",
+"start": 10.68,
+"end": 10.8
+},
+{
+"text": "already",
+"type": "word",
+"start": 11,
+"end": 11.2
+},
+{
+"text": "fading,",
+"type": "word",
+"start": 11.28,
+"end": 11.84
+},
+{
+"text": "and",
+"type": "word",
+"start": 11.92,
+"end": 12
+},
+{
+"text": "Snow",
+"type": "word",
+"start": 12.08,
+"end": 12.32
+},
+{
+"text": "said",
+"type": "word",
+"start": 12.4,
+"end": 12.48
+},
+{
+"text": "so",
+"type": "word",
+"start": 12.56,
+"end": 12.64
+},
+{
+"text": "himself.",
+"type": "word",
+"start": 12.76,
+"end": 13.44
+},
+{
+"text": "But",
+"type": "word",
+"start": 13.6,
+"end": 13.68
+},
+{
+"text": "his",
+"type": "word",
+"start": 13.76,
+"end": 13.84
+},
+{
+"text": "map",
+"type": "word",
+"start": 13.92,
+"end": 14.16
+},
+{
+"text": "made",
+"type": "word",
+"start": 14.32,
+"end": 14.56
+},
+{
+"text": "the",
+"type": "word",
+"start": 14.64,
+"end": 14.72
+},
+{
+"text": "case,",
+"type": "word",
+"start": 14.96,
+"end": 15.36
+},
+{
+"text": "and",
+"type": "word",
+"start": 15.4,
+"end": 15.44
+},
+{
+"text": "the",
+"type": "word",
+"start": 15.48,
+"end": 15.52
+},
+{
+"text": "water",
+"type": "word",
+"start": 15.6,
+"end": 15.84
+},
+{
+"text": "was",
+"type": "word",
+"start": 15.92,
+"end": 16
+},
+{
+"text": "later",
+"type": "word",
+"start": 16.08,
+"end": 16.32
+},
+{
+"text": "traced",
+"type": "word",
+"start": 16.4,
+"end": 16.72
+},
+{
+"text": "to",
+"type": "word",
+"start": 16.8,
+"end": 16.88
+},
+{
+"text": "leaking",
+"type": "word",
+"start": 16.96,
+"end": 17.28
+},
+{
+"text": "waste.",
+"type": "word",
+"start": 17.36,
+"end": 18.08
+}
+]

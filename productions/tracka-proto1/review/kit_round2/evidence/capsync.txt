@@ -1,0 +1,202 @@
+200 swaps detected; 212 words
+f   3   0.10s  word '1902,' @0.16  cap-word   -60 ms
+f  30   1.00s  word 'the' @1.10  cap-word  -100 ms
+f  33   1.10s  word 'the' @1.10  cap-word    +0 ms
+f  41   1.37s  word 'government' @1.34  cap-word   +27 ms
+f  52   1.73s  word 'in' @1.66  cap-word   +73 ms
+f  55   1.83s  word 'Hanoi' @1.84  cap-word    -7 ms
+f  68   2.27s  word 'paid' @2.26  cap-word    +7 ms
+f  79   2.63s  word '1' @2.48  cap-word  +153 ms
+f  87   2.90s  word 'cent' @2.82  cap-word   +80 ms
+f  96   3.20s  word 'for' @3.10  cap-word  +100 ms
+f 104   3.47s  word 'every' @3.34  cap-word  +127 ms
+f 112   3.73s  word 'rat' @3.72  cap-word   +13 ms
+f 119   3.97s  word 'tail' @4.00  cap-word   -33 ms
+f 126   4.20s  word 'you' @4.16  cap-word   +40 ms
+f 129   4.30s  word 'brought' @4.30  cap-word    +0 ms
+f 135   4.50s  word 'in.' @4.50  cap-word    +0 ms
+f 154   5.13s  word 'They' @5.06  cap-word   +73 ms
+f 157   5.23s  word 'had' @5.24  cap-word    -7 ms
+f 160   5.33s  word 'a' @5.36  cap-word   -27 ms
+f 168   5.60s  word 'problem.' @5.68  cap-word   -80 ms
+f 173   5.77s  word 'problem.' @5.68  cap-word   +87 ms
+f 197   6.57s  word 'Shiny' @6.54  cap-word   +27 ms
+f 206   6.87s  word 'new' @6.82  cap-word   +47 ms
+f 212   7.07s  word 'sewers' @7.00  cap-word   +67 ms
+f 223   7.43s  word 'the' @7.52  cap-word   -87 ms
+f 227   7.57s  word 'the' @7.52  cap-word   +47 ms
+f 232   7.73s  word 'French' @7.66  cap-word   +73 ms
+f 237   7.90s  word 'Quarter' @7.88  cap-word   +20 ms
+f 248   8.27s  word 'gave' @8.14  cap-word  +127 ms
+f 254   8.47s  word 'rats' @8.42  cap-word   +47 ms
+f 263   8.77s  word 'hidden' @8.86  cap-word   -93 ms
+f 269   8.97s  word 'highway' @9.04  cap-word   -73 ms
+f 275   9.17s  word 'highway' @9.04  cap-word  +127 ms
+f 285   9.50s  word 'into' @9.48  cap-word   +20 ms
+f 292   9.73s  word 'people's' @9.70  cap-word   +33 ms
+f 306  10.20s  word 'homes,' @10.08  cap-word  +120 ms
+f 320  10.67s  word 'and' @10.68  cap-word   -13 ms
+f 323  10.77s  word 'officials' @10.82  cap-word   -53 ms
+f 340  11.33s  word 'the' @11.52  cap-word  -187 ms
+f 347  11.57s  word 'the' @11.52  cap-word   +47 ms
+f 350  11.67s  word 'plague.' @11.66  cap-word    +7 ms
+f 372  12.40s  word 'So' @12.48  cap-word   -80 ms
+f 376  12.53s  word 'they' @12.56  cap-word   -27 ms
+f 380  12.67s  word 'hired' @12.68  cap-word   -13 ms
+f 386  12.87s  word 'rat' @12.94  cap-word   -73 ms
+f 395  13.17s  word 'catchers' @13.22  cap-word   -53 ms
+f 411  13.70s  word 'to' @13.66  cap-word   +40 ms
+f 417  13.90s  word 'in' @13.98  cap-word   -80 ms
+f 421  14.03s  word 'in' @13.98  cap-word   +53 ms
+f 426  14.20s  word 'tunnels,' @14.20  cap-word    +0 ms
+f 449  14.97s  word 'paid' @14.86  cap-word  +107 ms
+f 455  15.17s  word 'per' @15.10  cap-word   +67 ms
+f 459  15.30s  word 'rat,' @15.30  cap-word    +0 ms
+f 474  15.80s  word 'and' @15.82  cap-word   -20 ms
+f 480  16.00s  word 'in' @15.96  cap-word   +40 ms
+f 484  16.13s  word 'a' @16.12  cap-word   +13 ms
+f 491  16.37s  word 'day,' @16.48  cap-word  -113 ms
+f 497  16.57s  word 'day,' @16.48  cap-word   +87 ms
+f 509  16.97s  word 'the' @17.04  cap-word   -73 ms
+f 514  17.13s  word 'crews' @17.12  cap-word   +13 ms
+f 522  17.40s  word 'killed' @17.30  cap-word  +100 ms
+f 530  17.67s  word 'over' @17.60  cap-word   +67 ms
+f 542  18.07s  word '20' @17.86  cap-word  +207 ms
+f 553  18.43s  word ',000.' @18.30  cap-word  +133 ms
+f 579  19.30s  word 'For' @19.26  cap-word   +40 ms
+f 583  19.43s  word 'a' @19.44  cap-word    -7 ms
+f 587  19.57s  word 'few' @19.56  cap-word    +7 ms
+f 591  19.70s  word 'weeks,' @19.66  cap-word   +40 ms
+f 605  20.17s  word 'the' @20.22  cap-word   -53 ms
+f 608  20.27s  word 'numbers' @20.28  cap-word   -13 ms
+f 617  20.57s  word 'looked' @20.46  cap-word  +107 ms
+f 621  20.70s  word 'like' @20.68  cap-word   +20 ms
+f 624  20.80s  word 'a' @20.84  cap-word   -40 ms
+f 627  20.90s  word 'victory,' @20.92  cap-word   -20 ms
+f 650  21.67s  word 'the' @21.76  cap-word   -93 ms
+f 656  21.87s  word 'rats' @21.88  cap-word   -13 ms
+f 666  22.20s  word 'kept' @22.10  cap-word  +100 ms
+f 674  22.47s  word 'coming.' @22.36  cap-word  +107 ms
+f 693  23.10s  word 'So' @23.08  cap-word   +20 ms
+f 699  23.30s  word 'the' @23.26  cap-word   +40 ms
+f 712  23.73s  word 'opened' @23.62  cap-word  +113 ms
+f 720  24.00s  word 'job' @24.04  cap-word   -40 ms
+f 729  24.30s  word 'everyone' @24.36  cap-word   -60 ms
+f 733  24.43s  word 'everyone' @24.36  cap-word   +73 ms
+f 747  24.90s  word 'said,' @25.02  cap-word  -120 ms
+f 752  25.07s  word 'said,' @25.02  cap-word   +47 ms
+f 764  25.47s  word 'just' @25.54  cap-word   -73 ms
+f 772  25.73s  word 'bring' @25.62  cap-word  +113 ms
+f 779  25.97s  word 'us' @25.90  cap-word   +67 ms
+f 783  26.10s  word 'the' @26.04  cap-word   +60 ms
+f 789  26.30s  word 'tail' @26.18  cap-word  +120 ms
+f 795  26.50s  word 'as' @26.46  cap-word   +40 ms
+f 800  26.67s  word 'proof.' @26.62  cap-word   +47 ms
+f 819  27.30s  word 'Which' @27.26  cap-word   +40 ms
+f 824  27.47s  word 'is' @27.50  cap-word   -33 ms
+f 827  27.57s  word 'when' @27.60  cap-word   -33 ms
+f 835  27.83s  word 'officials' @27.70  cap-word  +133 ms
+f 846  28.20s  word 'spotted' @28.00  cap-word  +200 ms
+f 859  28.63s  word 'strange.' @28.76  cap-word  -127 ms
+f 867  28.90s  word 'strange.' @28.76  cap-word  +140 ms
+f 896  29.87s  word 'Rats' @29.84  cap-word   +27 ms
+f 907  30.23s  word 'were' @30.16  cap-word   +73 ms
+f 912  30.40s  word 'running' @30.32  cap-word   +80 ms
+f 918  30.60s  word 'around' @30.52  cap-word   +80 ms
+f 923  30.77s  word 'the' @30.74  cap-word   +27 ms
+f 928  30.93s  word 'city' @30.90  cap-word   +33 ms
+f 937  31.23s  word 'with' @31.14  cap-word   +93 ms
+f 942  31.40s  word 'no' @31.36  cap-word   +40 ms
+f 949  31.63s  word 'tails.' @31.60  cap-word   +33 ms
+f 974  32.47s  word 'Look' @32.38  cap-word   +87 ms
+f 980  32.67s  word 'at' @32.70  cap-word   -33 ms
+f 983  32.77s  word 'it' @32.82  cap-word   -53 ms
+f 987  32.90s  word 'from' @32.90  cap-word    +0 ms
+f 990  33.00s  word 'a' @33.02  cap-word   -20 ms
+f 993  33.10s  word 'a' @33.02  cap-word   +80 ms
+f1004  33.47s  word 'side.' @33.50  cap-word   -33 ms
+f1022  34.07s  word 'A' @34.10  cap-word   -33 ms
+f1031  34.37s  word 'rat' @34.36  cap-word    +7 ms
+f1039  34.63s  word 'pays' @34.58  cap-word   +53 ms
+f1047  34.90s  word 'once,' @34.82  cap-word   +80 ms
+f1067  35.57s  word 'but' @35.48  cap-word   +87 ms
+f1070  35.67s  word 'a' @35.70  cap-word   -33 ms
+f1078  35.93s  word 'you' @35.94  cap-word    -7 ms
+f1081  36.03s  word 'let' @36.06  cap-word   -27 ms
+f1087  36.23s  word 'go' @36.20  cap-word   +33 ms
+f1095  36.50s  word 'makes' @36.42  cap-word   +80 ms
+f1106  36.87s  word 'more' @36.74  cap-word  +127 ms
+f1115  37.17s  word 'rats,' @37.04  cap-word  +127 ms
+f1130  37.67s  word 'every' @37.74  cap-word   -73 ms
+f1135  37.83s  word 'every' @37.74  cap-word   +93 ms
+f1143  38.10s  word 'one' @38.10  cap-word    +0 ms
+f1148  38.27s  word 'of' @38.28  cap-word   -13 ms
+f1152  38.40s  word 'them' @38.38  cap-word   +20 ms
+f1156  38.53s  word 'has' @38.50  cap-word   +33 ms
+f1160  38.67s  word 'a' @38.68  cap-word   -13 ms
+f1171  39.03s  word 'to' @39.00  cap-word   +33 ms
+f1177  39.23s  word 'sell.' @39.12  cap-word  +113 ms
+f1191  39.70s  word 'So' @39.74  cap-word   -40 ms
+f1202  40.07s  word 'people' @39.92  cap-word  +147 ms
+f1210  40.33s  word 'snipped' @40.28  cap-word   +53 ms
+f1219  40.63s  word 'the' @40.62  cap-word   +13 ms
+f1237  41.23s  word 'set' @41.26  cap-word   -27 ms
+f1243  41.43s  word 'the' @41.40  cap-word   +33 ms
+f1247  41.57s  word 'rat' @41.54  cap-word   +27 ms
+f1252  41.73s  word 'free,' @41.68  cap-word   +53 ms
+f1267  42.23s  word 'and' @42.22  cap-word   +13 ms
+f1271  42.37s  word 'waited' @42.32  cap-word   +47 ms
+f1278  42.60s  word 'for' @42.54  cap-word   +60 ms
+f1283  42.77s  word 'next' @42.80  cap-word   -33 ms
+f1290  43.00s  word 'batch.' @42.94  cap-word   +60 ms
+f1309  43.63s  word 'Health' @43.66  cap-word   -27 ms
+f1320  44.00s  word 'inspectors' @43.88  cap-word  +120 ms
+f1335  44.50s  word 'even' @44.38  cap-word  +120 ms
+f1345  44.83s  word 'rat' @44.98  cap-word  -147 ms
+f1353  45.10s  word 'rat' @44.98  cap-word  +120 ms
+f1361  45.37s  word 'farms' @45.34  cap-word   +27 ms
+f1375  45.83s  word 'town,' @45.92  cap-word   -87 ms
+f1382  46.07s  word 'town,' @45.92  cap-word  +147 ms
+f1399  46.63s  word 'where' @46.60  cap-word   +33 ms
+f1404  46.80s  word 'people' @46.72  cap-word   +80 ms
+f1409  46.97s  word 'raised' @46.94  cap-word   +27 ms
+f1420  47.33s  word 'rats' @47.28  cap-word   +53 ms
+f1434  47.80s  word 'just' @47.64  cap-word  +160 ms
+f1440  48.00s  word 'for' @47.96  cap-word   +40 ms
+f1446  48.20s  word 'their' @48.20  cap-word    +0 ms
+f1455  48.50s  word 'tails.' @48.32  cap-word  +180 ms
+f1475  49.17s  word 'The' @49.14  cap-word   +27 ms
+f1481  49.37s  word 'tails' @49.28  cap-word   +87 ms
+f1487  49.57s  word 'piled' @49.52  cap-word   +47 ms
+f1498  49.93s  word 'up,' @49.92  cap-word   +13 ms
+f1510  50.33s  word 'but' @50.36  cap-word   -27 ms
+f1514  50.47s  word 'the' @50.46  cap-word    +7 ms
+f1517  50.57s  word 'rats' @50.58  cap-word   -13 ms
+f1529  50.97s  word 'never' @50.80  cap-word  +167 ms
+f1535  51.17s  word 'went' @51.16  cap-word    +7 ms
+f1540  51.33s  word 'away.' @51.34  cap-word    -7 ms
+f1562  52.07s  word 'In' @52.04  cap-word   +27 ms
+f1565  52.17s  word 'the' @52.18  cap-word   -13 ms
+f1569  52.30s  word 'end,' @52.30  cap-word    +0 ms
+f1581  52.70s  word 'the' @52.76  cap-word   -60 ms
+f1597  53.23s  word 'the' @53.44  cap-word  -207 ms
+f1603  53.43s  word 'the' @53.44  cap-word    -7 ms
+f1622  54.07s  word 'it' @54.20  cap-word  -133 ms
+f1626  54.20s  word 'it' @54.20  cap-word    +0 ms
+f1629  54.30s  word 'was' @54.30  cap-word    +0 ms
+f1635  54.50s  word 'making' @54.40  cap-word  +100 ms
+f1640  54.67s  word 'the' @54.60  cap-word   +67 ms
+f1647  54.90s  word 'problem' @54.78  cap-word  +120 ms
+f1654  55.13s  word 'worse.' @55.06  cap-word   +73 ms
+f1677  55.90s  word 'They' @55.84  cap-word   +60 ms
+f1684  56.13s  word 'fewer' @56.20  cap-word   -67 ms
+f1691  56.37s  word 'rats,' @56.50  cap-word  -133 ms
+f1698  56.60s  word 'rats,' @56.50  cap-word  +100 ms
+f1714  57.13s  word 'and' @57.10  cap-word   +33 ms
+f1717  57.23s  word 'they' @57.26  cap-word   -27 ms
+f1721  57.37s  word 'paid' @57.36  cap-word    +7 ms
+f1732  57.73s  word 'people' @57.60  cap-word  +133 ms
+f1738  57.93s  word 'to' @57.88  cap-word   +53 ms
+f1742  58.07s  word 'make' @58.02  cap-word   +47 ms
+f1746  58.20s  word 'more.' @58.18  cap-word   +20 ms
+median offset ms 26.66666666666906 p10 -73.33333333333236 p90 119.99999999999763

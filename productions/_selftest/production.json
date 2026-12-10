@@ -1,0 +1,10 @@
+{
+ "slug": "_selftest",
+ "title": "Pipeline self-test: interrupted chunked render must resume",
+ "preset": "cartoon3d",
+ "out": "out/_selftest",
+ "vars": {"comp": "BridgeShort", "video_dir": "bridge", "frames": "90", "chunk": "30", "scale": "0.5",
+          "width": "540", "height": "960", "audio_script": "", "shots_json": "", "allowed_pops": "[]"},
+ "stages": {"script": {"skip": true}, "voice": {"skip": true}, "picture": {"skip": true}, "audio": {"skip": true},
+            "mux": {"skip": true}, "qa": {"skip": true}, "critique": {"skip": true}}
+}

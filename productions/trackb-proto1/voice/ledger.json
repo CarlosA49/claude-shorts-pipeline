@@ -1,0 +1,51 @@
+[
+ {
+  "segment": "n1",
+  "key": "7b89b33431d7fe99",
+  "generation_id": "1FJ8xQzaxDEnMdYgnALL",
+  "credits": 784,
+  "takes_generated": 2
+ },
+ {
+  "segment": "m1",
+  "key": "f5df37014388f84b",
+  "generation_id": "DVYaEmzY0pqNi9UAUJTs",
+  "credits": 116,
+  "takes_generated": 2
+ },
+ {
+  "segment": "n2",
+  "key": "235c61b5d70071aa",
+  "generation_id": "6CyhYjoNLUzgTZwR6WGf",
+  "credits": 1316,
+  "takes_generated": 2
+ },
+ {
+  "segment": "m2",
+  "key": "d7ca4881745b83b5",
+  "generation_id": "zVybYdpKdSehOsnsFeb7",
+  "credits": 100,
+  "takes_generated": 2
+ },
+ {
+  "segment": "n3",
+  "key": "c2d1bbca0c5492a0",
+  "generation_id": "HcKF6wuZ02VM6m85IyCa",
+  "credits": 746,
+  "takes_generated": 2
+ },
+ {
+  "segment": "m3",
+  "key": "9a32e94c88eb7b7d",
+  "generation_id": "G84EeMY0jcubKzWsSllQ",
+  "credits": 100,
+  "takes_generated": 2
+ },
+ {
+  "segment": "n4",
+  "key": "02af61343b490d1c",
+  "generation_id": "rYK88G5LulV3TEvNMxdp",
+  "credits": 218,
+  "takes_generated": 2
+ }
+]

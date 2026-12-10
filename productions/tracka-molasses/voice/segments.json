@@ -1,0 +1,117 @@
+[
+ {
+  "key": "seg1_hook",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "A Boston company painted its giant molasses tank brown, so nobody would notice it was leaking. The fifty-foot tank towered over the North End, built in a rush and never properly tested, and neighbors could see syrup oozing from the seams. People even came with pails to collect it.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "693bcb9e38ebb298",
+  "generation_id": "9iQmQ74zPDhIDUimBnLZ",
+  "takes": [
+   {
+    "generation_id": "9iQmQ74zPDhIDUimBnLZ",
+    "max_gap_s": 0.24,
+    "dur_s": 16.24,
+    "words": 49
+   },
+   {
+    "generation_id": "GFDTkRHW4kUYXQSzd8qv",
+    "max_gap_s": 0.24,
+    "dur_s": 16.24,
+    "words": 49
+   }
+  ]
+ },
+ {
+  "key": "seg2_burst",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Then, in mid-January 1919, a freezing spell broke and the day turned unusually mild. A fresh shipment had recently arrived. Around midday, the tank burst. More than two million gallons poured into the street as a wall of molasses, estimated at about thirty-five miles an hour. Faster than anyone could run.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "16d290d70a9c76eb",
+  "generation_id": "I3Idkm56iuHyxSvEP1Me",
+  "takes": [
+   {
+    "generation_id": "I3Idkm56iuHyxSvEP1Me",
+    "max_gap_s": 0.24,
+    "dur_s": 20.56,
+    "words": 51
+   },
+   {
+    "generation_id": "THELvnunNclVsDqxrulT",
+    "max_gap_s": 0.28,
+    "dur_s": 20.96,
+    "words": 51
+   }
+  ]
+ },
+ {
+  "key": "seg3_damage",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "It swept buildings off their foundations, crashed into the elevated railway, and sent pieces of the steel tank flying. Twenty-one people died, and about a hundred and fifty were hurt.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "2af28010f5215065",
+  "generation_id": "TTOpk0yis5KshmWBv1mQ",
+  "takes": [
+   {
+    "generation_id": "TTOpk0yis5KshmWBv1mQ",
+    "max_gap_s": 0.48,
+    "dur_s": 10.88,
+    "words": 30
+   },
+   {
+    "generation_id": "MGP4wHBB7pI6W1C0OMUR",
+    "max_gap_s": 0.48,
+    "dur_s": 10.96,
+    "words": 30
+   }
+  ]
+ },
+ {
+  "key": "seg4_cold",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "Then the cold took over. The molasses thickened, and every rescue got much harder. Navy cadets from a nearby ship, police and Red Cross nurses waded in anyway, and kept searching.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "64d81f83481a92d2",
+  "generation_id": "So07WHVLdKh8MlOp5tMR",
+  "takes": [
+   {
+    "generation_id": "So07WHVLdKh8MlOp5tMR",
+    "max_gap_s": 0.24,
+    "dur_s": 11.92,
+    "words": 31
+   },
+   {
+    "generation_id": "Kktr0KRNy54octvfDqH2",
+    "max_gap_s": 0.4,
+    "dur_s": 11.84,
+    "words": 31
+   }
+  ]
+ },
+ {
+  "key": "seg5_payoff",
+  "speaker": "narrator",
+  "voice_id": "wL5XZMjDi4k4GNoG3ZFW",
+  "text": "The company blamed anarchists, but in 1925, a court-appointed auditor ruled that its own negligence was to blame, and it had to pay damages. Molasses has a reputation for being slow. But that wave was fast, and for decades, residents said the North End still smelled of it.",
+  "voice_name": "Miles - Clear Explainer Narrator",
+  "cache": "e8bd4e637adeb5ff",
+  "generation_id": "0EpzFC1FpOsvJ4VzGaCj",
+  "takes": [
+   {
+    "generation_id": "0EpzFC1FpOsvJ4VzGaCj",
+    "max_gap_s": 0.28,
+    "dur_s": 16.8,
+    "words": 48
+   },
+   {
+    "generation_id": "JF2KQsPn35Zn8HFc4kzG",
+    "max_gap_s": 0.4,
+    "dur_s": 17.04,
+    "words": 48
+   }
+  ]
+ }
+]
